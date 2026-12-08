@@ -200,7 +200,7 @@ const service = {
     <div class="wrap">
       <h2>{s.surgeons}</h2>
       <p class="sub">{lang === 'es' ? 'Médicos colegiados en el Colegio Médico del Perú (CMP) con registro de especialista (RNE).' : 'Doctors licensed by the Peruvian Medical Association (CMP) with specialist registration (RNE).'}</p>
-      <Doctors lang={lang} area={p.specialty} />
+      <Doctors lang={lang} area={p.specialty} proc={p.id} />
     </div>
   </section>
 

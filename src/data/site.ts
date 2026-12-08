@@ -146,6 +146,8 @@ export type Doctor = {
   photo: string;
   /** Especialidades (ids de catalog) donde se muestra en las páginas de procedimiento. */
   areas: string[];
+  /** Procedimientos sueltos donde se muestra aunque su especialidad no esté en areas. */
+  procs?: string[];
   confirmed: boolean;
 };
 
@@ -161,9 +163,10 @@ export const doctors: Doctor[] = [
   { slug: 'dr-alfonzo-pena', name: 'Dr. Javier Peña Crisóstomo', specialty: gen, cmp: '26805', rne: '11247', photo: '/img/doctores/dr-alfonzo-pena.webp', areas: ['cirugia-general'], confirmed: true },
   { slug: 'dr-giomar-farfan', name: 'Dr. Giomar Farfán Daza', specialty: uro, cmp: '54702', rne: '25593', photo: '/img/doctores/dr-giomar-farfan.webp', areas: ['urologia'], confirmed: true },
   { slug: 'dr-miguel-suarez', name: 'Dr. Miguel Suárez Pérez', specialty: uro, cmp: '39180', rne: '17776', photo: '/img/doctores/dr-miguel-suarez.webp', areas: ['urologia'], confirmed: true },
-  { slug: 'dr-ronald-arcana', name: 'Dr. Ronald Arcana', specialty: { es: 'Gastroenterología', en: 'Gastroenterology' }, photo: '/img/doctores/dr-ronald-arcana.webp', areas: ['gastroenterologia'], confirmed: false },
-  { slug: 'dr-boris-villavicencio', name: 'Dr. Boris Villavicencio', photo: '/img/doctores/dr-boris-villavicencio.webp', areas: [], confirmed: false },
-  { slug: 'cesar-alvarez', name: 'Dr. César Álvarez', photo: '/img/doctores/cesar-alvarez.webp', areas: [], confirmed: false },
+  { slug: 'dr-ronald-arcana', name: 'Dr. Ronald Arcana', specialty: { es: 'Gastroenterología', en: 'Gastroenterology' }, cmp: '48452', rne: '23129', photo: '/img/doctores/dr-ronald-arcana.webp', areas: ['gastroenterologia'], confirmed: true },
+  { slug: 'dr-boris-villavicencio', name: 'Dr. Boris Villavicencio Peña', specialty: { es: 'Cirugía de cabeza, cuello y maxilofacial', en: 'Head, neck and maxillofacial surgery' }, cmp: '53782', rne: '31256', photo: '/img/doctores/dr-boris-villavicencio.webp', areas: ['cabeza-cuello'], confirmed: true },
+  { slug: 'cesar-alvarez', name: 'Dr. César Álvarez Mayorca', specialty: { es: 'Ginecología y obstetricia', en: 'Obstetrics and gynecology' }, cmp: '28195', rne: '12944', photo: '/img/doctores/cesar-alvarez.webp', areas: ['ginecologia'], confirmed: true },
+  { slug: 'dr-luis-neira', name: 'Dr. Luis Neira Granados', specialty: { es: 'Cirugía de columna', en: 'Spine surgery' }, cmp: '57129', rne: '37754', photo: '/img/doctores/dr-luis-neira.webp', areas: [], procs: ['hernia-discal'], confirmed: true },
   { slug: 'dra-diana-escobedo', name: 'Dra. Diana Escobedo', photo: '/img/doctores/dra-diana-escobedo.webp', areas: [], confirmed: false },
 ];
 export const doctorBySlug = (s: string) => doctors.find((d) => d.slug === s)!;

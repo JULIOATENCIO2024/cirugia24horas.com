@@ -24,7 +24,7 @@ export function organization() {
     areaServed: [{ '@type': 'Country', name: 'Peru' }, { '@type': 'Place', name: 'Worldwide' }],
     availableLanguage: ['es', 'en'],
     currenciesAccepted: 'PEN, USD',
-    priceRange: 'S/ 2,500 – S/ 16,500',
+    priceRange: 'S/ 2,200 – S/ 20,000',
     openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '22:00' }],
     contactPoint: [{ '@type': 'ContactPoint', telephone: site.phone, contactType: 'customer service', availableLanguage: ['Spanish', 'English'], areaServed: 'Worldwide' }],
     sameAs: [`https://www.youtube.com/watch?v=${site.youtube.id}`],

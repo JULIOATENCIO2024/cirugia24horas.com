@@ -2,9 +2,9 @@
 // Tarjetas de cirujanos (E-E-A-T): CMP/RNE visibles solo cuando están confirmados.
 import { doctors, type Lang } from '../data/site';
 import { url } from '../lib/data';
-interface Props { lang: Lang; area?: string; all?: boolean }
-const { lang, area, all = false } = Astro.props;
-const list = all ? doctors : doctors.filter((d) => d.confirmed && (!area || d.areas.includes(area)));
+interface Props { lang: Lang; area?: string; proc?: string; all?: boolean }
+const { lang, area, proc, all = false } = Astro.props;
+const list = all ? doctors : doctors.filter((d) => d.confirmed && (!area || d.areas.includes(area) || (proc && d.procs?.includes(proc))));
 ---
 <div class="docs">
   {list.map((d) => (
