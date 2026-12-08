@@ -14,11 +14,11 @@ const title = (post.seoTitle || post.title).replace(/\s+–\s+Cirugía 24 horas$
 
 // Procedimiento relacionado por palabra clave del título (enlace interno a su página de precios).
 const keys: [RegExp, string][] = [
-  [/rinoplast/i, 'rinoplastia'], [/lipo(escultura|succi)/i, 'lipoescultura'], [/abdominoplast/i, 'lipoescultura'],
+  [/rinoplast/i, 'rinoplastia'], [/lipo(escultura|succi)/i, 'lipoescultura'], [/abdominoplast/i, 'abdominoplastia-con-lipoescultura'],
   [/v[aá]rice|varicos/i, 'cirugia-de-varices-bilateral'], [/vasectom/i, 'vasectomia'], [/ect[oó]pico/i, 'cirugia-de-embarazo-ectopico'],
   [/pr[oó]stata/i, 'prostata'], [/c[aá]lculos renales/i, 'calculos-renales'], [/ap[eé]ndic/i, 'apendice'], [/cpre/i, 'cpre'],
   [/prolapso/i, 'cirugia-de-prolapso-uterino'], [/legrado/i, 'legrado-ginecologico'], [/mamas|mastectom/i, 'cirugia-de-aumento-de-mamas'],
-  [/quiste.*ovario|ovario/i, 'histerectomia'], [/circuncisi|verruga|vph/i, 'vasectomia'],
+  [/quiste.*ovario|ovario/i, 'cirugia-de-quiste-de-ovario'], [/circuncisi/i, 'circuncision'], [/verruga|vph/i, 'vasectomia'],
 ];
 const rel = keys.find(([re]) => re.test(post.title))?.[1];
 const proc = rel ? procedures.find((p) => p.id === rel) : undefined;

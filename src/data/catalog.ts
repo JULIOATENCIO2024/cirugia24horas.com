@@ -2,36 +2,38 @@
 // el slug EN sigue la búsqueda internacional "[procedure] cost / abroad". `guide` = id del paquete de 20 artículos;
 // `gi` = artículo de ese paquete que describe el procedimiento (0 = "qué es"; en bariátrica, el artículo propio).
 
+import { extraProcedures } from './catalog-extra';
+
 export type Specialty = { id: string; es: string; en: string; slugEn: string; introEs: string; introEn: string };
 
 export const specialties: Specialty[] = [
   { id: 'cirugia-general', es: 'Cirugía general', en: 'General surgery', slugEn: 'general-surgery',
-    introEs: 'Vesícula, apéndice y hernias por laparoscopía, con cinco alternativas de clínica y precio en Lima.',
-    introEn: 'Gallbladder, appendix and hernia surgery by laparoscopy, with five clinic and price options in Lima.' },
+    introEs: 'Vesícula, apéndice, hernias, cirugía de reflujo y quistes de hígado por laparoscopía, con cinco alternativas de clínica y precio en Lima.',
+    introEn: 'Gallbladder, appendix, hernia, anti-reflux and liver cyst surgery by laparoscopy, with five clinic and price options in Lima.' },
   { id: 'bariatrica', es: 'Cirugía bariátrica', en: 'Bariatric surgery', slugEn: 'bariatric-surgery',
-    introEs: 'Manga gástrica y balón gástrico con evaluación, plan nutricional y seguimiento.',
-    introEn: 'Gastric sleeve and gastric balloon with evaluation, nutrition plan and follow-up.' },
+    introEs: 'Manga gástrica, bypass gástrico y balón gástrico con evaluación, plan nutricional y seguimiento.',
+    introEn: 'Gastric sleeve, gastric bypass and gastric balloon with evaluation, nutrition plan and follow-up.' },
   { id: 'gastroenterologia', es: 'Gastroenterología', en: 'Gastroenterology', slugEn: 'gastroenterology',
-    introEs: 'CPRE para cálculos en la vía biliar, con equipos especializados.',
-    introEn: 'ERCP for bile duct stones, with specialized teams.' },
+    introEs: 'CPRE convencional y CPRE con SpyGlass para cálculos en la vía biliar, con equipos especializados.',
+    introEn: 'Standard ERCP and ERCP with SpyGlass for bile duct stones, with specialized teams.' },
   { id: 'urologia', es: 'Urología', en: 'Urology', slugEn: 'urology',
-    introEs: 'Cálculos renales, próstata, vasectomía, varicocele e hidrocele con urólogos colegiados.',
-    introEn: 'Kidney stones, prostate, vasectomy, varicocele and hydrocele with licensed urologists.' },
+    introEs: 'Cálculos renales, próstata, vasectomía, circuncisión, orquiectomía, varicocele e hidrocele con urólogos colegiados.',
+    introEn: 'Kidney stones, prostate, vasectomy, circumcision, orchiectomy, varicocele and hydrocele with licensed urologists.' },
   { id: 'ginecologia', es: 'Ginecología', en: 'Gynecology', slugEn: 'gynecology',
-    introEs: 'Histerectomía, miomas, prolapso, embarazo ectópico y legrado.',
-    introEn: 'Hysterectomy, fibroids, prolapse, ectopic pregnancy and D&C.' },
+    introEs: 'Histerectomía, miomas, quiste de ovario, prolapso, embarazo ectópico y legrado, por técnica convencional o laparoscópica.',
+    introEn: 'Hysterectomy, fibroids, ovarian cysts, prolapse, ectopic pregnancy and D&C, by open or laparoscopic surgery.' },
   { id: 'traumatologia', es: 'Traumatología y columna', en: 'Orthopedics and spine', slugEn: 'orthopedics',
-    introEs: 'Prótesis de rodilla y cadera, fracturas, artroscopia, túnel carpiano y hernia discal.',
-    introEn: 'Knee and hip replacement, fractures, arthroscopy, carpal tunnel and herniated disc.' },
+    introEs: 'Prótesis de rodilla y cadera, fracturas, artroscopia, ligamento cruzado, túnel carpiano, dedo en gatillo y hernia discal.',
+    introEn: 'Knee and hip replacement, fractures, arthroscopy, ACL reconstruction, carpal tunnel, trigger finger and herniated disc.' },
   { id: 'cabeza-cuello', es: 'Cabeza y cuello', en: 'Head and neck', slugEn: 'head-and-neck',
-    introEs: 'Cirugía de tiroides con evaluación especializada.',
-    introEn: 'Thyroid surgery with specialized evaluation.' },
+    introEs: 'Cirugía de tiroides y de paratiroides con evaluación especializada.',
+    introEn: 'Thyroid and parathyroid surgery with specialized evaluation.' },
   { id: 'cirugia-vascular', es: 'Cirugía vascular', en: 'Vascular surgery', slugEn: 'vascular-surgery',
-    introEs: 'Cirugía de várices en ambas piernas.',
-    introEn: 'Varicose vein surgery for both legs.' },
+    introEs: 'Cirugía de várices en una o ambas piernas.',
+    introEn: 'Varicose vein surgery for one or both legs.' },
   { id: 'cirugia-plastica', es: 'Cirugía plástica y estética', en: 'Plastic and cosmetic surgery', slugEn: 'plastic-surgery',
-    introEs: 'Aumento de mamas, rinoplastia, lipoescultura y ginecomastia.',
-    introEn: 'Breast augmentation, rhinoplasty, liposculpture and gynecomastia.' },
+    introEs: 'Aumento de mamas, rinoplastia, lipoescultura, lipotransferencia, abdominoplastia, mommy makeover y ginecomastia.',
+    introEn: 'Breast augmentation, rhinoplasty, liposculpture, fat transfer, tummy tuck, mommy makeover and gynecomastia.' },
 ];
 
 export type Faq = { q: string; a: string };
@@ -47,8 +49,33 @@ export type Procedure = {
   gi?: number;
   /** Nombre corto para el title cuando el completo no cabe en 60 caracteres. */
   shortEs?: string;
-  /** Solo para los procedimientos sin paquete de guías (vasectomía, varicocele, hidrocele). */
-  own?: { es: { about: string; how: string }; en: { about: string; how: string; faqs: Faq[] } };
+  /** Nombre corto EN para el title cuando el completo no cabe. */
+  shortEn?: string;
+  /** Título de la sección «¿Qué es…?» cuando el automático no queda bien (siglas, artículo). */
+  whatIs?: { es: string; en: string };
+  /** Solo para los procedimientos sin paquete de guías (vasectomía, varicocele, hidrocele y los de catalog-extra.ts).
+   *  when/risks/recovery/includes/extra/faqs (ES) son opcionales: si faltan, la página usa los textos genéricos de siempre. */
+  own?: { es: OwnText & { faqs?: Faq[] }; en: OwnText & { faqs: Faq[] } };
+  /** Paquete de guías relacionado (solo para la lista de enlaces; no reemplaza el contenido de la página). */
+  relGuide?: string;
+  /** Artículos del blog (ES) relacionados, por slug. */
+  relPosts?: string[];
+};
+
+export type OwnText = {
+  about: string;
+  how: string;
+  /** Indicaciones: ¿soy candidato? */
+  when?: string;
+  risks?: string;
+  recovery?: string;
+  /** Qué incluye el precio y qué se paga aparte (de la Biblia de precios). */
+  includes?: string;
+  excludes?: string;
+  /** Dónde aplica «qué incluye» si no es Santa Lucía (p. ej. bypass: Higuereta y Del Inca). */
+  includesAt?: string;
+  /** Nota adicional de precio (p. ej. dedo adicional). */
+  extra?: string;
 };
 
 const P = (id: string, specialty: string, es: string, en: string, slugEn: string, keywordEn: string, guide?: string, gi = 0): Procedure =>
@@ -145,6 +172,8 @@ export const procedures: Procedure[] = [
   P('rinoplastia', 'cirugia-plastica', 'Rinoplastia', 'Rhinoplasty', 'rhinoplasty', 'rhinoplasty cost', 'rinoplastia'),
   P('lipoescultura', 'cirugia-plastica', 'Lipoescultura', 'Liposculpture', 'liposculpture', 'liposculpture cost', 'lipoescultura'),
   P('tratamiento-de-ginecomastia', 'cirugia-plastica', 'Cirugía de ginecomastia', 'Gynecomastia surgery', 'gynecomastia-surgery', 'gynecomastia surgery cost', 'ginecomastia'),
+  // Biblia de precios 8-dic-2026, hoja «Cirugías que faltan» (columna cirugia24horas.com = AGREGAR).
+  ...extraProcedures,
 ];
 
 const shorts: Record<string, string> = {

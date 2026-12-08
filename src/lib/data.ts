@@ -50,6 +50,7 @@ const dict: Record<string, string> = {
   'Sí, tipo I': 'Yes (type I)', 'Sí, tipo II': 'Yes (type II)', 'Sí, tipo II.': 'Yes (type II)', 'Nacionales': 'Peruvian patients',
   'Nacionales e internacionales': 'Peruvian and international', 'Por confirmar': 'To be confirmed',
   'No incluye (los cobra la clínica según su tarifario)': 'Not included (paid at the clinic per its price list)', 'Sí incluye (todo incluido)': 'Included (all-inclusive)',
+  'Ambulatoria': 'Outpatient (same day)', 'Con hospitalización': 'With hospital stay',
 };
 const tr = (v: string | undefined, lang: Lang) => {
   if (!v) return '';
@@ -93,6 +94,9 @@ export function priceRows(procId: string, lang: Lang): PriceRow[] {
     })
     .sort((a: PriceRow, b: PriceRow) => a.price - b.price);
 }
+
+/** Biblia 8-dic-2026: en Santa Lucía estas cirugías son todo incluido; no destacar a Raimondi como la más económica. */
+export const allInclusiveSL = new Set(['apendice', 'protesis-de-rodilla', 'cpre-con-spyglass']);
 
 export const minPrice = (procId: string) => Math.min(...priceRows(procId, 'es').map((r) => r.price));
 export const topPrice = (r: PriceRow) => r.priceTo ?? r.price;

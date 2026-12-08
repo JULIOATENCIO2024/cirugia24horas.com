@@ -8,7 +8,8 @@ import Faq from './Faq.astro';
 import Doctors from './Doctors.astro';
 import { site, pen, usd, waLink, type Lang } from '../data/site';
 import { procedures, procById, specById, type Faq as F } from '../data/catalog';
-import { priceRows, highestRow, topPrice, guideAt, guidesOf, wpFaqs, url, pages } from '../lib/data';
+import { variants } from '../data/catalog-extra';
+import { priceRows, highestRow, topPrice, guideAt, guidesOf, wpFaqs, url, pages, allInclusiveSL, blogPosts } from '../lib/data';
 import { orgId } from '../lib/schema';
 import { L } from '../lib/i18n';
 
@@ -27,7 +28,7 @@ const how = p.own || (p.gi ?? 0) !== 0 ? null : g(1);
 const cand = g(4), risks = g(5), recov = g(6), intl = g(3);
 
 // Biblia 8-dic-2026: en apéndice y prótesis de rodilla Santa Lucía es todo incluido; no presentar a Raimondi como la más económica.
-const slAll = ['apendice', 'protesis-de-rodilla'].includes(id) ? rows.find((r) => r.clinic === 'santa-lucia') : undefined;
+const slAll = allInclusiveSL.has(id) ? rows.find((r) => r.clinic === 'santa-lucia') : undefined;
 const tldr = slAll
   ? (lang === 'es'
     ? `${p.es} en Lima: en Clínica Santa Lucía cuesta ${pen(slAll.price)} (≈ ${usd(slAll.price)}) con paquete todo incluido. En otras clínicas el precio va hasta ${pen(hi.price)} (≈ ${usd(hi.price)}) en ${hi.name} y los exámenes previos pueden cobrarse aparte. El mismo equipo quirúrgico opera en todas las sedes; la evaluación inicial es sin costo y la indicación la define el especialista.`
@@ -36,18 +37,25 @@ const tldr = slAll
   ? `${p.es} en Lima cuesta desde ${pen(lo.price)} (≈ ${usd(lo.price)}) en ${lo.name} hasta ${pen(hi.price)} (≈ ${usd(hi.price)}) en ${hi.name}, según la clínica que elijas. El mismo equipo quirúrgico opera en todas las sedes; la evaluación inicial es sin costo y la indicación la define el especialista.`
   : `${p.en} in Lima, Peru costs from ${usd(lo.price)} (${pen(lo.price)}) at ${lo.name} to ${usd(hi.price)} (${pen(hi.price)}) at ${hi.name}, depending on the clinic you choose. The same surgical team operates at every clinic; the initial evaluation is free and the specialist decides the indication.`;
 
-const short = lang === 'es' ? p.shortEs ?? p.es : p.en;
-const title = lang === 'es' ? `${short} en Lima: precio desde ${pen(lo.price)}` : `${p.en} in Peru: Cost from ${usd(lo.price)}`;
+// En minúsculas salvo que el nombre tenga siglas (CPRE): «Precio de CPRE con SpyGlass».
+const lc = (t: string) => (/[A-Z]{2}/.test(t) ? t : t.toLowerCase());
+const short = lang === 'es' ? p.shortEs ?? p.es : p.shortEn ?? p.en;
+const title = lang === 'es' ? `${short} en Lima: precio desde ${pen(lo.price)}` : `${short} in Peru: Cost from ${usd(lo.price)}`;
 const description = (lang === 'es'
-  ? `Precio de ${p.es.toLowerCase()} en ${rows.length} clínicas de Lima: desde ${pen(lo.price)} (≈ ${usd(lo.price)}) hasta ${pen(hi.price)}. Mismo equipo quirúrgico y evaluación sin costo.`
+  ? `Precio de ${lc(p.es)} en ${rows.length} clínicas de Lima: desde ${pen(lo.price)} (≈ ${usd(lo.price)}) hasta ${pen(hi.price)}. Mismo equipo quirúrgico y evaluación sin costo.`
   : `${p.en} cost in Peru at ${rows.length} clinics in Lima: from ${usd(lo.price)} to ${usd(hi.price)} (${pen(lo.price)}–${pen(hi.price)}). Same surgical team, free evaluation.`);
 
 const dedupe = (list: F[]) => list.filter((f, i) => list.findIndex((x) => x.q === f.q) === i);
 const faqs: F[] = dedupe(lang === 'es'
-  ? [...wpFaqs(id), ...(g(12)?.faqs ?? []), ...(g(2)?.faqs ?? [])]
+  ? [...wpFaqs(id), ...(p.own?.es.faqs ?? []), ...(g(12)?.faqs ?? []), ...(g(2)?.faqs ?? [])]
   : [...(p.own?.en.faqs ?? []), ...[0, 2, 3, 6, 12].flatMap((i) => g(i)?.faqs ?? [])]).slice(0, 10);
 
-const related = guidesOf(p.guide, lang);
+const related = guidesOf(p.guide ?? p.relGuide, lang);
+const own = p.own?.[lang];
+const vs = variants[id];
+const vCols = [['raimondi', 'Clínica Raimondi'], ['santa-lucia', lang === 'es' ? 'Clínica Santa Lucía y marcas de especialidad' : 'Clínica Santa Lucía and specialty brands'], ['higuereta', 'Clínica Higuereta'], ['inca', 'Clínica Del Inca']] as const;
+const vColsUsed = vs ? vCols.filter(([k]) => vs.items.some((x) => x.prices[k] != null)) : [];
+const relPosts = lang === 'es' ? (p.relPosts ?? []).map((slug) => blogPosts.find((b) => b.slug === slug)).filter((b) => !!b) : [];
 const siblings = procedures.filter((x) => x.specialty === p.specialty && x.id !== id);
 const pathEs = url.proc(p, 'es'), pathEn = url.proc(p, 'en');
 const wa = waLink(s.waProc(name));
@@ -110,11 +118,41 @@ const service = {
 
   <section id="precios">
     <div class="wrap">
-      <h2>{lang === 'es' ? `Precio de ${p.es.toLowerCase()} por clínica` : `${p.en} cost by clinic`}</h2>
+      <h2>{lang === 'es' ? `Precio de ${lc(p.es)} por clínica` : `${p.en} cost by clinic`}</h2>
       <p class="sub">{lang === 'es'
         ? 'Mismo equipo médico, distintos entornos: compara precio, qué incluye y el respaldo de cada sede, y elige según tu caso y tu presupuesto.'
         : 'Same medical team, different settings: compare price, what is included and the backing of each clinic, and choose according to your case and budget.'}</p>
       <PriceTable proc={id} lang={lang} />
+      {vs && (
+        <>
+          <h3 style="margin-top:28px">{lang === 'es' ? 'Precio por técnica o variante' : 'Price by technique or option'}</h3>
+          <div class="table-wrap">
+            <table>
+              <caption class="sr">{lang === 'es' ? `Precio por técnica o variante: ${p.es}` : `Price by technique or option: ${p.en}`}</caption>
+              <thead><tr><th scope="col">{lang === 'es' ? 'Técnica o variante' : 'Technique or option'}</th>{vColsUsed.map(([, n]) => <th scope="col">{n}</th>)}</tr></thead>
+              <tbody>
+                {vs.items.map((x) => (
+                  <tr>
+                    <td>{x.href ? <a href={url.proc(procById(x.href), lang)}><b>{x[lang]}</b></a> : <b>{x[lang]}</b>}</td>
+                    {vColsUsed.map(([k]) => {
+                      const n = x.prices[k];
+                      return <td class="pr">{n == null ? '—' : <>{lang === 'es' ? pen(n) : usd(n)}<small>{lang === 'es' ? `≈ ${usd(n)}` : pen(n)}</small></>}</td>;
+                    })}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {vs.note && <p class="note">{vs.note[lang]}</p>}
+        </>
+      )}
+      {own?.includes && (
+        <div class="info">
+          <b>{lang === 'es' ? `Qué incluye el precio (${own.includesAt ?? 'Clínica Santa Lucía y marcas de especialidad'})` : `What the price includes (${own.includesAt ?? 'Clínica Santa Lucía and specialty brands'})`}:</b> {own.includes}
+          {own.excludes && <><br><b>{lang === 'es' ? 'Se paga aparte' : 'Paid separately'}:</b> {own.excludes}</>}
+          {own.extra && <><br>{own.extra}</>}
+        </div>
+      )}
       <div class="info">
         <b>{s.financing}:</b> {lang === 'es'
           ? <>puedes organizar el pago de tu cirugía con <a href={site.financing.url} target="_blank" rel="noopener">{site.financing.name}</a>. Pregúntanos por las condiciones al cotizar.</>
@@ -126,13 +164,13 @@ const service = {
   <section class="alt">
     <div class="wrap split">
       <div class="prose">
-        <h2>{lang === 'es' ? `¿Qué es ${p.es.toLowerCase().startsWith('cirug') ? 'la ' : ''}${p.es.toLowerCase()}?` : `What is ${p.en.toLowerCase().startsWith('d&c') ? 'a D&C' : p.en.toLowerCase()}?`}</h2>
+        <h2>{p.whatIs ? p.whatIs[lang] : lang === 'es' ? `¿Qué es ${p.es.toLowerCase().startsWith('cirug') ? 'la ' : ''}${p.es.toLowerCase()}?` : `What is ${p.en.toLowerCase().startsWith('d&c') ? 'a D&C' : p.en.toLowerCase()}?`}</h2>
         {p.own ? <><p>{p.own[lang].about}</p><p>{p.own[lang].how}</p></> : <Fragment set:html={about?.bodyHtml} />}
         {how && <Fragment set:html={how.bodyHtml} />}
       </div>
       <div class="panel">
         <h2>{lang === 'es' ? '¿Soy candidato?' : 'Am I a candidate?'}</h2>
-        <p>{cand?.tldr ?? (lang === 'es' ? 'La indicación la define el especialista tras evaluar tu caso y tus exámenes.' : 'The specialist decides the indication after reviewing your case and tests.')}</p>
+        <p>{cand?.tldr ?? own?.when ?? (lang === 'es' ? 'La indicación la define el especialista tras evaluar tu caso y tus exámenes.' : 'The specialist decides the indication after reviewing your case and tests.')}</p>
         <div class="cta" style="margin-top:16px"><a class="btn btn-wa" href={wa} data-cta="whatsapp" target="_blank" rel="noopener">{lang === 'es' ? 'Enviar mis exámenes' : 'Send my medical records'}</a></div>
       </div>
     </div>
@@ -151,7 +189,9 @@ const service = {
         <h2>{lang === 'es' ? 'Riesgos y recuperación' : 'Risks and recovery'}</h2>
         {risks && <p>{risks.tldr}</p>}
         {recov && <p>{recov.tldr}</p>}
-        {!risks && <p>{lang === 'es' ? 'Como toda cirugía, tiene riesgos que el especialista te explica en la consulta. La recuperación depende de la técnica y de tu caso.' : 'Like any surgery it carries risks, which the specialist explains during the consultation. Recovery depends on the technique and your case.'}</p>}
+        {!risks && own?.risks && <p>{own.risks}</p>}
+        {!recov && own?.recovery && <p>{own.recovery}</p>}
+        {!risks && !own?.risks && <p>{lang === 'es' ? 'Como toda cirugía, tiene riesgos que el especialista te explica en la consulta. La recuperación depende de la técnica y de tu caso.' : 'Like any surgery it carries risks, which the specialist explains during the consultation. Recovery depends on the technique and your case.'}</p>}
       </div>
     </div>
   </section>
@@ -171,6 +211,15 @@ const service = {
       <div class="wrap">
         <h2>{s.related}</h2>
         <ul class="links">{related.map((x) => <li><a href={url.guide(x, lang)}>{x.title}</a></li>)}</ul>
+      </div>
+    </section>
+  )}
+
+  {relPosts.length > 0 && (
+    <section class={related.length > 0 ? undefined : 'alt'}>
+      <div class="wrap">
+        <h2>{s.alsoRead}</h2>
+        <ul class="links">{relPosts.map((b) => <li><a href={b!.url}>{b!.title}</a></li>)}</ul>
       </div>
     </section>
   )}

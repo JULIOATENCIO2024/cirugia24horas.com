@@ -1,6 +1,6 @@
 ---
 // Comparador de precios por clínica (el activo único del BUILD): soles publicados + dólares referenciales.
-import { priceRows } from '../lib/data';
+import { priceRows, allInclusiveSL } from '../lib/data';
 import { site, pen, usd, waLink, type Lang } from '../data/site';
 import { L } from '../lib/i18n';
 import { procById } from '../data/catalog';
@@ -12,8 +12,7 @@ const p = procById(proc);
 const name = lang === 'es' ? p.es : p.en;
 const rows = priceRows(proc, lang);
 // Biblia 8-dic-2026: en apéndice y prótesis de rodilla Santa Lucía es todo incluido; no destacar a Raimondi como la más económica.
-const NO_BADGE = new Set(['apendice', 'protesis-de-rodilla']);
-const cheapest = NO_BADGE.has(proc) ? undefined : rows[0]?.price;
+const cheapest = allInclusiveSL.has(proc) ? undefined : rows[0]?.price;
 const first = (n: number) => (lang === 'es' ? pen(n) : usd(n));
 const second = (n: number) => (lang === 'es' ? `≈ ${usd(n)}` : pen(n));
 const wa = (clinic: string) => waLink(lang === 'es' ? `Hola, quiero una cotización para ${p.es} en ${clinic}.` : `Hello, I would like a quote for ${p.en} at ${clinic} in Lima, Peru.`);
