@@ -10,7 +10,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 4000,
+    "price": 4500,
     "tagline": "Precios justos para una cirugía segura.",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -34,7 +34,7 @@
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 4200,
+    "price": 5000,
     "tagline": "Tu salud primero, con atención inmediata.",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
@@ -59,7 +59,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 5000,
+    "price": 5500,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -84,7 +84,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 6500,
+    "price": 7300,
     "tagline": "Cirugía segura en buenas manos.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -109,7 +109,7 @@
     "label": "Opción premium",
     "name": "Del Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 8000,
+    "price": 9300,
     "tagline": "Excelencia en salud y experiencia premium.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -165,7 +165,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 7500,
+    "price": 7000,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -215,7 +215,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 8500,
+    "price": 8000,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -240,7 +240,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 10000,
+    "price": 9800,
     "tagline": "Cirugía segura en buenas manos.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -265,7 +265,7 @@
     "label": "Opción premium",
     "name": "Inka",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 10000,
+    "price": 11800,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -344,7 +344,7 @@
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 7500,
+    "price": 7000,
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
@@ -368,7 +368,7 @@
     "label": "Opción especializada",
     "name": "Urológica",
     "img": "URL_DE_TU_IMAGEN_UROLOGICA_AQUI",
-    "price": 8500,
+    "price": 7500,
     "tagline": "Expertos en tu salud urológica",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -388,22 +388,53 @@
     }
    },
    {
-    "label": "Opción directa",
-    "name": "Cirugía 24 Horas",
-    "img": "URL_DE_TU_IMAGEN_CIRUGIA_24_HORAS_AQUI",
-    "price": 4050,
-    "tagline": "Evaluación rápida para cálculos renales",
+    "label": "Opción reconocida/UCI",
+    "name": "Higuereta",
+    "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
+    "price": 9300,
+    "tagline": "Seguridad, cuidado y privacidad en un solo lugar",
     "fields": {
-     "Evaluación": "Según caso clínico",
-     "Citas": "Coordinación por WhatsApp",
-     "Ubicación": "Lima",
-     "Especialidad": "Cálculos renales",
-     "Consulta": "Por confirmar",
-     "Atención": "Orientación médica",
-     "Coordinación": "Evaluación y orientación según diagnóstico",
-     "Pacientes": "Nacionales",
-     "Procedimiento": "Según evaluación médica",
-     "Seguimiento": "Según indicación del especialista"
+     "Pre operatorios": "Sí incluye",
+     "Consulta": "S/ 100",
+     "Ubicación": "Miraflores",
+     "Citas": "Previa cita",
+     "Habitación": "Privada",
+     "Pacientes": "Nacionales e internacionales",
+     "Consulta Dr. Atencio": "Sí",
+     "Horario presencial": "12 pm a 7 pm, programada, lunes a sábado",
+     "Citas virtuales": "Sí",
+     "Cirugía programada": "Sí",
+     "Emergencia": "No",
+     "Ambulancia": "Sí",
+     "Banco de sangre": "Sí, tipo I",
+     "UCI": "Sí",
+     "Torre laparoscópica": "Stryker, modelo 1599, cámara StrykeCam HD",
+     "Hospitalización": "1 día"
+    }
+   },
+   {
+    "label": "Opción premium",
+    "name": "Del Inca",
+    "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
+    "price": 11300,
+    "tagline": "Cirugía premium para una experiencia superior",
+    "fields": {
+     "Pre operatorios": "Sí incluye",
+     "Consulta": "S/ 100",
+     "Ubicación": "Miraflores",
+     "Citas": "Previa cita",
+     "Habitación": "Suite",
+     "Pacientes": "Nacionales e internacionales",
+     "Consulta Dr. Atencio": "Sí",
+     "Horario presencial": "12 pm a 7 pm, programada, lunes a sábado",
+     "Citas virtuales": "Sí",
+     "Cirugía programada": "Sí",
+     "Emergencia": "No",
+     "Ambulancia": "Sí",
+     "Banco de sangre": "Sí, tipo II",
+     "UCI": "Sí",
+     "Torre laparoscópica": "Stryker, modelo 1699, cámara StrykeCam 4K",
+     "Hospitalización": "1 día"
     }
    }
   ],
@@ -488,7 +519,7 @@
     "label": "Opción traumatológica",
     "name": "Traumatológica",
     "img": "URL_DE_TU_IMAGEN_TRAUMATOLOGICA_AQUI",
-    "price": 6500,
+    "price": 6000,
     "tagline": "Recupera tu movilidad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -511,7 +542,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 8000,
+    "price": 7800,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -535,7 +566,7 @@
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 8500,
+    "price": 9800,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -590,7 +621,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 8000,
+    "price": 8500,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -637,7 +668,7 @@
     "label": "Opción especializada",
     "name": "Plástica",
     "img": "URL_DE_TU_IMAGEN_CLINICA_PLASTICA_AQUI",
-    "price": 10000,
+    "price": 9500,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -660,7 +691,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 11500,
+    "price": 11300,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -684,7 +715,7 @@
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 12000,
+    "price": 13300,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -739,7 +770,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 4000,
+    "price": 5000,
     "tagline": "Precios justos para una cirugía segura.",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -763,7 +794,7 @@
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 4200,
+    "price": 5500,
     "tagline": "Tu salud primero, con atención inmediata.",
     "fields": {
      "Pre operatorios": "No incluye - S/ 520",
@@ -788,7 +819,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 5000,
+    "price": 6000,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -813,7 +844,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 6500,
+    "price": 7800,
     "tagline": "Cirugía segura en buenas manos.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -838,7 +869,7 @@
     "label": "Opción premium",
     "name": "Del Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 8000,
+    "price": 9800,
     "tagline": "Excelencia en salud y experiencia premium.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -894,7 +925,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 4000,
+    "price": 4500,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -911,7 +942,8 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 6000
    },
    {
     "label": "Opción inmediata",
@@ -935,13 +967,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 6500
    },
    {
     "label": "Opción ginecológica",
     "name": "Gineco NOVO Q",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 6000,
+    "price": 5500,
     "tagline": "Entenderte es prioridad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -958,13 +991,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 7000
    },
    {
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 7500,
+    "price": 7300,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -982,13 +1016,14 @@
      "Banco de sangre": "Sí, tipo I",
      "UCI": "Sí",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 8800
    },
    {
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 8000,
+    "price": 9300,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1006,7 +1041,8 @@
      "Banco de sangre": "Sí, tipo II",
      "UCI": "Sí",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 10800
    }
   ],
   "faqs": [
@@ -1092,7 +1128,7 @@
     "label": "Opción traumatológica",
     "name": "Traumatológica",
     "img": "URL_DE_TU_IMAGEN_TRAUMATOLOGICA_AQUI",
-    "price": 6500,
+    "price": 6000,
     "tagline": "Recupera tu movilidad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -1110,13 +1146,13 @@
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
     },
-    "priceTo": 11500
+    "priceTo": 11000
    },
    {
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 7500,
+    "price": 7800,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1135,13 +1171,13 @@
      "UCI": "Sí",
      "Hospitalización": "Según evaluación médica."
     },
-    "priceTo": 13000
+    "priceTo": 12800
    },
    {
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 8500,
+    "price": 9800,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1160,7 +1196,7 @@
      "UCI": "Sí",
      "Hospitalización": "Según evaluación médica."
     },
-    "priceTo": 13500
+    "priceTo": 14800
    }
   ],
   "faqs": [
@@ -1197,7 +1233,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 2500,
+    "price": 2200,
     "tagline": "Precios justos para una cirugía segura.",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -1246,7 +1282,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 3000,
+    "price": 3200,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -1271,7 +1307,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 4500,
+    "price": 5000,
     "tagline": "Cirugía segura en buenas manos.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1296,7 +1332,7 @@
     "label": "Opción premium",
     "name": "Del Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 6000,
+    "price": 7000,
     "tagline": "Excelencia en salud y experiencia premium.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1352,7 +1388,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 3500,
+    "price": 3000,
     "tagline": "Precios justos para una cirugía segura.",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -1376,7 +1412,7 @@
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 3700,
+    "price": 3500,
     "tagline": "Tu salud primero, con atención inmediata.",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
@@ -1426,7 +1462,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 5500,
+    "price": 5800,
     "tagline": "Cirugía segura en buenas manos.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1451,7 +1487,7 @@
     "label": "Opción premium",
     "name": "Del Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 7000,
+    "price": 7800,
     "tagline": "Excelencia en salud y experiencia premium.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1507,7 +1543,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 2500,
+    "price": 2200,
     "tagline": "Precios justos para una cirugía segura.",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -1556,7 +1592,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 3000,
+    "price": 3200,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -1581,7 +1617,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 4500,
+    "price": 5000,
     "tagline": "Cirugía segura en buenas manos.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1606,7 +1642,7 @@
     "label": "Opción premium",
     "name": "Del Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 6000,
+    "price": 7000,
     "tagline": "Excelencia en salud y experiencia premium.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1662,7 +1698,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 6500,
+    "price": 6000,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -1709,7 +1745,7 @@
     "label": "Opción ginecológica",
     "name": "Gineco NOVO Q",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 7700,
+    "price": 7000,
     "tagline": "Entenderte es prioridad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -1732,7 +1768,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 9000,
+    "price": 8800,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1756,7 +1792,7 @@
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 9500,
+    "price": 10800,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1860,7 +1896,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 7500,
+    "price": 7000,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -1885,7 +1921,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 9000,
+    "price": 8800,
     "tagline": "Cirugía segura en buenas manos.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1910,7 +1946,7 @@
     "label": "Opción premium",
     "name": "Del Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 10000,
+    "price": 10800,
     "tagline": "Excelencia en salud y experiencia premium.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1966,7 +2002,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 7500,
+    "price": 5500,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -1983,13 +2019,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 8500
    },
    {
     "label": "Opción especializada",
     "name": "Cabeza y Cuello",
     "img": "URL_DE_TU_IMAGEN_CABEZA_Y_CUELLO_AQUI",
-    "price": 9000,
+    "price": 6500,
     "tagline": "Especialistas en cirugía de tiroides",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -2006,13 +2043,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 9500
    },
    {
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 8000,
+    "price": 6000,
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
@@ -2030,13 +2068,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 9000
    },
    {
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 10500,
+    "price": 8300,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -2054,13 +2093,14 @@
      "Banco de sangre": "Sí, tipo I.",
      "UCI": "Sí",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 11300
    },
    {
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 11000,
+    "price": 10300,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -2078,7 +2118,8 @@
      "Banco de sangre": "Sí, tipo II.",
      "UCI": "Sí",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 13300
    }
   ],
   "faqs": [
@@ -2132,7 +2173,8 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 5500
    },
    {
     "label": "Opción inmediata",
@@ -2156,13 +2198,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 6000
    },
    {
     "label": "Opción traumatológica",
     "name": "Traumatología",
     "img": "URL_DE_TU_IMAGEN_TRAUMATOLOGIA_AQUI",
-    "price": 4500,
+    "price": 4000,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -2179,13 +2222,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 6500
    },
    {
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 6000,
+    "price": 5800,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -2203,13 +2247,14 @@
      "Banco de sangre": "Sí, tipo I.",
      "UCI": "Sí",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 8300
    },
    {
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 6500,
+    "price": 7800,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -2227,7 +2272,8 @@
      "Banco de sangre": "Sí, tipo II.",
      "UCI": "Sí",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 10300
    }
   ],
   "faqs": [
@@ -2264,7 +2310,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 5000,
+    "price": 7000,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -2287,7 +2333,7 @@
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 5500,
+    "price": 7500,
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
@@ -2311,7 +2357,7 @@
     "label": "Opción cardiovascular",
     "name": "Cardiovascular",
     "img": "URL_DE_TU_IMAGEN_CARDIOVASCULAR_AQUI",
-    "price": 6500,
+    "price": 8000,
     "tagline": "Soluciones reales para tu salud",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -2334,7 +2380,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 8000,
+    "price": 9800,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -2358,7 +2404,7 @@
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 8500,
+    "price": 11800,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -2421,7 +2467,7 @@
     "label": "",
     "name": "Urológica",
     "img": "",
-    "price": 4500,
+    "price": 3500,
     "tagline": "Expertos en tu salud urológica",
     "fields": {}
    },
@@ -2429,7 +2475,7 @@
     "label": "",
     "name": "Higuereta",
     "img": "",
-    "price": 5500,
+    "price": 5300,
     "tagline": "Cirúgia segura en buenas manos",
     "fields": {}
    },
@@ -2437,7 +2483,7 @@
     "label": "",
     "name": "Inka",
     "img": "",
-    "price": 6500,
+    "price": 7300,
     "tagline": "Precios justos",
     "fields": {}
    },
@@ -2445,7 +2491,7 @@
     "label": "",
     "name": "Santa Lucia",
     "img": "",
-    "price": 3500,
+    "price": 3000,
     "tagline": "Tu salud primero",
     "fields": {}
    }
@@ -2484,7 +2530,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 7000,
+    "price": 6500,
     "tagline": "Cirugía segura al precio justo",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -2508,7 +2554,7 @@
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 7500,
+    "price": 7000,
     "tagline": "Opérate hoy, disfruta mañana",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
@@ -2533,7 +2579,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 8500,
+    "price": 7500,
     "tagline": "Cirugías seguras en manos expertas",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -2558,7 +2604,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 10000,
+    "price": 9300,
     "tagline": "Seguridad, cuidado y privacidad en un solo lugar",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -2583,7 +2629,7 @@
     "label": "Opción premium",
     "name": "Del Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 11000,
+    "price": 11300,
     "tagline": "Cirugía premium para una experiencia superior",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -2656,13 +2702,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 6500
    },
    {
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 5000,
+    "price": 5500,
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
@@ -2680,7 +2727,8 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 7000
    },
    {
     "label": "Opción ginecológica",
@@ -2703,13 +2751,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 7500
    },
    {
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 7500,
+    "price": 7800,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -2727,13 +2776,14 @@
      "Banco de sangre": "Sí, tipo I.",
      "UCI": "Sí",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 9300
    },
    {
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 9000,
+    "price": 9800,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -2751,7 +2801,8 @@
      "Banco de sangre": "Sí, tipo II.",
      "UCI": "Sí",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 11300
    }
   ],
   "faqs": [
@@ -2785,25 +2836,10 @@
   "intro": "",
   "cards": [
    {
-    "label": "Opción directa",
-    "name": "Cirugía 24 Horas",
-    "img": "URL_DE_TU_IMAGEN_CIRUGIA_24_HORAS_AQUI",
-    "price": 4050,
-    "tagline": "Cirugía segura en buenas manos",
-    "fields": {
-     "Precio": "Referencial, puede variar según evaluación médica.",
-     "Atención": "Orientación rápida",
-     "Especialidad": "CPRE",
-     "Beneficio principal": "Cirugía segura en buenas manos.",
-     "Evaluación": "Según diagnóstico médico.",
-     "Disponibilidad": "Consultar por WhatsApp."
-    }
-   },
-   {
     "label": "Opción accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 3000,
+    "price": 2900,
     "tagline": "Precios justos",
     "fields": {
      "Precio": "Referencial, puede variar según evaluación médica.",
@@ -2818,7 +2854,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "URL_DE_TU_IMAGEN_GASTROENTEROLOGICA_AQUI",
-    "price": 3500,
+    "price": 3900,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Precio": "Referencial, puede variar según evaluación médica.",
@@ -2833,7 +2869,7 @@
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 3300,
+    "price": 3400,
     "tagline": "Tu salud primero",
     "fields": {
      "Precio": "Referencial, puede variar según evaluación médica.",
@@ -2842,6 +2878,56 @@
      "Beneficio principal": "Tu salud primero.",
      "Evaluación": "Según diagnóstico médico.",
      "Disponibilidad": "Consultar por WhatsApp."
+    }
+   },
+   {
+    "label": "Opción reconocida/UCI",
+    "name": "Higuereta",
+    "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
+    "price": 5700,
+    "tagline": "Seguridad, cuidado y privacidad en un solo lugar",
+    "fields": {
+     "Pre operatorios": "Sí incluye",
+     "Consulta": "S/ 100",
+     "Ubicación": "Miraflores",
+     "Citas": "Previa cita",
+     "Habitación": "Privada",
+     "Pacientes": "Nacionales e internacionales",
+     "Consulta Dr. Atencio": "Sí",
+     "Horario presencial": "12 pm a 7 pm, programada, lunes a sábado",
+     "Citas virtuales": "Sí",
+     "Cirugía programada": "Sí",
+     "Emergencia": "No",
+     "Ambulancia": "Sí",
+     "Banco de sangre": "Sí, tipo I",
+     "UCI": "Sí",
+     "Torre laparoscópica": "Stryker, modelo 1599, cámara StrykeCam HD",
+     "Hospitalización": "1 día"
+    }
+   },
+   {
+    "label": "Opción premium",
+    "name": "Del Inca",
+    "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
+    "price": 7700,
+    "tagline": "Cirugía premium para una experiencia superior",
+    "fields": {
+     "Pre operatorios": "Sí incluye",
+     "Consulta": "S/ 100",
+     "Ubicación": "Miraflores",
+     "Citas": "Previa cita",
+     "Habitación": "Suite",
+     "Pacientes": "Nacionales e internacionales",
+     "Consulta Dr. Atencio": "Sí",
+     "Horario presencial": "12 pm a 7 pm, programada, lunes a sábado",
+     "Citas virtuales": "Sí",
+     "Cirugía programada": "Sí",
+     "Emergencia": "No",
+     "Ambulancia": "Sí",
+     "Banco de sangre": "Sí, tipo II",
+     "UCI": "Sí",
+     "Torre laparoscópica": "Stryker, modelo 1699, cámara StrykeCam 4K",
+     "Hospitalización": "1 día"
     }
    }
   ],
@@ -2879,7 +2965,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 10000,
+    "price": 10500,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -2926,7 +3012,7 @@
     "label": "Opción especializada",
     "name": "Cardiovascular",
     "img": "URL_DE_TU_IMAGEN_CARDIOVASCULAR_AQUI",
-    "price": 12000,
+    "price": 11500,
     "tagline": "Soluciones reales para tu salud",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -2950,7 +3036,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 13500,
+    "price": 13300,
     "tagline": "Tecnología quirúrgica avanzada",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -2974,7 +3060,7 @@
     "label": "Opción premium",
     "name": "Del Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 14000,
+    "price": 15300,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -3037,7 +3123,7 @@
     "label": "",
     "name": "Urológica",
     "img": "",
-    "price": 4500,
+    "price": 3500,
     "tagline": "Expertos en tu salud urológica",
     "fields": {}
    },
@@ -3045,7 +3131,7 @@
     "label": "",
     "name": "Higuereta",
     "img": "",
-    "price": 5500,
+    "price": 5300,
     "tagline": "Cirúgia segura en buenas manos",
     "fields": {}
    },
@@ -3053,7 +3139,7 @@
     "label": "",
     "name": "Inka",
     "img": "",
-    "price": 6500,
+    "price": 7300,
     "tagline": "Precios justos",
     "fields": {}
    },
@@ -3061,7 +3147,7 @@
     "label": "",
     "name": "Santa Lucia",
     "img": "",
-    "price": 3500,
+    "price": 3000,
     "tagline": "Tu salud primero",
     "fields": {}
    }
@@ -3100,7 +3186,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 6000,
+    "price": 5500,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -3117,7 +3203,8 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 6500
    },
    {
     "label": "Opción inmediata",
@@ -3141,13 +3228,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 7000
    },
    {
     "label": "Opción ginecológica",
     "name": "Gineco NOVO Q",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 7000,
+    "price": 6500,
     "tagline": "Entenderte es prioridad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3164,13 +3252,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 7500
    },
    {
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 8500,
+    "price": 8300,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -3188,13 +3277,14 @@
      "Banco de sangre": "Sí, tipo I.",
      "UCI": "Sí",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 9300
    },
    {
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 9000,
+    "price": 10300,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -3212,7 +3302,8 @@
      "Banco de sangre": "Sí, tipo II.",
      "UCI": "Sí",
      "Hospitalización": "1 día"
-    }
+    },
+    "priceTo": 11300
    }
   ],
   "faqs": [
@@ -3249,7 +3340,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 3000,
+    "price": 3500,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -3296,7 +3387,7 @@
     "label": "Opción ginecológica",
     "name": "Gineco NOVO Q",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 5000,
+    "price": 4500,
     "tagline": "Entenderte es prioridad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3319,7 +3410,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 6500,
+    "price": 6300,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -3343,7 +3434,7 @@
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 7000,
+    "price": 8300,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -3398,7 +3489,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 4000,
+    "price": 3500,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -3421,7 +3512,7 @@
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 5000,
+    "price": 4000,
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
@@ -3445,7 +3536,7 @@
     "label": "Opción especializada",
     "name": "Plástica",
     "img": "URL_DE_TU_IMAGEN_CLINICA_PLASTICA_AQUI",
-    "price": 6000,
+    "price": 4500,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3468,7 +3559,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 6000,
+    "price": 6300,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -3492,7 +3583,7 @@
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 8000,
+    "price": 8300,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -3596,7 +3687,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 12000,
+    "price": 12500,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3621,7 +3712,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 12500,
+    "price": 14300,
     "tagline": "Cirugía segura en buenas manos.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -3646,7 +3737,7 @@
     "label": "Opción premium",
     "name": "Inka",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 15000,
+    "price": 16300,
     "tagline": "Excelencia en salud y experiencia premium.",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -3702,7 +3793,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 8500,
+    "price": 9500,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3730,7 +3821,7 @@
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 8500,
+    "price": 10000,
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3759,7 +3850,7 @@
     "label": "Opción especializada",
     "name": "Urológica",
     "img": "URL_DE_TU_IMAGEN_UROLOGICA_AQUI",
-    "price": 8500,
+    "price": 10500,
     "tagline": "Expertos en tu salud urológica",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3787,7 +3878,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 10000,
+    "price": 12300,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3816,7 +3907,7 @@
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 11000,
+    "price": 14300,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3923,7 +4014,7 @@
     "label": "Opción traumatológica",
     "name": "Traumatológica",
     "img": "URL_DE_TU_IMAGEN_TRAUMATOLOGICA_AQUI",
-    "price": 13000,
+    "price": 12000,
     "tagline": "Recupera tu movilidad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3946,7 +4037,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 14500,
+    "price": 13800,
     "tagline": "Tecnología quirúrgica avanzada",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -3970,7 +4061,7 @@
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 15000,
+    "price": 15800,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -4042,7 +4133,8 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 14500
    },
    {
     "label": "Opción inmediata",
@@ -4066,13 +4158,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 15000
    },
    {
     "label": "Opción traumatológica",
     "name": "Traumatológica",
     "img": "URL_DE_TU_IMAGEN_TRAUMATOLOGICA_AQUI",
-    "price": 14500,
+    "price": 14000,
     "tagline": "Recupera tu movilidad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -4089,13 +4182,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 15500
    },
    {
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 16000,
+    "price": 15800,
     "tagline": "Tecnología quirúrgica avanzada",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -4113,13 +4207,14 @@
      "Banco de sangre": "Sí, tipo I.",
      "UCI": "Sí",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 17300
    },
    {
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 16500,
+    "price": 17800,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -4137,7 +4232,8 @@
      "Banco de sangre": "Sí, tipo II.",
      "UCI": "Sí",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 19300
    }
   ],
   "faqs": [
@@ -4174,7 +4270,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 5000,
+    "price": 4500,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -4197,7 +4293,7 @@
     "label": "Opción especializada",
     "name": "Plástica",
     "img": "URL_DE_TU_IMAGEN_CLINICA_PLASTICA_AQUI",
-    "price": 7000,
+    "price": 5500,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -4220,7 +4316,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 8500,
+    "price": 7300,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -4244,7 +4340,7 @@
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 6000,
+    "price": 9300,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -4268,7 +4364,7 @@
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 9000,
+    "price": 5000,
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
@@ -4346,7 +4442,7 @@
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 6500,
+    "price": 6000,
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
@@ -4370,7 +4466,7 @@
     "label": "Opción estética especializada",
     "name": "Clínica Plástica",
     "img": "URL_DE_TU_IMAGEN_CLINICA_PLASTICA_AQUI",
-    "price": 7500,
+    "price": 6500,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -4393,7 +4489,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 9000,
+    "price": 8300,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -4417,7 +4513,7 @@
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 9500,
+    "price": 10300,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -4480,7 +4576,7 @@
     "label": "",
     "name": "Urológica",
     "img": "",
-    "price": 4500,
+    "price": 3500,
     "tagline": "Expertos en tu salud urológica",
     "fields": {}
    },
@@ -4488,7 +4584,7 @@
     "label": "",
     "name": "Higuereta",
     "img": "",
-    "price": 5500,
+    "price": 5300,
     "tagline": "Cirúgia segura en buenas manos",
     "fields": {}
    },
@@ -4496,7 +4592,7 @@
     "label": "",
     "name": "Inka",
     "img": "",
-    "price": 6500,
+    "price": 7300,
     "tagline": "Precios justos",
     "fields": {}
    },
@@ -4504,7 +4600,7 @@
     "label": "",
     "name": "Santa Lucia",
     "img": "",
-    "price": 3500,
+    "price": 3000,
     "tagline": "Tu salud primero",
     "fields": {}
    }
@@ -4617,7 +4713,7 @@
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 4500,
+    "price": 5000,
     "tagline": "Seguridad, cuidado y privacidad en un solo lugar",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -4642,7 +4738,7 @@
     "label": "Opción premium",
     "name": "Del Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 6000,
+    "price": 7000,
     "tagline": "Cirugía premium para una experiencia superior",
     "fields": {
      "Pre operatorios": "Sí incluye",
