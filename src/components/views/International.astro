@@ -79,7 +79,7 @@ const faqs = es ? [
       <div class="table-wrap">
         <table>
           <thead><tr><th scope="col">{es ? 'Procedimiento' : 'Procedure'}</th><th scope="col">{es ? 'Desde (US$)' : 'From (US$)'}</th><th scope="col">{es ? 'Desde (S/)' : 'From (S/)'}</th></tr></thead>
-          <tbody>{top.map((p) => <tr><td><a href={url.proc(p, lang)}><b>{es ? p.es : p.en}</b></a></td><td class="pr">{usd(minPrice(p.id))}</td><td>{pen(minPrice(p.id))}</td></tr>)}</tbody>
+          <tbody>{top.map((p) => <tr><td><a href={url.proc(p, lang)}><b>{es ? p.es : p.en}</b></a></td><td class="pr">{usd(minPrice(p.id))}<small class="igv">{s.noIgv}</small></td><td>{pen(minPrice(p.id))}</td></tr>)}</tbody>
         </table>
       </div>
       <p class="note">{s.fxNote(site.fx.usd, site.fx.date)} <a href={pages.prices[lang]}>{es ? 'Ver todos los precios' : 'See all prices'}</a></p>

@@ -51,8 +51,8 @@ const table = {
                 return (
                   <tr>
                     <td><a href={url.proc(p, lang)}><b>{nm(p)}</b></a></td>
-                    <td class="pr">{es ? pen(lo.price) : usd(lo.price)}<small>{es ? `≈ ${usd(lo.price)}` : pen(lo.price)}</small><span class="lvl">{lo.name}</span></td>
-                    <td class="pr">{es ? pen(hi.price) : usd(hi.price)}<small>{es ? `≈ ${usd(hi.price)}` : pen(hi.price)}</small><span class="lvl">{hi.name}</span></td>
+                    <td class="pr">{es ? pen(lo.price) : usd(lo.price)}<small>{es ? `≈ ${usd(lo.price)}` : pen(lo.price)}</small><small class="igv">{s.noIgv}</small><span class="lvl">{lo.name}</span></td>
+                    <td class="pr">{es ? pen(hi.price) : usd(hi.price)}<small>{es ? `≈ ${usd(hi.price)}` : pen(hi.price)}</small><small class="igv">{s.noIgv}</small><span class="lvl">{hi.name}</span></td>
                     <td>{r.length}</td>
                   </tr>
                 );

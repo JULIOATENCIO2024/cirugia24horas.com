@@ -47,7 +47,7 @@ const itemList = {
           {procedures.filter((p) => p.specialty === x.id).map((p) => (
             <div class="card">
               <h3><a href={url.proc(p, lang)}>{nm(p)}</a></h3>
-              <div class="price-from">{s.from} {price(minPrice(p.id))}</div>
+              <div class="price-from">{s.from} {price(minPrice(p.id))}<small class="igv">{s.noIgv}</small></div>
               <a class="more" href={url.proc(p, lang)}>{s.seePrice} →</a>
             </div>
           ))}

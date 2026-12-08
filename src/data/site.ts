@@ -95,7 +95,7 @@ export const clinics: Clinic[] = [
     },
   },
   {
-    id: 'higuereta', name: 'Clínica Higuereta', main: true, district: 'Surco', photo: '/img/clinicas/higuereta.webp',
+    id: 'higuereta', name: 'Clínica Higuereta', main: true, district: 'Miraflores', photo: '/img/clinicas/higuereta.webp',
     level: { es: 'UCI y comodidad', en: 'ICU and comfort' },
     profile: { es: 'Respaldo clínico institucional con UCI propia, habitaciones privadas y trayectoria reconocida.', en: 'Institutional backing with its own ICU, private rooms and a recognized track record.' },
     fit: { es: 'Tienes otras enfermedades, eres adulto mayor o tu caso requiere mayor respaldo institucional.', en: 'You have other conditions, are an older adult or your case needs more institutional backing.' },

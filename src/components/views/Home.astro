@@ -72,7 +72,7 @@ const faqs = es ? [
           <div class="card">
             <span class="tag">{es ? specialties.find((x) => x.id === p.specialty)!.es : specialties.find((x) => x.id === p.specialty)!.en}</span>
             <h3><a href={url.proc(p, lang)}>{es ? p.es : p.en}</a></h3>
-            <div class="price-from">{s.from} {price(minPrice(p.id))}<small>{alt(minPrice(p.id))}</small></div>
+            <div class="price-from">{s.from} {price(minPrice(p.id))}<small>{alt(minPrice(p.id))}</small><small class="igv">{s.noIgv}</small></div>
             <a class="more" href={url.proc(p, lang)}>{s.seePrice} →</a>
           </div>
         ))}

@@ -92,6 +92,7 @@ const service = {
       name: `${name} · ${r.name}`,
       price: r.price,
       priceCurrency: 'PEN',
+      priceSpecification: { '@type': 'PriceSpecification', price: r.price, priceCurrency: 'PEN', valueAddedTaxIncluded: false },
       availability: 'https://schema.org/InStock',
       seller: { '@type': 'MedicalClinic', name: r.name, address: { '@type': 'PostalAddress', addressLocality: r.district, addressRegion: 'Lima', addressCountry: 'PE' } },
     })),
@@ -103,6 +104,7 @@ const service = {
     <div class="wrap">
       <span class="kicker">{lang === 'es' ? sp.es : sp.en} · Lima, {lang === 'es' ? 'Perú' : 'Peru'}</span>
       <h1>{lang === 'es' ? <>{p.es} en Lima: <span class="hl">precio desde {pen(lo.price)}</span></> : <>{p.en} in Peru: <span class="hl">cost from {usd(lo.price)}</span></>}</h1>
+      <p class="igv">{s.noIgv}</p>
       <p class="answer"><b>{s.tldr}:</b> {tldr}</p>
       <div class="cta">
         <a class="btn btn-wa" href={wa} data-cta="whatsapp" target="_blank" rel="noopener">{lang === 'es' ? 'Cotizar por WhatsApp' : 'Get a quote on WhatsApp'}</a>
@@ -136,7 +138,7 @@ const service = {
                     <td>{x.href ? <a href={url.proc(procById(x.href), lang)}><b>{x[lang]}</b></a> : <b>{x[lang]}</b>}</td>
                     {vColsUsed.map(([k]) => {
                       const n = x.prices[k];
-                      return <td class="pr">{n == null ? '—' : <>{lang === 'es' ? pen(n) : usd(n)}<small>{lang === 'es' ? `≈ ${usd(n)}` : pen(n)}</small></>}</td>;
+                      return <td class="pr">{n == null ? '—' : <>{lang === 'es' ? pen(n) : usd(n)}<small>{lang === 'es' ? `≈ ${usd(n)}` : pen(n)}</small><small class="igv">{s.noIgv}</small></>}</td>;
                     })}
                   </tr>
                 ))}
