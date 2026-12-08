@@ -7,13 +7,13 @@
   "intro": "Compara clínicas, precios e infraestructura para tu cirugía de apéndice. Te ayudamos a elegir una opción segura, clara y adaptada a tu presupuesto.",
   "cards": [
    {
-    "label": "Opción más accesible",
+    "label": "Exámenes previos aparte",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
     "price": 4500,
     "tagline": "Precios justos para una cirugía segura.",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -31,13 +31,13 @@
     }
    },
    {
-    "label": "Opción inmediata",
+    "label": "Todo incluido",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
     "price": 5000,
     "tagline": "Tu salud primero, con atención inmediata.",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 550",
+     "Pre operatorios": "Sí incluye (todo incluido)",
      "Consulta": "S/ 50",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
@@ -59,7 +59,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 5500,
+    "price": 5000,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -162,31 +162,6 @@
   "intro": "",
   "cards": [
    {
-    "label": "Opción más accesible",
-    "name": "Raimondi",
-    "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 7000,
-    "tagline": "Precios justos",
-    "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
-     "Consulta": "S/ 50",
-     "Ubicación": "La Victoria",
-     "Citas": "Orden de llegada",
-     "Habitación": "Compartida",
-     "Pacientes": "Nacionales",
-     "Consulta Dr. Atencio": "No. Solo opera y da alta.",
-     "Horario presencial": "No hace consulta, solo opera y da alta.",
-     "Citas virtuales": "No",
-     "Cirugía programada": "No",
-     "Emergencia": "No",
-     "Ambulancia": "Sí, no incluida en el costo.",
-     "Banco de sangre": "No",
-     "UCI": "No",
-     "Torre laparoscópica": "Stryker, modelo 1599, cámara StrykeCam HD.",
-     "Hospitalización": "1 día"
-    }
-   },
-   {
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
@@ -208,81 +183,6 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Torre laparoscópica": "Stryker, modelo 1599, cámara StrykeCam HD.",
-     "Hospitalización": "1 día"
-    }
-   },
-   {
-    "label": "Opción especializada",
-    "name": "Gastroenterológica",
-    "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 8000,
-    "tagline": "Cirugía segura, resultados reales.",
-    "fields": {
-     "Pre operatorios": "No incluye",
-     "Consulta": "S/ 100",
-     "Ubicación": "San Isidro",
-     "Citas": "Previa cita",
-     "Habitación": "Privada",
-     "Pacientes": "Nacionales e internacionales",
-     "Consulta Dr. Atencio": "Sí",
-     "Horario presencial": "12 pm a 7 pm, programada de lunes a sábado.",
-     "Citas virtuales": "Sí",
-     "Cirugía programada": "Sí",
-     "Emergencia": "No",
-     "Ambulancia": "Sí",
-     "Banco de sangre": "No",
-     "UCI": "No",
-     "Torre laparoscópica": "Stryker, modelo 1599, cámara StrykeCam HD.",
-     "Hospitalización": "1 día"
-    }
-   },
-   {
-    "label": "Opción reconocida/UCI",
-    "name": "Higuereta",
-    "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 9800,
-    "tagline": "Cirugía segura en buenas manos.",
-    "fields": {
-     "Pre operatorios": "Sí incluye",
-     "Consulta": "S/ 100",
-     "Ubicación": "Miraflores",
-     "Citas": "Previa cita",
-     "Habitación": "Privada",
-     "Pacientes": "Nacionales e internacionales",
-     "Consulta Dr. Atencio": "Sí",
-     "Horario presencial": "12 pm a 7 pm, programada de lunes a sábado.",
-     "Citas virtuales": "Sí",
-     "Cirugía programada": "Sí",
-     "Emergencia": "No",
-     "Ambulancia": "Sí",
-     "Banco de sangre": "Sí, tipo I",
-     "UCI": "Sí",
-     "Torre laparoscópica": "Stryker, modelo 1599, cámara StrykeCam HD.",
-     "Hospitalización": "1 día"
-    }
-   },
-   {
-    "label": "Opción premium",
-    "name": "Inka",
-    "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 11800,
-    "tagline": "Excelencia en salud",
-    "fields": {
-     "Pre operatorios": "Sí incluye",
-     "Consulta": "S/ 100",
-     "Ubicación": "Miraflores",
-     "Citas": "Previa cita",
-     "Habitación": "Suite",
-     "Pacientes": "Nacionales e internacionales",
-     "Consulta Dr. Atencio": "Sí",
-     "Horario presencial": "12 pm a 7 pm, programada de lunes a sábado.",
-     "Citas virtuales": "Sí",
-     "Cirugía programada": "Sí",
-     "Emergencia": "No",
-     "Ambulancia": "Sí",
-     "Banco de sangre": "Sí, tipo II",
-     "UCI": "Sí",
-     "Torre laparoscópica": "Stryker, modelo 1699, cámara StrykeCam 4K.",
      "Hospitalización": "1 día"
     }
    }
@@ -324,7 +224,7 @@
     "price": 6500,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -368,7 +268,7 @@
     "label": "Opción especializada",
     "name": "Urológica",
     "img": "URL_DE_TU_IMAGEN_UROLOGICA_AQUI",
-    "price": 7500,
+    "price": 7000,
     "tagline": "Expertos en tu salud urológica",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -475,7 +375,7 @@
     "price": 5000,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -519,7 +419,7 @@
     "label": "Opción traumatológica",
     "name": "Traumatológica",
     "img": "URL_DE_TU_IMAGEN_TRAUMATOLOGICA_AQUI",
-    "price": 6000,
+    "price": 5500,
     "tagline": "Recupera tu movilidad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -624,7 +524,7 @@
     "price": 8500,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -668,7 +568,7 @@
     "label": "Opción especializada",
     "name": "Plástica",
     "img": "URL_DE_TU_IMAGEN_CLINICA_PLASTICA_AQUI",
-    "price": 9500,
+    "price": 9000,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -773,7 +673,7 @@
     "price": 5000,
     "tagline": "Precios justos para una cirugía segura.",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -819,7 +719,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 6000,
+    "price": 5500,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -928,7 +828,7 @@
     "price": 4500,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -974,7 +874,7 @@
     "label": "Opción ginecológica",
     "name": "Gineco NOVO Q",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 5500,
+    "price": 5000,
     "tagline": "Entenderte es prioridad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -992,7 +892,7 @@
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
     },
-    "priceTo": 7000
+    "priceTo": 6500
    },
    {
     "label": "Opción reconocida/UCI",
@@ -1082,7 +982,7 @@
     "price": 5000,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -1128,7 +1028,7 @@
     "label": "Opción traumatológica",
     "name": "Traumatológica",
     "img": "URL_DE_TU_IMAGEN_TRAUMATOLOGICA_AQUI",
-    "price": 6000,
+    "price": 5500,
     "tagline": "Recupera tu movilidad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -1146,7 +1046,7 @@
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
     },
-    "priceTo": 11000
+    "priceTo": 10500
    },
    {
     "label": "Opción reconocida/UCI",
@@ -1236,7 +1136,7 @@
     "price": 2200,
     "tagline": "Precios justos para una cirugía segura.",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -1282,7 +1182,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 3200,
+    "price": 2700,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -1391,7 +1291,7 @@
     "price": 3000,
     "tagline": "Precios justos para una cirugía segura.",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -1437,7 +1337,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 4000,
+    "price": 3500,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -1546,7 +1446,7 @@
     "price": 2200,
     "tagline": "Precios justos para una cirugía segura.",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -1592,7 +1492,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 3200,
+    "price": 2700,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -1701,7 +1601,7 @@
     "price": 6000,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -1745,7 +1645,7 @@
     "label": "Opción ginecológica",
     "name": "Gineco NOVO Q",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 7000,
+    "price": 6500,
     "tagline": "Entenderte es prioridad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -1850,7 +1750,7 @@
     "price": 6000,
     "tagline": "Precios justos para una cirugía segura.",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -1896,7 +1796,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 7000,
+    "price": 6500,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -2005,7 +1905,7 @@
     "price": 5500,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -2026,7 +1926,7 @@
     "label": "Opción especializada",
     "name": "Cabeza y Cuello",
     "img": "URL_DE_TU_IMAGEN_CABEZA_Y_CUELLO_AQUI",
-    "price": 6500,
+    "price": 6000,
     "tagline": "Especialistas en cirugía de tiroides",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -2044,7 +1944,7 @@
      "UCI": "No",
      "Hospitalización": "1 día"
     },
-    "priceTo": 9500
+    "priceTo": 9000
    },
    {
     "label": "Opción inmediata",
@@ -2159,7 +2059,7 @@
     "price": 3000,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -2205,7 +2105,7 @@
     "label": "Opción traumatológica",
     "name": "Traumatología",
     "img": "URL_DE_TU_IMAGEN_TRAUMATOLOGIA_AQUI",
-    "price": 4000,
+    "price": 3500,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -2223,7 +2123,7 @@
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
     },
-    "priceTo": 6500
+    "priceTo": 6000
    },
    {
     "label": "Opción reconocida/UCI",
@@ -2313,7 +2213,7 @@
     "price": 7000,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -2357,7 +2257,7 @@
     "label": "Opción cardiovascular",
     "name": "Cardiovascular",
     "img": "URL_DE_TU_IMAGEN_CARDIOVASCULAR_AQUI",
-    "price": 8000,
+    "price": 7500,
     "tagline": "Soluciones reales para tu salud",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -2467,7 +2367,7 @@
     "label": "",
     "name": "Urológica",
     "img": "",
-    "price": 3500,
+    "price": 3000,
     "tagline": "Expertos en tu salud urológica",
     "fields": {}
    },
@@ -2533,7 +2433,7 @@
     "price": 6500,
     "tagline": "Cirugía segura al precio justo",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -2579,7 +2479,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 7500,
+    "price": 7000,
     "tagline": "Cirugías seguras en manos expertas",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -2688,7 +2588,7 @@
     "price": 5000,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -2734,7 +2634,7 @@
     "label": "Opción ginecológica",
     "name": "Gineco NOVO Q",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 6000,
+    "price": 5500,
     "tagline": "Entenderte es prioridad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -2752,7 +2652,7 @@
      "UCI": "No",
      "Hospitalización": "1 día"
     },
-    "priceTo": 7500
+    "priceTo": 7000
    },
    {
     "label": "Opción reconocida/UCI",
@@ -2854,7 +2754,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "URL_DE_TU_IMAGEN_GASTROENTEROLOGICA_AQUI",
-    "price": 3900,
+    "price": 3400,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Precio": "Referencial, puede variar según evaluación médica.",
@@ -2968,7 +2868,7 @@
     "price": 10500,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -3012,7 +2912,7 @@
     "label": "Opción especializada",
     "name": "Cardiovascular",
     "img": "URL_DE_TU_IMAGEN_CARDIOVASCULAR_AQUI",
-    "price": 11500,
+    "price": 11000,
     "tagline": "Soluciones reales para tu salud",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3123,7 +3023,7 @@
     "label": "",
     "name": "Urológica",
     "img": "",
-    "price": 3500,
+    "price": 3000,
     "tagline": "Expertos en tu salud urológica",
     "fields": {}
    },
@@ -3189,7 +3089,7 @@
     "price": 5500,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -3235,7 +3135,7 @@
     "label": "Opción ginecológica",
     "name": "Gineco NOVO Q",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 6500,
+    "price": 6000,
     "tagline": "Entenderte es prioridad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3253,7 +3153,7 @@
      "UCI": "No",
      "Hospitalización": "1 día"
     },
-    "priceTo": 7500
+    "priceTo": 7000
    },
    {
     "label": "Opción reconocida/UCI",
@@ -3343,7 +3243,7 @@
     "price": 3500,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -3387,7 +3287,7 @@
     "label": "Opción ginecológica",
     "name": "Gineco NOVO Q",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 4500,
+    "price": 4000,
     "tagline": "Entenderte es prioridad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3492,7 +3392,7 @@
     "price": 3500,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -3536,7 +3436,7 @@
     "label": "Opción especializada",
     "name": "Plástica",
     "img": "URL_DE_TU_IMAGEN_CLINICA_PLASTICA_AQUI",
-    "price": 4500,
+    "price": 4000,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3635,87 +3535,13 @@
   "intro": "Compara clínicas, precios e infraestructura para tu cirugía de manga gástrica. Te ayudamos a elegir una opción segura, clara y adaptada a tu presupuesto.",
   "cards": [
    {
-    "label": "Opción más accesible",
-    "name": "Raimondi",
-    "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 11500,
-    "tagline": "Precios justos para una cirugía segura.",
-    "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
-     "Consulta": "S/ 50",
-     "Ubicación": "La Victoria",
-     "Citas": "Orden de llegada",
-     "Habitación": "Compartida",
-     "Pacientes": "Nacionales",
-     "Consulta Dr. Atencio": "No. Solo opera y da alta.",
-     "Citas virtuales": "No",
-     "Cirugía programada": "No",
-     "Emergencia": "No",
-     "Ambulancia": "Sí, no incluida en el costo.",
-     "Banco de sangre": "No",
-     "UCI": "No",
-     "Torre laparoscópica": "Stryker, modelo 1599, cámara StrykeCam HD.",
-     "Hospitalización": "1 día"
-    }
-   },
-   {
-    "label": "Opción inmediata",
-    "name": "Santa Lucía",
-    "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 12000,
-    "tagline": "Tu salud primero, con atención inmediata.",
-    "fields": {
-     "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
-     "Ubicación": "San Borja",
-     "Citas": "Orden de llegada",
-     "Habitación": "Compartida",
-     "Pacientes": "Nacionales",
-     "Consulta Dr. Atencio": "Sí",
-     "Horario presencial": "8 am a 12 pm, por orden de llegada, lunes a sábado.",
-     "Citas virtuales": "No",
-     "Cirugía programada": "No",
-     "Emergencia": "Sí",
-     "Ambulancia": "Sí, no incluida en el costo.",
-     "Banco de sangre": "No",
-     "UCI": "No",
-     "Torre laparoscópica": "Stryker, modelo 1599, cámara StrykeCam HD.",
-     "Hospitalización": "1 día"
-    }
-   },
-   {
-    "label": "Opción especializada",
-    "name": "Gastroenterológica",
-    "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 12500,
-    "tagline": "Cirugía segura, resultados reales.",
-    "fields": {
-     "Pre operatorios": "No incluye",
-     "Consulta": "S/ 100",
-     "Ubicación": "San Isidro",
-     "Citas": "Previa cita",
-     "Habitación": "Privada",
-     "Pacientes": "Nacionales e internacionales",
-     "Consulta Dr. Atencio": "Sí",
-     "Horario presencial": "12 pm a 7 pm, programada, lunes a sábado.",
-     "Citas virtuales": "Sí",
-     "Cirugía programada": "Sí",
-     "Emergencia": "No",
-     "Ambulancia": "Sí",
-     "Banco de sangre": "No",
-     "UCI": "No",
-     "Torre laparoscópica": "Stryker, modelo 1599, cámara StrykeCam HD.",
-     "Hospitalización": "1 día"
-    }
-   },
-   {
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 14300,
+    "price": 12000,
     "tagline": "Cirugía segura en buenas manos.",
     "fields": {
-     "Pre operatorios": "Sí incluye",
+     "Pre operatorios": "Sí incluye (todo incluido)",
      "Consulta": "S/ 100",
      "Ubicación": "Miraflores",
      "Citas": "Previa cita",
@@ -3737,10 +3563,10 @@
     "label": "Opción premium",
     "name": "Inka",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 16300,
+    "price": 16000,
     "tagline": "Excelencia en salud y experiencia premium.",
     "fields": {
-     "Pre operatorios": "Sí incluye",
+     "Pre operatorios": "Sí incluye (todo incluido)",
      "Consulta": "S/ 100",
      "Ubicación": "Miraflores",
      "Citas": "Previa cita",
@@ -3850,7 +3676,7 @@
     "label": "Opción especializada",
     "name": "Urológica",
     "img": "URL_DE_TU_IMAGEN_UROLOGICA_AQUI",
-    "price": 10500,
+    "price": 10000,
     "tagline": "Expertos en tu salud urológica",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -3881,7 +3707,7 @@
     "price": 12300,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye",
+     "Pre operatorios": "Sí incluye",
      "Consulta": "S/ 100",
      "Ubicación": "Miraflores",
      "Cx Abierta": "S/10,000",
@@ -3910,7 +3736,7 @@
     "price": 14300,
     "tagline": "Excelencia en salud",
     "fields": {
-     "Pre operatorios": "No incluye",
+     "Pre operatorios": "Sí incluye",
      "Consulta": "S/ 100",
      "Ubicación": "Miraflores",
      "Cx Abierta": "S/11,000",
@@ -3970,7 +3796,7 @@
     "price": 11000,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -4014,7 +3840,7 @@
     "label": "Opción traumatológica",
     "name": "Traumatológica",
     "img": "URL_DE_TU_IMAGEN_TRAUMATOLOGICA_AQUI",
-    "price": 12000,
+    "price": 11500,
     "tagline": "Recupera tu movilidad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -4113,13 +3939,13 @@
   "intro": "",
   "cards": [
    {
-    "label": "Opción más accesible",
+    "label": "Exámenes previos aparte",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
     "price": 13000,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -4137,13 +3963,13 @@
     "priceTo": 14500
    },
    {
-    "label": "Opción inmediata",
+    "label": "Todo incluido",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
     "price": 13500,
     "tagline": "Tu salud primero",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 550",
+     "Pre operatorios": "Sí incluye (todo incluido)",
      "Consulta": "S/ 50",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
@@ -4165,7 +3991,7 @@
     "label": "Opción traumatológica",
     "name": "Traumatológica",
     "img": "URL_DE_TU_IMAGEN_TRAUMATOLOGICA_AQUI",
-    "price": 14000,
+    "price": 13500,
     "tagline": "Recupera tu movilidad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -4183,7 +4009,7 @@
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
     },
-    "priceTo": 15500
+    "priceTo": 15000
    },
    {
     "label": "Opción reconocida/UCI",
@@ -4273,7 +4099,7 @@
     "price": 4500,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -4293,7 +4119,7 @@
     "label": "Opción especializada",
     "name": "Plástica",
     "img": "URL_DE_TU_IMAGEN_CLINICA_PLASTICA_AQUI",
-    "price": 5500,
+    "price": 5000,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -4422,7 +4248,7 @@
     "price": 5500,
     "tagline": "Precios justos",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -4466,7 +4292,7 @@
     "label": "Opción estética especializada",
     "name": "Clínica Plástica",
     "img": "URL_DE_TU_IMAGEN_CLINICA_PLASTICA_AQUI",
-    "price": 6500,
+    "price": 6000,
     "tagline": "Cirugía segura, resultados reales.",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -4576,7 +4402,7 @@
     "label": "",
     "name": "Urológica",
     "img": "",
-    "price": 3500,
+    "price": 3000,
     "tagline": "Expertos en tu salud urológica",
     "fields": {}
    },
@@ -4642,7 +4468,7 @@
     "price": 2500,
     "tagline": "Cirugía segura al precio justo",
     "fields": {
-     "Pre operatorios": "No incluye - S/ 280",
+     "Pre operatorios": "No incluye (los cobra la clínica según su tarifario)",
      "Consulta": "S/ 50",
      "Ubicación": "La Victoria",
      "Citas": "Orden de llegada",
@@ -4688,7 +4514,7 @@
     "label": "Opción especializada",
     "name": "Gastroenterológica",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/IMG_0347-1-scaled-1.jpg",
-    "price": 3200,
+    "price": 2700,
     "tagline": "Cirugías seguras en manos expertas",
     "fields": {
      "Pre operatorios": "No incluye",

@@ -44,16 +44,16 @@
  {
   "es": "cirugia-bariatrica-precio-peru",
   "title": "Bariatric Surgery Cost in Peru and Options by Clinic",
-  "description": "Bariatric surgery cost in Peru with options by clinic, from low-cost to all-inclusive. Quote after a free initial evaluation.",
+  "description": "Bariatric surgery cost in Peru with balloon at Clínica Santa Lucía and all-inclusive sleeve or bypass. Quote after a free initial evaluation.",
   "category": "Bariatric surgery",
   "keyword": "bariatric surgery cost peru",
   "intent": "transactional",
-  "tldr": "The price of bariatric surgery in Peru varies by procedure and the clinic you choose. Cirugía 24 Horas offers alternatives: from low-cost options (Clínica Raimondi) to all-inclusive (premium clinics). The final price is set after the evaluation.",
-  "bodyHtml": "\n<p>The <strong>cost of bariatric surgery in Peru</strong> is not a single figure: it depends on the procedure (sleeve, bypass or balloon) and the clinic.</p>\n<h2>Alternatives by clinic</h2>\n<p>Our model lets you choose according to your budget: from <strong>low-cost</strong> options (Clínica Raimondi) to <strong>all-inclusive</strong> packages at higher-level clinics. The same surgical team operates at all of them.</p>\n<h2>What affects the price</h2>\n<p>The procedure, the clinic, pre-operative tests, hospitalization and follow-up. A good package spells out what it includes.</p>\n<h2>How to get a quote</h2>\n<p>The free initial evaluation comes first; with it you receive a quote for each clinic. Message us on WhatsApp.</p>",
+  "tldr": "The price of bariatric surgery in Peru varies by procedure and the clinic you choose. Cirugía 24 Horas offers alternatives: gastric balloon at Clínica Santa Lucía, and sleeve or bypass all-inclusive at premium clinics. The final price is set after the evaluation.",
+  "bodyHtml": "\n<p>The <strong>cost of bariatric surgery in Peru</strong> is not a single figure: it depends on the procedure (sleeve, bypass or balloon) and the clinic.</p>\n<h2>Alternatives by clinic</h2>\n<p>Our model lets you choose according to your budget: <strong>gastric balloon</strong> at Clínica Santa Lucía, and sleeve or bypass with an <strong>all-inclusive</strong> package at higher-level clinics. The same surgical team operates at all of them.</p>\n<h2>What affects the price</h2>\n<p>The procedure, the clinic, pre-operative tests, hospitalization and follow-up. A good package spells out what it includes.</p>\n<h2>How to get a quote</h2>\n<p>The free initial evaluation comes first; with it you receive a quote for each clinic. Message us on WhatsApp.</p>",
   "faqs": [
    {
-    "q": "What is the most affordable option?",
-    "a": "Clínica Raimondi is the lowest-cost option; the balloon is usually cheaper than surgery."
+    "q": "Where is each procedure done?",
+    "a": "The gastric balloon is placed at Clínica Santa Lucía; sleeve and bypass are done with an all-inclusive package at higher-level clinics. The balloon usually costs less than surgery."
    },
    {
     "q": "Is the price fixed?",
@@ -217,7 +217,7 @@
   "keyword": "gastric sleeve",
   "intent": "commercial",
   "tldr": "The gastric sleeve removes about 70–80% of the stomach laparoscopically, reducing how much you can eat and your appetite. It is permanent. At Cirugía 24 Horas it is performed in Lima with price alternatives by clinic; the specialist decides the indication.",
-  "bodyHtml": "\n<p>The <strong>gastric sleeve</strong> (vertical gastrectomy) is one of the most commonly performed bariatric procedures.</p>\n<h2>How it is done</h2>\n<p>Laparoscopically: the side portion of the stomach is removed and a tube is formed. It reduces the amount of food and the hunger hormone.</p>\n<h2>Who it is for</h2>\n<p>Obesity according to BMI and risk; the specialist determines it.</p>\n<h2>Price</h2>\n<p>Alternatives by clinic, from low-cost options to all-inclusive. Free evaluation.</p>",
+  "bodyHtml": "\n<p>The <strong>gastric sleeve</strong> (vertical gastrectomy) is one of the most commonly performed bariatric procedures.</p>\n<h2>How it is done</h2>\n<p>Laparoscopically: the side portion of the stomach is removed and a tube is formed. It reduces the amount of food and the hunger hormone.</p>\n<h2>Who it is for</h2>\n<p>Obesity according to BMI and risk; the specialist determines it.</p>\n<h2>Price</h2>\n<p>Gastric balloon at Clínica Santa Lucía; sleeve and bypass with an all-inclusive package at higher-level clinics. Free evaluation.</p>",
   "faqs": [
    {
     "q": "Is it reversible?",
@@ -296,12 +296,12 @@
  {
   "es": "cirugia-bariatrica-en-lima-por-clinica",
   "title": "Bariatric Surgery in Lima: Choose Your Clinic and Price",
-  "description": "Bariatric surgery in Lima with options by clinic: low-cost, timely and specialized, or all-inclusive. Same surgical team.",
+  "description": "Bariatric surgery in Lima with a gastric balloon at Clínica Santa Lucía and sleeve or bypass all-inclusive. Same surgical team.",
   "category": "Bariatric surgery",
   "keyword": "bariatric surgery lima",
   "intent": "commercial",
-  "tldr": "In Lima you can have bariatric surgery and choose the clinic according to your budget: from low-cost (Raimondi) to timely and specialized (Santa Lucía) or all-inclusive at premium clinics. The same surgical team operates at all of them. Free initial evaluation.",
-  "bodyHtml": "\n<p><strong>Bariatric surgery in Lima</strong> with an alternatives model: you choose the clinic and the price.</p>\n<h2>Choose your alternative</h2>\n<p>From <strong>low-cost</strong> (Clínica Raimondi) to <strong>timely and specialized</strong> (Clínica Santa Lucía) or <strong>all-inclusive</strong> at higher-level clinics. The same surgical team at all of them.</p>\n<h2>How to start</h2>\n<p>A free initial evaluation; you receive a quote for each clinic and decide. We care for patients from Lima, from all over Peru and from abroad.</p>",
+  "tldr": "In Lima you can have bariatric surgery and choose the clinic according to your budget: gastric balloon at Clínica Santa Lucía, and sleeve or bypass all-inclusive at premium clinics. The same surgical team operates at all of them. Free initial evaluation.",
+  "bodyHtml": "\n<p><strong>Bariatric surgery in Lima</strong> with an alternatives model: you choose the clinic and the price.</p>\n<h2>Choose your alternative</h2>\n<p><strong>Gastric balloon</strong> at Clínica Santa Lucía; sleeve or bypass with an <strong>all-inclusive</strong> package at higher-level clinics. The same surgical team at all of them.</p>\n<h2>How to start</h2>\n<p>A free initial evaluation; you receive a quote for each clinic and decide. We care for patients from Lima, from all over Peru and from abroad.</p>",
   "faqs": [
    {
     "q": "Does the surgeon change depending on the clinic?",

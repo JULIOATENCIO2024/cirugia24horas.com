@@ -44,16 +44,16 @@
  {
   "es": "apendice-precio-peru",
   "title": "Appendectomy Cost in Peru and Options by Clinic",
-  "description": "Appendectomy cost in Peru with options by clinic, from low-cost to all-inclusive. Quote after a free initial evaluation.",
+  "description": "Appendectomy cost in Peru with clinic options, including all-inclusive at Clínica Santa Lucía. Quote after a free initial evaluation.",
   "category": "Appendectomy",
   "keyword": "appendectomy cost peru",
   "intent": "transactional",
-  "tldr": "The price of appendix surgery in Peru varies by clinic. Cirugía 24 Horas offers alternatives: from low-cost (Clínica Raimondi) to all-inclusive at premium clinics. The final price is set after the evaluation, which is free.",
-  "bodyHtml": "<p>The <strong>cost of appendix surgery in Peru</strong> depends on the clinic and the case.</p><h2>Alternatives by clinic</h2><p>You choose according to your budget: from <strong>low-cost</strong> (Clínica Raimondi) to <strong>all-inclusive</strong> packages at higher-level clinics. The same surgical team operates at all of them.</p><h2>What affects the price</h2><p>The procedure, the clinic, pre-operative tests, hospitalization and follow-up.</p><h2>How to get a quote</h2><p>The free initial evaluation comes first; with it you receive a quote for each clinic. Message us on WhatsApp.</p>",
+  "tldr": "The price of appendix surgery in Peru varies by clinic. Cirugía 24 Horas offers alternatives: from the all-inclusive package at Clínica Santa Lucía to premium clinics. The final price is set after the evaluation, which is free.",
+  "bodyHtml": "<p>The <strong>cost of appendix surgery in Peru</strong> depends on the clinic and the case.</p><h2>Alternatives by clinic</h2><p>You choose according to your budget: from the <strong>all-inclusive</strong> package at Clínica Santa Lucía to higher-level clinics. The same surgical team operates at all of them.</p><h2>What affects the price</h2><p>The procedure, the clinic, pre-operative tests, hospitalization and follow-up.</p><h2>How to get a quote</h2><p>The free initial evaluation comes first; with it you receive a quote for each clinic. Message us on WhatsApp.</p>",
   "faqs": [
    {
-    "q": "What is the most affordable option?",
-    "a": "Clínica Raimondi is the lowest-cost option; the specialist confirms what each alternative includes."
+    "q": "Which clinic has an all-inclusive price?",
+    "a": "Clínica Santa Lucía offers an all-inclusive price; at other clinics pre-operative tests are paid separately. The specialist confirms what each option includes."
    },
    {
     "q": "Is the price fixed?",
@@ -296,12 +296,12 @@
  {
   "es": "apendice-en-lima-por-clinica",
   "title": "Appendectomy in Lima: Choose Your Clinic and Price",
-  "description": "Appendix surgery in Lima with options by clinic: low-cost, timely and specialized, or all-inclusive. Same surgical team.",
+  "description": "Appendix surgery in Lima with clinic options and an all-inclusive package at Clínica Santa Lucía. Same surgical team.",
   "category": "Appendectomy",
   "keyword": "appendectomy lima",
   "intent": "commercial",
-  "tldr": "In Lima you can have appendix surgery and choose the clinic according to your budget: from low-cost (Raimondi) to timely and specialized (Santa Lucía) or all-inclusive at premium clinics. The same surgical team operates at all of them. Free initial evaluation.",
-  "bodyHtml": "<p><strong>Appendix surgery in Lima</strong> with an alternatives model: you choose the clinic and the price.</p><h2>Choose your alternative</h2><p>From <strong>low-cost</strong> (Clínica Raimondi) to <strong>timely and specialized</strong> (Clínica Santa Lucía) or <strong>all-inclusive</strong> at higher-level clinics.</p><h2>How to start</h2><p>A free initial evaluation; you receive a quote for each clinic and decide. We care for patients from Lima, from all over Peru and from abroad.</p>",
+  "tldr": "In Lima you can have appendix surgery and choose the clinic according to your budget: from the all-inclusive package at Clínica Santa Lucía to premium clinics. The same surgical team operates at all of them. Free initial evaluation.",
+  "bodyHtml": "<p><strong>Appendix surgery in Lima</strong> with an alternatives model: you choose the clinic and the price.</p><h2>Choose your alternative</h2><p>From the <strong>all-inclusive</strong> package at Clínica Santa Lucía to higher-level clinics.</p><h2>How to start</h2><p>A free initial evaluation; you receive a quote for each clinic and decide. We care for patients from Lima, from all over Peru and from abroad.</p>",
   "faqs": [
    {
     "q": "Does the surgeon change depending on the clinic?",

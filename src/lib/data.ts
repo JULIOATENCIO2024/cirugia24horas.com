@@ -49,6 +49,7 @@ const dict: Record<string, string> = {
   'Sí incluye': 'Included', 'No incluye': 'Not included', 'Sí, no incluida en el costo': 'Yes, not included in the price',
   'Sí, tipo I': 'Yes (type I)', 'Sí, tipo II': 'Yes (type II)', 'Sí, tipo II.': 'Yes (type II)', 'Nacionales': 'Peruvian patients',
   'Nacionales e internacionales': 'Peruvian and international', 'Por confirmar': 'To be confirmed',
+  'No incluye (los cobra la clínica según su tarifario)': 'Not included (paid at the clinic per its price list)', 'Sí incluye (todo incluido)': 'Included (all-inclusive)',
 };
 const tr = (v: string | undefined, lang: Lang) => {
   if (!v) return '';

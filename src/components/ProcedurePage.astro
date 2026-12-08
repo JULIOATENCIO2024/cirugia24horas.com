@@ -26,7 +26,13 @@ const about = p.own ? null : g(p.gi ?? 0);
 const how = p.own || (p.gi ?? 0) !== 0 ? null : g(1);
 const cand = g(4), risks = g(5), recov = g(6), intl = g(3);
 
-const tldr = lang === 'es'
+// Biblia 8-dic-2026: en apéndice y prótesis de rodilla Santa Lucía es todo incluido; no presentar a Raimondi como la más económica.
+const slAll = ['apendice', 'protesis-de-rodilla'].includes(id) ? rows.find((r) => r.clinic === 'santa-lucia') : undefined;
+const tldr = slAll
+  ? (lang === 'es'
+    ? `${p.es} en Lima: en Clínica Santa Lucía cuesta ${pen(slAll.price)} (≈ ${usd(slAll.price)}) con paquete todo incluido. En otras clínicas el precio va hasta ${pen(hi.price)} (≈ ${usd(hi.price)}) en ${hi.name} y los exámenes previos pueden cobrarse aparte. El mismo equipo quirúrgico opera en todas las sedes; la evaluación inicial es sin costo y la indicación la define el especialista.`
+    : `${p.en} in Lima, Peru: at Clínica Santa Lucía it costs ${usd(slAll.price)} (${pen(slAll.price)}) as an all-inclusive package. At other clinics the price goes up to ${usd(hi.price)} (${pen(hi.price)}) at ${hi.name}, and pre-operative tests may be charged separately. The same surgical team operates at every clinic; the initial evaluation is free and the specialist decides the indication.`)
+  : lang === 'es'
   ? `${p.es} en Lima cuesta desde ${pen(lo.price)} (≈ ${usd(lo.price)}) en ${lo.name} hasta ${pen(hi.price)} (≈ ${usd(hi.price)}) en ${hi.name}, según la clínica que elijas. El mismo equipo quirúrgico opera en todas las sedes; la evaluación inicial es sin costo y la indicación la define el especialista.`
   : `${p.en} in Lima, Peru costs from ${usd(lo.price)} (${pen(lo.price)}) at ${lo.name} to ${usd(hi.price)} (${pen(hi.price)}) at ${hi.name}, depending on the clinic you choose. The same surgical team operates at every clinic; the initial evaluation is free and the specialist decides the indication.`;
 

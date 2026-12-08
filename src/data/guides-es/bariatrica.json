@@ -44,16 +44,16 @@
  {
   "slug": "cirugia-bariatrica-precio-peru",
   "title": "Cirugía bariátrica: precio en Perú y alternativas por clínica",
-  "description": "Precio de la cirugía bariátrica en Perú con alternativas por clínica: desde opciones de bajo costo hasta todo incluido. Cotización tras evaluación.",
+  "description": "Precio de la cirugía bariátrica en Perú con balón gástrico en Clínica Santa Lucía y manga o bypass todo incluido en clínicas de mayor nivel. Cotización tras evaluación.",
   "category": "Bariátrica",
   "keyword": "cirugia bariatrica precio peru",
   "intent": "transactional",
-  "tldr": "El precio de la cirugía bariátrica en Perú varía según el procedimiento y la clínica elegida. Cirugía 24 Horas ofrece alternativas: desde opciones de bajo costo (Clínica Raimondi) hasta todo incluido (clínicas premium). El precio final se define tras la evaluación.",
-  "bodyHtml": "\n<p>El <strong>precio de la cirugía bariátrica en Perú</strong> no es único: depende del procedimiento (manga, bypass o balón) y de la clínica.</p>\n<h2>Alternativas por clínica</h2>\n<p>Nuestro modelo te deja elegir según tu presupuesto: desde opciones de <strong>bajo costo</strong> (Clínica Raimondi) hasta paquetes <strong>todo incluido</strong> en clínicas de mayor nivel. El mismo equipo quirúrgico opera en todas.</p>\n<h2>Qué influye</h2>\n<p>El procedimiento, la clínica, los exámenes preoperatorios, la hospitalización y el seguimiento. Un buen paquete detalla qué incluye.</p>\n<h2>Cómo cotizar</h2>\n<p>La evaluación inicial es sin costo; con ella recibes la cotización por clínica. Escríbenos por WhatsApp.</p>",
+  "tldr": "El precio de la cirugía bariátrica en Perú varía según el procedimiento y la clínica elegida. Cirugía 24 Horas ofrece alternativas: balón gástrico en Clínica Santa Lucía, y manga o bypass todo incluido en clínicas premium. El precio final se define tras la evaluación.",
+  "bodyHtml": "\n<p>El <strong>precio de la cirugía bariátrica en Perú</strong> no es único: depende del procedimiento (manga, bypass o balón) y de la clínica.</p>\n<h2>Alternativas por clínica</h2>\n<p>Nuestro modelo te deja elegir según tu presupuesto: <strong>balón gástrico</strong> en Clínica Santa Lucía, y manga o bypass con paquete <strong>todo incluido</strong> en clínicas de mayor nivel. El mismo equipo quirúrgico opera en todas.</p>\n<h2>Qué influye</h2>\n<p>El procedimiento, la clínica, los exámenes preoperatorios, la hospitalización y el seguimiento. Un buen paquete detalla qué incluye.</p>\n<h2>Cómo cotizar</h2>\n<p>La evaluación inicial es sin costo; con ella recibes la cotización por clínica. Escríbenos por WhatsApp.</p>",
   "faqs": [
    {
-    "q": "¿Cuál es la opción más económica?",
-    "a": "La Clínica Raimondi es la de menor costo; el balón suele ser más barato que la cirugía."
+    "q": "¿Dónde se hace cada procedimiento?",
+    "a": "El balón gástrico se coloca en Clínica Santa Lucía; la manga y el bypass se operan con paquete todo incluido en clínicas de mayor nivel. El balón suele costar menos que la cirugía."
    },
    {
     "q": "¿El precio es cerrado?",
@@ -217,7 +217,7 @@
   "keyword": "manga gastrica",
   "intent": "commercial",
   "tldr": "La manga gástrica retira cerca del 70–80% del estómago por laparoscopía, reduciendo la cantidad de comida y el apetito. Es permanente. En Cirugía 24 Horas se realiza en Lima con alternativas de precio por clínica; la indicación la define el especialista.",
-  "bodyHtml": "\n<p>La <strong>manga gástrica</strong> (gastrectomía vertical) es uno de los procedimientos bariátricos más realizados.</p>\n<h2>Cómo se hace</h2>\n<p>Por laparoscopía: se retira la porción lateral del estómago y se forma un tubo. Reduce la cantidad de comida y la hormona del hambre.</p>\n<h2>Para quién</h2>\n<p>Obesidad según IMC y riesgo; la indica el especialista.</p>\n<h2>Precio</h2>\n<p>Alternativas por clínica, desde opciones de bajo costo hasta todo incluido. Evaluación sin costo.</p>",
+  "bodyHtml": "\n<p>La <strong>manga gástrica</strong> (gastrectomía vertical) es uno de los procedimientos bariátricos más realizados.</p>\n<h2>Cómo se hace</h2>\n<p>Por laparoscopía: se retira la porción lateral del estómago y se forma un tubo. Reduce la cantidad de comida y la hormona del hambre.</p>\n<h2>Para quién</h2>\n<p>Obesidad según IMC y riesgo; la indica el especialista.</p>\n<h2>Precio</h2>\n<p>Balón gástrico en Clínica Santa Lucía; manga y bypass con paquete todo incluido en clínicas de mayor nivel. Evaluación sin costo.</p>",
   "faqs": [
    {
     "q": "¿Es reversible?",
@@ -296,12 +296,12 @@
  {
   "slug": "cirugia-bariatrica-en-lima-por-clinica",
   "title": "Cirugía bariátrica en Lima: elige tu clínica y precio",
-  "description": "Cirugía bariátrica en Lima con alternativas por clínica: bajo costo, rápida/especializada o todo incluido. Mismo equipo quirúrgico.",
+  "description": "Cirugía bariátrica en Lima con balón gástrico en Clínica Santa Lucía y manga o bypass todo incluido. Mismo equipo quirúrgico.",
   "category": "Bariátrica",
   "keyword": "cirugia bariatrica lima",
   "intent": "commercial",
-  "tldr": "En Lima puedes operarte de cirugía bariátrica eligiendo la clínica según tu presupuesto: desde bajo costo (Raimondi) hasta rápida y especializada (Santa Lucía) o todo incluido en clínicas premium. El mismo equipo quirúrgico opera en todas. Evaluación sin costo.",
-  "bodyHtml": "\n<p><strong>Cirugía bariátrica en Lima</strong> con un modelo de alternativas: tú eliges la clínica y el precio.</p>\n<h2>Elige tu alternativa</h2>\n<p>Desde <strong>bajo costo</strong> (Clínica Raimondi) a <strong>rápida y especializada</strong> (Clínica Santa Lucía) o <strong>todo incluido</strong> en clínicas de mayor nivel. Mismo equipo quirúrgico en todas.</p>\n<h2>Cómo empezar</h2>\n<p>Evaluación inicial sin costo; recibes la cotización por clínica y decides. Atendemos a pacientes de Lima, de todo el Perú y del extranjero.</p>",
+  "tldr": "En Lima puedes operarte de cirugía bariátrica eligiendo la clínica según tu presupuesto: balón gástrico en Clínica Santa Lucía, y manga o bypass todo incluido en clínicas premium. El mismo equipo quirúrgico opera en todas. Evaluación sin costo.",
+  "bodyHtml": "\n<p><strong>Cirugía bariátrica en Lima</strong> con un modelo de alternativas: tú eliges la clínica y el precio.</p>\n<h2>Elige tu alternativa</h2>\n<p><strong>Balón gástrico</strong> en Clínica Santa Lucía; manga o bypass con paquete <strong>todo incluido</strong> en clínicas de mayor nivel. Mismo equipo quirúrgico en todas.</p>\n<h2>Cómo empezar</h2>\n<p>Evaluación inicial sin costo; recibes la cotización por clínica y decides. Atendemos a pacientes de Lima, de todo el Perú y del extranjero.</p>",
   "faqs": [
    {
     "q": "¿Cambia el cirujano según la clínica?",
