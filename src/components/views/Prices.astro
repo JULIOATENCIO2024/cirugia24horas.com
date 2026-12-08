@@ -4,7 +4,7 @@
 import Base from '../../layouts/Base.astro';
 import { site, pen, usd, type Lang } from '../../data/site';
 import { procedures, specialties } from '../../data/catalog';
-import { priceRows, url, pages } from '../../lib/data';
+import { priceRows, highestRow, topPrice, url, pages } from '../../lib/data';
 import { L } from '../../lib/i18n';
 
 interface Props { lang: Lang }
@@ -47,7 +47,7 @@ const table = {
             <tbody>
               {procedures.filter((p) => p.specialty === sp.id).map((p) => {
                 const r = priceRows(p.id, lang);
-                const lo = r[0], hi = r[r.length - 1];
+                const lo = r[0], hr = highestRow(r), hi = { name: hr.name, price: topPrice(hr) };
                 return (
                   <tr>
                     <td><a href={url.proc(p, lang)}><b>{nm(p)}</b></a></td>

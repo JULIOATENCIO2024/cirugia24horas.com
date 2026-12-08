@@ -8,7 +8,7 @@ import Faq from './Faq.astro';
 import Doctors from './Doctors.astro';
 import { site, pen, usd, waLink, type Lang } from '../data/site';
 import { procedures, procById, specById, type Faq as F } from '../data/catalog';
-import { priceRows, guideAt, guidesOf, wpFaqs, url, pages } from '../lib/data';
+import { priceRows, highestRow, topPrice, guideAt, guidesOf, wpFaqs, url, pages } from '../lib/data';
 import { orgId } from '../lib/schema';
 import { L } from '../lib/i18n';
 
@@ -19,7 +19,8 @@ const p = procById(id);
 const sp = specById(p.specialty);
 const name = lang === 'es' ? p.es : p.en;
 const rows = priceRows(id, lang);
-const lo = rows[0], hi = rows[rows.length - 1];
+const lo = rows[0], hiRow = highestRow(rows);
+const hi = { name: hiRow.name, price: topPrice(hiRow) };
 const g = (i: number) => guideAt(p.guide, i, lang);
 const about = p.own ? null : g(p.gi ?? 0);
 const how = p.own || (p.gi ?? 0) !== 0 ? null : g(1);

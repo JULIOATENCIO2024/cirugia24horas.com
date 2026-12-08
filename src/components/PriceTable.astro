@@ -35,7 +35,7 @@ const wa = (clinic: string) => waLink(lang === 'es' ? `Hola, quiero una cotizaci
       {rows.map((r) => (
         <tr>
           <td><b>{r.name}</b><span class="lvl">{r.level} · {r.district}</span>{r.price === cheapest && <span class="best">{lang === 'es' ? 'Opción más accesible' : 'Lowest cost'}</span>}</td>
-          <td class="pr">{first(r.price)}<small>{second(r.price)}</small></td>
+          <td class="pr">{r.priceTo ? <>{lang === 'es' ? 'desde ' : 'from '}{first(r.price)}<small>{second(r.price)}</small><small>{lang === 'es' ? `hasta ${first(r.priceTo)}` : `to ${first(r.priceTo)}`}</small></> : <>{first(r.price)}<small>{second(r.price)}</small></>}</td>
           {!compact && <td>{r.preop || '—'}</td>}
           {!compact && <td>{r.consult || '—'}</td>}
           <td>{r.room || '—'}</td>

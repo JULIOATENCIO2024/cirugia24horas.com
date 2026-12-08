@@ -1043,7 +1043,7 @@
     "label": "Opción más accesible",
     "name": "Raimondi",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/4fbf2eda-e9c9-4283-bf78-5fe7921ef09a-1-1.jpeg",
-    "price": 10000,
+    "price": 5000,
     "tagline": "Precios justos",
     "fields": {
      "Pre operatorios": "No incluye - S/ 280",
@@ -1060,13 +1060,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 10000
    },
    {
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 10500,
+    "price": 5500,
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
@@ -1084,13 +1085,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 10500
    },
    {
     "label": "Opción traumatológica",
     "name": "Traumatológica",
     "img": "URL_DE_TU_IMAGEN_TRAUMATOLOGICA_AQUI",
-    "price": 11500,
+    "price": 6500,
     "tagline": "Recupera tu movilidad",
     "fields": {
      "Pre operatorios": "No incluye",
@@ -1107,13 +1109,14 @@
      "Banco de sangre": "No",
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 11500
    },
    {
     "label": "Opción reconocida/UCI",
     "name": "Higuereta",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/e7ca906d-8241-47be-b563-f08a47e3bf28.jpeg",
-    "price": 13000,
+    "price": 7500,
     "tagline": "Cirugía segura en buenas manos",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1131,13 +1134,14 @@
      "Banco de sangre": "Sí, tipo I.",
      "UCI": "Sí",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 13000
    },
    {
     "label": "Opción premium",
     "name": "Inca",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/1d7235ef-a47f-4def-befe-a365563bd4a6.jpeg",
-    "price": 13500,
+    "price": 8500,
     "tagline": "Excelencia en salud",
     "fields": {
      "Pre operatorios": "Sí incluye",
@@ -1155,7 +1159,8 @@
      "Banco de sangre": "Sí, tipo II.",
      "UCI": "Sí",
      "Hospitalización": "Según evaluación médica."
-    }
+    },
+    "priceTo": 13500
    }
   ],
   "faqs": [
@@ -3894,7 +3899,7 @@
     "label": "Opción inmediata",
     "name": "Santa Lucía",
     "img": "https://cirugia24horas.com/wp-content/uploads/2026/05/PHOTO-2022-12-28-14-16-30_upscayl_4x_ultrasharp-1-scaled.png",
-    "price": 6000,
+    "price": 11500,
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",

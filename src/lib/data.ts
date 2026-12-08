@@ -64,6 +64,8 @@ export type PriceRow = {
   district: string;
   level: string;
   price: number;
+  /** Precio máximo cuando la tarjeta es un rango (p. ej. fracturas: clavícula → fémur). */
+  priceTo?: number;
   preop: string;
   preopIncluded: boolean;
   consult: string;
@@ -82,7 +84,7 @@ export function priceRows(procId: string, lang: Lang): PriceRow[] {
       const cl = clinicById(id);
       const f = c.fields ?? {};
       return {
-        clinic: id, name: cl.name, district: cl.main ? cl.district : 'Lima', level: cl.level[lang], price: c.price,
+        clinic: id, name: cl.name, district: cl.main ? cl.district : 'Lima', level: cl.level[lang], price: c.price, priceTo: c.priceTo,
         preop: tr(f['Pre operatorios'], lang), preopIncluded: /^Sí incluye/.test(f['Pre operatorios'] ?? ''),
         consult: tr(f['Consulta'], lang), room: tr(f['Habitación'], lang), stay: tr(f['Hospitalización'], lang),
         icu: tr(f['UCI'], lang), emergency: tr(f['Emergencia'], lang),
@@ -92,7 +94,9 @@ export function priceRows(procId: string, lang: Lang): PriceRow[] {
 }
 
 export const minPrice = (procId: string) => Math.min(...priceRows(procId, 'es').map((r) => r.price));
-export const maxPrice = (procId: string) => Math.max(...priceRows(procId, 'es').map((r) => r.price));
+export const topPrice = (r: PriceRow) => r.priceTo ?? r.price;
+export const highestRow = (rows: PriceRow[]) => rows.reduce((a, b) => (topPrice(b) >= topPrice(a) ? b : a), rows[0]);
+export const maxPrice = (procId: string) => Math.max(...priceRows(procId, 'es').map(topPrice));
 export const wpFaqs = (procId: string): Faq[] => (wp as Record<string, any>)[procId]?.faqs ?? [];
 export const wpSeo = (procId: string) => (wp as Record<string, any>)[procId] as { seoTitle: string; metaDescription: string; wpTitle: string };
 
