@@ -16,7 +16,7 @@ export const site = {
   district: 'San Isidro',
   city: 'Lima',
   postalCode: '15036',
-  geo: { lat: -12.0897, lng: -77.0169 }, // aproximado de Av. Javier Prado Este 1510 (PENDIENTE confirmar en Maps)
+  geo: { lat: -12.0897, lng: -77.0169 }, // dirección confirmada por Julio el 15-dic-2026; coordenadas aproximadas
   // Horario publicado en la web actual (BUILD §1). Las urgencias se atienden en Clínica Santa Lucía.
   hours: { es: 'Coordinación: lunes a viernes, 9:00 a 22:00 (hora de Lima, GMT-5)', en: 'Coordination: Monday to Friday, 9 am to 10 pm (Lima time, GMT-5)' },
   ga4Id: 'G-MMXB98W10Y',

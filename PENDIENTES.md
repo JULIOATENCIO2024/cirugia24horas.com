@@ -10,7 +10,7 @@ Web armada el 18-oct-2026 a partir del BUILD Global, el paquete de 560 artículo
 | Ubicación de Clínica Higuereta | **Surco** (la home actual dice Surco; las tablas dicen Miraflores) | `src/data/site.ts` → `clinics` |
 | Ubicación de Clínica Del Inca | **Miraflores** (según las tablas actuales; `clinics.json` dice "confirmar") | ídem |
 | Ubicación de las sedes especializadas (urológica, traumatológica, plástica, Gineco NOVO Q, cabeza y cuello, cardiovascular) | Se muestra "Lima" (el WordPress dice "Por confirmar") | ídem |
-| Coordenadas de Av. Javier Prado Este 1510 | Aproximadas | `site.geo` |
+| Coordenadas de Av. Javier Prado Este 1510 | Dirección confirmada por Julio (15-dic-2026: Av. Javier Prado Este 1510, San Isidro); las coordenadas siguen aproximadas | `site.geo` |
 | Etiquetas de conversión de Google Ads (AW-18515905540) | Vacías: solo se envían los eventos GA4 | `site.adsLabels` |
 | Contenedor GTM-KBTQ5LJD de la web actual | **No se carga** (se usa gtag directo por velocidad). Si tiene píxeles (Meta, TikTok), decidir si se migran | `src/layouts/Base.astro` |
 | Libro de Reclamaciones virtual | Se explica cómo pedirlo por correo/WhatsApp; falta el enlace al formulario oficial | `src/components/views/Contact.astro` |
