@@ -4,7 +4,7 @@
 import Base from '../layouts/Base.astro';
 import PriceTable from './PriceTable.astro';
 import Faq from './Faq.astro';
-import { site, doctorBySlug, pen, usd, waLink, type Lang } from '../data/site';
+import { site, doctorBySlug, pen, usd, waLink, seoTitle, type Lang } from '../data/site';
 import { moneyArchetypes, specById } from '../data/catalog';
 import { guidesOf, procOfGuide, minPrice, url, pages, type Guide } from '../lib/data';
 import { orgId, physicianId } from '../lib/schema';
@@ -27,7 +27,7 @@ const siblings = guidesOf(g.service, lang).filter((x) => x.slug !== g.slug);
 // "También te puede interesar": los vecinos del arquetipo + las money pages del mismo servicio.
 const near = [...siblings.filter((x) => moneyArchetypes.has(x.index)), ...siblings.filter((x) => Math.abs(x.index - g.index) <= 2)];
 const also = near.filter((x, i) => near.indexOf(x) === i).slice(0, 6);
-const title = g.title;
+const title = seoTitle(g.title);
 const crumbs = [
   { name: s.guides, href: pages.guides[lang] },
   { name: g.category, href: `${pages.guides[lang]}#${g.service}` },
@@ -59,7 +59,7 @@ const article = {
     <Fragment set:html={g.bodyHtml} />
     <div class="cta" style="margin-top:20px">
       <a class="btn btn-wa" href={waLink(s.waProc(procName))} data-cta="whatsapp" target="_blank" rel="noopener">{lang === 'es' ? 'Consultar por WhatsApp' : 'Ask on WhatsApp'}</a>
-      <a class="btn btn-out" href={url.proc(proc, lang)}>{lang === 'es' ? `${procName}: desde ${pen(lo)}` : `${procName}: from ${usd(lo)}`}</a>
+      <a class="btn btn-out" href={url.proc(proc, lang)}>{lang === 'es' ? `${procName}: desde ${usd(lo)}` : `${procName}: from ${usd(lo)}`}</a>
     </div>
     <p class="byline">{s.reviewed} <a href={url.doctor(rev.slug, lang)}>{rev.name}</a> · CMP {rev.cmp} · RNE {rev.rne} · {s.updated}: {site.fx.date}. {lang === 'es' ? 'Contenido educativo; no reemplaza la consulta.' : 'Educational content; it does not replace a consultation.'} <a href={pages.editorial[lang]}>{lang === 'es' ? 'Política editorial' : 'Editorial policy'}</a></p>
   </article>

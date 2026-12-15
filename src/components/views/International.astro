@@ -6,6 +6,7 @@ import { site, pen, usd, waLink, type Lang } from '../../data/site';
 import { procedures } from '../../data/catalog';
 import { minPrice, guides, url, pages } from '../../lib/data';
 import { L } from '../../lib/i18n';
+import { countries } from '../../data/countries';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -14,29 +15,30 @@ const es = lang === 'es';
 const top = ['manga-gastrica', 'vesicula', 'protesis-de-rodilla', 'protesis-de-cadera', 'tratamiento-de-ginecomastia', 'cirugia-de-hernia-inguinal', 'rinoplastia', 'cirugia-de-aumento-de-mamas', 'lipoescultura', 'prostata']
   .map((id) => procedures.find((p) => p.id === id)!);
 const abroad = guides.filter((g) => g.lang === lang && g.index === 3);
-const title = es ? 'Cirugía en Perú para extranjeros: cómo funciona | Cirugía 24 Horas' : 'Surgery in Peru for International Patients | Cirugía 24 Horas';
+const title = es ? 'Cirugía en Perú para extranjeros: precios en dólares' : 'Surgery in Peru for International Patients | Cirugía 24 Horas';
 const description = es
-  ? 'Opérate en Lima desde el extranjero: evaluación a distancia, cotización en dólares, traslados, alojamiento y seguimiento al volver. Coordinador dedicado.'
+  ? 'Opérate en Lima desde México, Colombia, Ecuador, Chile, Argentina, EE. UU., España o cualquier país: precios en dólares, evaluación a distancia y seguimiento.'
   : 'Have surgery in Lima, Peru from abroad: remote evaluation, quote in US dollars, airport transfers, lodging and remote follow-up. Dedicated coordinator.';
 const steps = es ? [
   ['Envía tu caso', 'Por WhatsApp o correo: diagnóstico, exámenes e imágenes. Respondemos en español o inglés.'],
-  ['Evaluación a distancia sin costo', 'El especialista revisa tu caso por videollamada y confirma si la cirugía está indicada.'],
-  ['Cotización cerrada', 'Recibes el precio de cada clínica en dólares y soles, qué incluye y los días que debes quedarte.'],
+  ['Evaluación a distancia con el cirujano', 'El especialista revisa tu caso por videollamada y confirma si la cirugía está indicada. Tiene costo: te indicamos el monto antes de agendarla.'],
+  ['Cotización cerrada en dólares', 'Recibes el precio de cada clínica en dólares y soles, qué incluye y los días que debes quedarte.'],
   ['Planifica tu viaje', 'Te sugerimos fechas y te ayudamos con alojamiento cercano y traslados desde el aeropuerto Jorge Chávez.'],
   ['Cirugía en Lima', 'Exámenes preoperatorios, consulta presencial, cirugía y controles iniciales antes de tu vuelo de regreso.'],
   ['Seguimiento a distancia', 'Controles por videollamada con tu cirujano y un plan escrito para tu médico en tu país.'],
 ] : [
   ['Send your case', 'On WhatsApp or by email: diagnosis, tests and imaging. We reply in English or Spanish.'],
-  ['Free remote evaluation', 'The specialist reviews your case by video call and confirms whether surgery is indicated.'],
+  ['Remote evaluation with the surgeon', 'The specialist reviews your case by video call and confirms whether surgery is indicated. There is a fee; we tell you the amount before you book.'],
   ['Fixed written quote', 'You receive the price at each clinic in US dollars and soles, what is included and how many days to stay.'],
   ['Plan your trip', 'We suggest dates and help with nearby lodging and transfers from Jorge Chávez International Airport (LIM).'],
   ['Surgery in Lima', 'Pre-op tests, in-person consultation, surgery and the first check-ups before your flight home.'],
   ['Remote follow-up', 'Video check-ups with your surgeon and a written plan for your doctor back home.'],
 ];
 const faqs = es ? [
-  { q: '¿Necesito visa para operarme en Perú?', a: 'Depende de tu nacionalidad. Muchos países de América y Europa pueden ingresar al Perú como turistas sin visa por estadías cortas. Verifica los requisitos vigentes con el consulado peruano o en gob.pe antes de comprar tus pasajes.' },
+  { q: '¿Necesito visa o pasaporte para operarme en Perú?', a: 'Depende de tu nacionalidad. Los ciudadanos de Argentina, Bolivia, Chile, Colombia, Ecuador, Paraguay y Uruguay pueden ingresar al Perú como turistas con su documento nacional de identidad vigente, por los acuerdos de la Comunidad Andina y del Mercosur. Los demás viajan con pasaporte y, según la nacionalidad, pueden necesitar visa: verifica los requisitos vigentes en gob.pe/rree o con el consulado peruano antes de comprar tus pasajes.' },
   { q: '¿Cuántos días debo quedarme en Lima?', a: 'Depende de la cirugía y de tu evolución. Para procedimientos laparoscópicos simples suele bastar una a dos semanas; para prótesis o cirugía bariátrica, más tiempo. El especialista te indica la estadía recomendada en la cotización.' },
-  { q: '¿Puedo pagar en dólares?', a: 'Te enviamos la cotización en soles y su equivalente referencial en dólares. Las formas de pago y la moneda se confirman por escrito con la clínica antes de programar la cirugía.' },
+  { q: '¿Puedo pagar en dólares?', a: 'Te enviamos la cotización en dólares, calculada con S/ 3.50 por US$ 1, junto al precio oficial en soles de cada clínica. Las formas de pago y la moneda se confirman por escrito con la clínica antes de programar la cirugía.' },
+  { q: '¿Tiene costo la evaluación?', a: 'Sí. La evaluación inicial con el cirujano tiene costo; te indicamos el monto por WhatsApp antes de agendarla. La cotización por clínica es sin compromiso.' },
   { q: '¿Puedo viajar con un acompañante?', a: 'Sí, y lo recomendamos. Algunas clínicas ofrecen habitación privada con espacio para acompañante; te lo indicamos en la cotización.' },
   { q: '¿Qué pasa si tengo una complicación después de volver?', a: 'Mantienes contacto con tu cirujano para controles a distancia y te entregamos un informe para tu médico local. Te recomendamos contratar un seguro de viaje que cubra complicaciones médicas.' },
   { q: '¿Cuándo puedo volar después de la cirugía?', a: 'Lo define el cirujano según el procedimiento y tu recuperación. En general se evita volar los primeros días tras una cirugía abdominal y más tiempo en cirugías mayores, por el riesgo de trombosis.' },
@@ -53,11 +55,11 @@ const faqs = es ? [
 <Base lang={lang} title={title} description={description} alt={pages.international} crumbs={[{ name: s.international, href: pages.international[lang] }]} faqs={faqs} waMsg={es ? 'Hola, vivo fuera del Perú y quiero cotizar una cirugía.' : 'Hello, I live outside Peru and would like a quote for surgery in Lima.'}>
   <section class="hero">
     <div class="wrap">
-      <span class="kicker">{es ? 'Turismo médico · Lima, Perú' : 'Medical travel · Lima, Peru'}</span>
+      <span class="kicker">{es ? 'Turismo médico · Pacientes de todo el mundo hispano' : 'Medical travel · Lima, Peru'}</span>
       <h1>{es ? <>Opérate en Perú <span class="hl">desde cualquier país</span></> : <>Surgery in Peru <span class="hl">for international patients</span></>}</h1>
       <p class="answer"><b>{s.tldr}:</b> {es
-        ? 'Pacientes de EE. UU., Europa y Latinoamérica eligen Lima por el ahorro frente a sus países y por la atención de especialistas colegiados. Evaluamos tu caso a distancia sin costo, te enviamos una cotización cerrada en soles y dólares, y coordinamos clínica, traslados, alojamiento y seguimiento.'
-        : 'Patients from the US, Canada, Europe and Latin America choose Lima for the savings compared with their home countries and for care by licensed specialists. We review your case remotely for free, send a fixed quote in US dollars and soles, and coordinate the clinic, airport transfers, lodging and follow-up.'}</p>
+        ? 'Pacientes de México, Colombia, Ecuador, Bolivia, Chile, Argentina, Centroamérica, EE. UU. y España se operan en Lima con especialistas colegiados, comparando el costo con el de su país. Evaluamos tu caso a distancia, te enviamos una cotización cerrada en dólares y coordinamos clínica, traslados, alojamiento y seguimiento, todo en español.'
+        : 'Patients from the US, Canada, Europe and Latin America choose Lima for the savings compared with their home countries and for care by licensed specialists. We review your case remotely, send a fixed quote in US dollars and soles, and coordinate the clinic, airport transfers, lodging and follow-up.'}</p>
       <div class="cta">
         <a class="btn btn-wa" href={waLink(es ? 'Hola, vivo fuera del Perú y quiero cotizar una cirugía.' : 'Hello, I live outside Peru and would like a quote for surgery in Lima.')} data-cta="whatsapp" target="_blank" rel="noopener">{es ? 'Enviar mi caso por WhatsApp' : 'Send my case on WhatsApp'}</a>
         <a class="btn btn-out" href={`mailto:${site.email}?subject=${encodeURIComponent(es ? 'Paciente internacional' : 'International patient')}`} data-cta="email">{site.email}</a>
@@ -109,11 +111,21 @@ const faqs = es ? [
   <section class="alt">
     <div class="wrap panel">
       <h2>{es ? 'Nuestras garantías' : 'Our commitments'}</h2>
-      <ul>{(es ? ['Evaluación inicial sin costo', 'Precio cerrado y por escrito por clínica antes de viajar', 'Coordinador dedicado durante todo el proceso', 'Sin pagos adelantados antes de tu evaluación', 'El mismo equipo quirúrgico en cualquier sede', 'Médicos con CMP y RNE verificables']
-        : ['Free initial evaluation', 'Fixed, written price per clinic before you travel', 'Dedicated coordinator throughout the process', 'No upfront payments before your evaluation', 'The same surgical team at every clinic', 'Doctors with verifiable CMP and RNE numbers']).map((x) => <li>{x}</li>)}</ul>
+      <ul>{(es ? ['Precios en dólares por clínica, publicados', 'Precio cerrado y por escrito por clínica antes de viajar', 'Coordinador dedicado durante todo el proceso', 'Sin pagos adelantados antes de tu evaluación', 'El mismo equipo quirúrgico en cualquier sede', 'Médicos con CMP y RNE verificables']
+        : ['Prices by clinic published in US dollars', 'Fixed, written price per clinic before you travel', 'Dedicated coordinator throughout the process', 'No upfront payments before your evaluation', 'The same surgical team at every clinic', 'Doctors with verifiable CMP and RNE numbers']).map((x) => <li>{x}</li>)}</ul>
       <p style="margin-top:12px">{es ? 'No garantizamos resultados: la indicación y el pronóstico los define el especialista tras evaluarte.' : 'We do not guarantee outcomes: the specialist decides the indication and prognosis after evaluating you.'}</p>
     </div>
   </section>
+
+  {es && (
+  <section>
+    <div class="wrap">
+      <h2>Cirugía en Perú según tu país</h2>
+      <p class="sub">Documentos para entrar al Perú, diferencia horaria, moneda y cómo llegar a Lima desde cada país.</p>
+      <ul class="links">{countries.map((x) => <li><a href={`/pacientes-internacionales/${x.slug}/`}>Pacientes {x.de}</a></li>)}</ul>
+    </div>
+  </section>
+  )}
 
   <Faq faqs={faqs} title={s.faq} />
 

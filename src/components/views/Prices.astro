@@ -14,8 +14,8 @@ const es = lang === 'es';
 const nm = (x: { es: string; en: string }) => (es ? x.es : x.en);
 const title = es ? 'Precios de cirugías en Lima por clínica (S/ y US$) | Cirugía 24 Horas' : 'Surgery Prices in Peru by Clinic (US$ and S/) | Cirugía 24 Horas';
 const description = es
-  ? 'Tabla de precios de más de 30 cirugías en Lima: desde y hasta por clínica, en soles y en dólares (US$ 1 = S/ 3.50). Evaluación sin costo.'
-  : 'Price table for 30+ surgeries in Lima, Peru: lowest and highest cost by clinic, in US dollars and soles (US$ 1 = S/ 3.50). Free evaluation.';
+  ? 'Tabla de precios de más de 30 cirugías en Lima: desde y hasta por clínica, en soles y en dólares (US$ 1 = S/ 3.50). Evaluación con el cirujano.'
+  : 'Price table for 30+ surgeries in Lima, Peru: lowest and highest cost by clinic, in US dollars and soles (US$ 1 = S/ 3.50). Evaluation with the surgeon.';
 const table = {
   '@type': 'Dataset',
   name: es ? 'Precios de cirugías por clínica en Lima' : 'Surgery prices by clinic in Lima, Peru',
@@ -51,8 +51,8 @@ const table = {
                 return (
                   <tr>
                     <td><a href={url.proc(p, lang)}><b>{nm(p)}</b></a></td>
-                    <td class="pr">{es ? pen(lo.price) : usd(lo.price)}<small>{es ? `≈ ${usd(lo.price)}` : pen(lo.price)}</small><small class="igv">{s.noIgv}</small><span class="lvl">{lo.name}</span></td>
-                    <td class="pr">{es ? pen(hi.price) : usd(hi.price)}<small>{es ? `≈ ${usd(hi.price)}` : pen(hi.price)}</small><small class="igv">{s.noIgv}</small><span class="lvl">{hi.name}</span></td>
+                    <td class="pr">{usd(lo.price)}<small>{pen(lo.price)}</small><small class="igv">{s.noIgv}</small><span class="lvl">{lo.name}</span></td>
+                    <td class="pr">{usd(hi.price)}<small>{pen(hi.price)}</small><small class="igv">{s.noIgv}</small><span class="lvl">{hi.name}</span></td>
                     <td>{r.length}</td>
                   </tr>
                 );

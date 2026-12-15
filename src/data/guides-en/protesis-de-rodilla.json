@@ -48,7 +48,7 @@
   "category": "Knee replacement",
   "keyword": "knee replacement cost peru",
   "intent": "transactional",
-  "tldr": "The cost of knee replacement in Peru varies by clinic. Cirugía 24 Horas offers options: from the all-inclusive package at Clínica Santa Lucía to premium clinics. The final price is set after the evaluation, which is a free initial evaluation.",
+  "tldr": "The cost of knee replacement in Peru varies by clinic. Cirugía 24 Horas offers options: from the all-inclusive package at Clínica Santa Lucía to premium clinics. The final price is set after the evaluation with the surgeon.",
   "bodyHtml": "<p>The <strong>cost of knee replacement in Peru</strong> depends on the clinic and on your case.</p><h2>Options by clinic</h2><p>You choose according to your budget: from the <strong>all-inclusive</strong> package at Clínica Santa Lucía to higher-level clinics. The same surgical team operates at all of them.</p><h2>What affects the price</h2><p>The procedure, the clinic, pre-operative tests, hospital stay and follow-up.</p><h2>How to get a quote</h2><p>The initial evaluation is free; with it you receive a quote for each clinic. Message us on WhatsApp.</p>",
   "faqs": [
    {
@@ -300,8 +300,8 @@
   "category": "Knee replacement",
   "keyword": "knee replacement lima",
   "intent": "commercial",
-  "tldr": "In Lima you can have a knee replacement and choose the clinic according to your budget: from the all-inclusive package at Clínica Santa Lucía to premium clinics. The same surgical team operates at all of them. Free initial evaluation.",
-  "bodyHtml": "<p><strong>Knee replacement in Lima</strong> with an options-based model: you choose the clinic and the price.</p><h2>Choose your option</h2><p>From the <strong>all-inclusive</strong> package at Clínica Santa Lucía to higher-level clinics.</p><h2>How to start</h2><p>Free initial evaluation; you receive a quote for each clinic and you decide. We care for patients from Lima, from all over Peru and from abroad.</p>",
+  "tldr": "In Lima you can have a knee replacement and choose the clinic according to your budget: from the all-inclusive package at Clínica Santa Lucía to premium clinics. The same surgical team operates at all of them. Evaluation with the surgeon.",
+  "bodyHtml": "<p><strong>Knee replacement in Lima</strong> with an options-based model: you choose the clinic and the price.</p><h2>Choose your option</h2><p>From the <strong>all-inclusive</strong> package at Clínica Santa Lucía to higher-level clinics.</p><h2>How to start</h2><p>Initial evaluation with the surgeon (it has a fee); you receive a quote for each clinic and you decide. We care for patients from Lima, from all over Peru and from abroad.</p>",
   "faqs": [
    {
     "q": "Does the surgeon change depending on the clinic?",

@@ -14,7 +14,7 @@ const es = lang === 'es';
 const list = id ? [specById(id)] : specialties;
 const sp = id ? specById(id) : null;
 const nm = (x: { es: string; en: string }) => (es ? x.es : x.en);
-const price = (n: number) => (es ? `${pen(n)} (≈ ${usd(n)})` : `${usd(n)} (${pen(n)})`);
+const price = (n: number) => `${usd(n)} (${pen(n)})`;
 const title = sp
   ? (es ? `${sp.es} en Lima: precios por clínica | Cirugía 24 Horas` : `${sp.en} in Peru: Costs by Clinic | Cirugía 24 Horas`)
   : (es ? 'Especialidades quirúrgicas en Lima | Cirugía 24 Horas' : 'Surgical Specialties in Peru | Cirugía 24 Horas');

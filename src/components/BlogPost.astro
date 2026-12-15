@@ -1,7 +1,7 @@
 ---
 // Artículo del blog migrado del WordPress: misma URL, mismo título SEO y mismo contenido (migración fiel).
 import Base from '../layouts/Base.astro';
-import { site, pen, waLink } from '../data/site';
+import { site, pen, usd, waLink, seoTitle } from '../data/site';
 import { procedures } from '../data/catalog';
 import { blogPosts, minPrice, url } from '../lib/data';
 import { orgId, physicianId } from '../lib/schema';
@@ -10,7 +10,8 @@ interface Props { post: (typeof blogPosts)[number] }
 const { post } = Astro.props;
 const text = post.html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const description = post.description || (text.length > 158 ? text.slice(0, 155).replace(/\s+\S*$/, '') + '…' : text);
-const title = (post.seoTitle || post.title).replace(/\s+–\s+Cirugía 24 horas$/i, ' | Cirugía 24 Horas');
+const rawTitle = (post.seoTitle || post.title).replace(/\s+–\s+Cirugía 24 horas$/i, ' | Cirugía 24 Horas');
+const title = seoTitle(rawTitle);
 
 // Procedimiento relacionado por palabra clave del título (enlace interno a su página de precios).
 const keys: [RegExp, string][] = [
@@ -44,7 +45,7 @@ const posting = {
     <Fragment set:html={post.html} />
     {proc && (
       <div class="info">
-        <b>{proc.es} en Lima:</b> desde {pen(minPrice(proc.id))} según la clínica. <a href={url.proc(proc, 'es')}>Ver precios por clínica</a> o <a href={waLink(`Hola, leí "${post.title}" y quiero información sobre ${proc.es}.`)} data-cta="whatsapp" target="_blank" rel="noopener">escríbenos por WhatsApp</a>.
+        <b>{proc.es} en Lima, Perú:</b> desde {usd(minPrice(proc.id))} ({pen(minPrice(proc.id))}) según la clínica. <a href={url.proc(proc, 'es')}>Ver precios por clínica</a> o <a href={waLink(`Hola, leí "${post.title}" y quiero información sobre ${proc.es}.`)} data-cta="whatsapp" target="_blank" rel="noopener">escríbenos por WhatsApp</a>.
       </div>
     )}
     <p class="byline">Publicado: {post.date.slice(0, 10)} · Actualizado: {(post.modified || post.date).slice(0, 10)} · Contenido educativo; no reemplaza la consulta médica. <a href="/legal/politica-editorial/">Política editorial</a></p>

@@ -6,7 +6,7 @@ import Base from '../layouts/Base.astro';
 import PriceTable from './PriceTable.astro';
 import Faq from './Faq.astro';
 import Doctors from './Doctors.astro';
-import { site, pen, usd, waLink, type Lang } from '../data/site';
+import { site, pen, usd, toUsd, waLink, type Lang } from '../data/site';
 import { procedures, procById, specById, type Faq as F } from '../data/catalog';
 import { variants } from '../data/catalog-extra';
 import { priceRows, highestRow, topPrice, guideAt, guidesOf, wpFaqs, url, pages, allInclusiveSL, blogPosts } from '../lib/data';
@@ -31,19 +31,19 @@ const cand = g(4), risks = g(5), recov = g(6), intl = g(3);
 const slAll = allInclusiveSL.has(id) ? rows.find((r) => r.clinic === 'santa-lucia') : undefined;
 const tldr = slAll
   ? (lang === 'es'
-    ? `${p.es} en Lima: en Clínica Santa Lucía cuesta ${pen(slAll.price)} (≈ ${usd(slAll.price)}) con paquete todo incluido. En otras clínicas el precio va hasta ${pen(hi.price)} (≈ ${usd(hi.price)}) en ${hi.name} y los exámenes previos pueden cobrarse aparte. El mismo equipo quirúrgico opera en todas las sedes; la evaluación inicial es sin costo y la indicación la define el especialista.`
-    : `${p.en} in Lima, Peru: at Clínica Santa Lucía it costs ${usd(slAll.price)} (${pen(slAll.price)}) as an all-inclusive package. At other clinics the price goes up to ${usd(hi.price)} (${pen(hi.price)}) at ${hi.name}, and pre-operative tests may be charged separately. The same surgical team operates at every clinic; the initial evaluation is free and the specialist decides the indication.`)
+    ? `${p.es} en Lima, Perú: en Clínica Santa Lucía cuesta ${usd(slAll.price)} (${pen(slAll.price)}) con paquete todo incluido. En otras clínicas el precio va hasta ${usd(hi.price)} (${pen(hi.price)}) en ${hi.name} y los exámenes previos pueden cobrarse aparte. El mismo equipo quirúrgico opera en todas las sedes; la evaluación inicial con el cirujano tiene costo y la indicación la define el especialista.`
+    : `${p.en} in Lima, Peru: at Clínica Santa Lucía it costs ${usd(slAll.price)} (${pen(slAll.price)}) as an all-inclusive package. At other clinics the price goes up to ${usd(hi.price)} (${pen(hi.price)}) at ${hi.name}, and pre-operative tests may be charged separately. The same surgical team operates at every clinic; the initial evaluation with the surgeon has a fee and the specialist decides the indication.`)
   : lang === 'es'
-  ? `${p.es} en Lima cuesta desde ${pen(lo.price)} (≈ ${usd(lo.price)}) en ${lo.name} hasta ${pen(hi.price)} (≈ ${usd(hi.price)}) en ${hi.name}, según la clínica que elijas. El mismo equipo quirúrgico opera en todas las sedes; la evaluación inicial es sin costo y la indicación la define el especialista.`
-  : `${p.en} in Lima, Peru costs from ${usd(lo.price)} (${pen(lo.price)}) at ${lo.name} to ${usd(hi.price)} (${pen(hi.price)}) at ${hi.name}, depending on the clinic you choose. The same surgical team operates at every clinic; the initial evaluation is free and the specialist decides the indication.`;
+  ? `${p.es} en Lima, Perú, cuesta desde ${usd(lo.price)} (${pen(lo.price)}) en ${lo.name} hasta ${usd(hi.price)} (${pen(hi.price)}) en ${hi.name}, según la clínica que elijas. El mismo equipo quirúrgico opera en todas las sedes; la evaluación inicial con el cirujano tiene costo y la indicación la define el especialista.`
+  : `${p.en} in Lima, Peru costs from ${usd(lo.price)} (${pen(lo.price)}) at ${lo.name} to ${usd(hi.price)} (${pen(hi.price)}) at ${hi.name}, depending on the clinic you choose. The same surgical team operates at every clinic; the initial evaluation with the surgeon has a fee and the specialist decides the indication.`;
 
 // En minúsculas salvo que el nombre tenga siglas (CPRE): «Precio de CPRE con SpyGlass».
 const lc = (t: string) => (/[A-Z]{2}/.test(t) ? t : t.toLowerCase());
 const short = lang === 'es' ? p.shortEs ?? p.es : p.shortEn ?? p.en;
-const title = lang === 'es' ? `${short} en Lima: precio desde ${pen(lo.price)}` : `${short} in Peru: Cost from ${usd(lo.price)}`;
+const title = lang === 'es' ? `${short} en Perú: precio desde ${usd(lo.price)}` : `${short} in Peru: Cost from ${usd(lo.price)}`;
 const description = (lang === 'es'
-  ? `Precio de ${lc(p.es)} en ${rows.length} clínicas de Lima: desde ${pen(lo.price)} (≈ ${usd(lo.price)}) hasta ${pen(hi.price)}. Mismo equipo quirúrgico y evaluación sin costo.`
-  : `${p.en} cost in Peru at ${rows.length} clinics in Lima: from ${usd(lo.price)} to ${usd(hi.price)} (${pen(lo.price)}–${pen(hi.price)}). Same surgical team, free evaluation.`);
+  ? `Precio de ${lc(p.es)} en Perú para pacientes de todo el mundo hispano: desde ${usd(lo.price)} hasta ${usd(hi.price)} en ${rows.length} clínicas de Lima. Mismo equipo quirúrgico.`
+  : `${p.en} cost in Peru at ${rows.length} clinics in Lima: from ${usd(lo.price)} to ${usd(hi.price)} (${pen(lo.price)}–${pen(hi.price)}). Same surgical team.`);
 
 const dedupe = (list: F[]) => list.filter((f, i) => list.findIndex((x) => x.q === f.q) === i);
 const faqs: F[] = dedupe(lang === 'es'
@@ -83,16 +83,20 @@ const service = {
   areaServed: [{ '@type': 'Country', name: 'Peru' }, { '@type': 'Place', name: 'Worldwide' }],
   offers: {
     '@type': 'AggregateOffer',
-    priceCurrency: 'PEN',
-    lowPrice: lo.price,
-    highPrice: hi.price,
+    // Web global (15-dic-2026): rango en dólares referenciales; cada oferta lleva además el precio oficial en soles.
+    priceCurrency: 'USD',
+    lowPrice: toUsd(lo.price),
+    highPrice: toUsd(hi.price),
     offerCount: rows.length,
     offers: rows.map((r) => ({
       '@type': 'Offer',
       name: `${name} · ${r.name}`,
-      price: r.price,
-      priceCurrency: 'PEN',
-      priceSpecification: { '@type': 'PriceSpecification', price: r.price, priceCurrency: 'PEN', valueAddedTaxIncluded: false },
+      price: toUsd(r.price),
+      priceCurrency: 'USD',
+      priceSpecification: [
+        { '@type': 'PriceSpecification', price: toUsd(r.price), priceCurrency: 'USD', valueAddedTaxIncluded: false, description: `Referencial: US$ 1 = S/ ${site.fx.usd.toFixed(2)}` },
+        { '@type': 'PriceSpecification', price: r.price, priceCurrency: 'PEN', valueAddedTaxIncluded: false },
+      ],
       availability: 'https://schema.org/InStock',
       seller: { '@type': 'MedicalClinic', name: r.name, address: { '@type': 'PostalAddress', addressLocality: r.district, addressRegion: 'Lima', addressCountry: 'PE' } },
     })),
@@ -103,7 +107,7 @@ const service = {
   <section class="hero">
     <div class="wrap">
       <span class="kicker">{lang === 'es' ? sp.es : sp.en} · Lima, {lang === 'es' ? 'Perú' : 'Peru'}</span>
-      <h1>{lang === 'es' ? <>{p.es} en Lima: <span class="hl">precio desde {pen(lo.price)}</span></> : <>{p.en} in Peru: <span class="hl">cost from {usd(lo.price)}</span></>}</h1>
+      <h1>{lang === 'es' ? <>{p.es} en Perú: <span class="hl">precio desde {usd(lo.price)}</span></> : <>{p.en} in Peru: <span class="hl">cost from {usd(lo.price)}</span></>}</h1>
       <p class="igv">{s.noIgv}</p>
       <p class="answer"><b>{s.tldr}:</b> {tldr}</p>
       <div class="cta">
@@ -112,7 +116,7 @@ const service = {
       </div>
       <div class="chips">
         <span><b>{rows.length}</b> {lang === 'es' ? 'alternativas de clínica' : 'clinic options'}</span>
-        <span><b>{lang === 'es' ? 'Evaluación' : 'Evaluation'}</b> {lang === 'es' ? 'sin costo' : 'free'}</span>
+        <span><b>US$</b> {lang === 'es' ? 'precios en dólares' : 'prices in US dollars'}</span>
         <span><b>S/ + US$</b> {lang === 'es' ? 'precios en dos monedas' : 'prices in two currencies'}</span>
       </div>
     </div>
@@ -138,7 +142,7 @@ const service = {
                     <td>{x.href ? <a href={url.proc(procById(x.href), lang)}><b>{x[lang]}</b></a> : <b>{x[lang]}</b>}</td>
                     {vColsUsed.map(([k]) => {
                       const n = x.prices[k];
-                      return <td class="pr">{n == null ? '—' : <>{lang === 'es' ? pen(n) : usd(n)}<small>{lang === 'es' ? `≈ ${usd(n)}` : pen(n)}</small><small class="igv">{s.noIgv}</small></>}</td>;
+                      return <td class="pr">{n == null ? '—' : <>{usd(n)}<small>{pen(n)}</small><small class="igv">{s.noIgv}</small></>}</td>;
                     })}
                   </tr>
                 ))}

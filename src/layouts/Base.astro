@@ -2,7 +2,7 @@
 // Plantilla única ES/EN: CSS inline, fuentes autoalojadas (Raleway + Roboto, las de la web actual), sin framework JS.
 // Colores del logo (manos verde #89CD35 y celeste #01CCF3, corazón rojo) + azul de botones #006BFF y marino #112038
 // de la web actual. Medición: GA4 + Google Ads con Consent Mode v2 (denegado hasta que la persona acepte el banner).
-import { site, waLink, telLink, fitTitle, fitDesc, type Lang } from '../data/site';
+import { site, waLink, telLink, fitTitle, fitDesc, seoTitle, type Lang } from '../data/site';
 import { buildSchema, type Crumb } from '../lib/schema';
 import { L } from '../lib/i18n';
 import { pages, specialties, url } from '../lib/data';
@@ -27,7 +27,7 @@ interface Props {
 const { lang, alt = {}, crumbs, faqs, main, page, type, reviewed, noindex = false, waMsg, ogImage = '/og.jpg' } = Astro.props;
 // La marca va al final del title solo si cabe en 60 caracteres; la description se corta en 160.
 const raw = Astro.props.title.replace(/ \| Cirugía 24 Horas$/, '');
-const title = fitTitle(raw);
+const title = fitTitle(seoTitle(raw));
 const description = fitDesc(Astro.props.description);
 const s = L(lang);
 const path = Astro.url.pathname;

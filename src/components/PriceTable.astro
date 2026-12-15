@@ -13,8 +13,8 @@ const name = lang === 'es' ? p.es : p.en;
 const rows = priceRows(proc, lang);
 // Biblia 8-dic-2026: en apéndice y prótesis de rodilla Santa Lucía es todo incluido; no destacar a Raimondi como la más económica.
 const cheapest = allInclusiveSL.has(proc) ? undefined : rows[0]?.price;
-const first = (n: number) => (lang === 'es' ? pen(n) : usd(n));
-const second = (n: number) => (lang === 'es' ? `≈ ${usd(n)}` : pen(n));
+const first = (n: number) => usd(n);
+const second = (n: number) => pen(n);
 const wa = (clinic: string) => waLink(lang === 'es' ? `Hola, quiero una cotización para ${p.es} en ${clinic}.` : `Hello, I would like a quote for ${p.en} at ${clinic} in Lima, Peru.`);
 ---
 <div class="table-wrap">

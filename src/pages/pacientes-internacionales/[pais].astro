@@ -1,0 +1,108 @@
+---
+// Cirugía en Perú para pacientes de cada país de habla hispana (15-dic-2026). Solo ES: sin par EN, sin hreflang.
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import { site, pen, usd, waLink } from '../../data/site';
+import { procedures } from '../../data/catalog';
+import { minPrice, url, pages } from '../../lib/data';
+import { L } from '../../lib/i18n';
+import { countries, countryBySlug, idDocText } from '../../data/countries';
+
+export function getStaticPaths() { return countries.map((c) => ({ params: { pais: c.slug } })); }
+const c = countryBySlug(Astro.params.pais!);
+const s = L('es');
+const path = `/pacientes-internacionales/${c.slug}/`;
+const top = ['vesicula', 'manga-gastrica', 'cirugia-de-hernia-inguinal', 'protesis-de-rodilla', 'protesis-de-cadera', 'rinoplastia', 'lipoescultura', 'cirugia-de-aumento-de-mamas', 'tratamiento-de-ginecomastia', 'prostata']
+  .map((id) => procedures.find((p) => p.id === id)!).filter(Boolean);
+const lowest = Math.min(...top.map((p) => minPrice(p.id)));
+const title = `Cirugía en Perú para pacientes ${c.de}: precios en US$`.length <= 60
+  ? `Cirugía en Perú para pacientes ${c.de}: precios en US$`
+  : `Cirugía en Perú desde ${c.name}: precios en dólares`;
+const description = `Opérate en Lima si vives en ${c.name}: precios en dólares desde ${usd(lowest)}, documentos para viajar, diferencia horaria y evaluación a distancia en español.`;
+const waMsg = `Hola, vivo en ${c.name} y quiero cotizar una cirugía en Lima.`;
+const answer = `Si vives en ${c.name} puedes operarte en Lima, Perú, en una de las cinco clínicas de nuestra red, con precios desde ${usd(lowest)} (${pen(lowest)}) según la cirugía y la clínica. Primero revisamos tus exámenes a distancia, luego recibes la cotización en dólares por escrito y coordinamos tu viaje, la cirugía y los controles al volver.`;
+const steps: [string, string][] = [
+  ['Envía tus exámenes', `Por WhatsApp desde ${c.name}: diagnóstico, informes e imágenes. Te respondemos en español.`],
+  ['Evaluación con el cirujano', 'Por videollamada. Tiene costo: te indicamos el monto antes de agendarla.'],
+  ['Cotización en dólares', 'Precio por clínica, qué incluye y cuántos días debes quedarte en Lima, por escrito.'],
+  ['Viaje a Lima', 'Llegas al aeropuerto Jorge Chávez (LIM); coordinamos traslados y te sugerimos alojamiento cerca de la clínica.'],
+  ['Cirugía y primeros controles', 'Consulta presencial, exámenes preoperatorios, cirugía y controles antes de tu vuelo de regreso.'],
+  [`Seguimiento en ${c.name}`, 'Controles por videollamada con tu cirujano e informe médico para tu médico local.'],
+];
+const others = countries.filter((x) => x.slug !== c.slug);
+const page = {
+  about: { '@type': 'Thing', name: 'Turismo médico: cirugía en Lima, Perú' },
+  audience: { '@type': 'PeopleAudience', geographicArea: { '@type': 'Country', name: c.name } },
+  spatialCoverage: { '@type': 'Country', name: c.name },
+};
+const crumbs = [
+  { name: s.international, href: pages.international.es },
+  { name: c.name, href: path },
+];
+---
+<Base lang="es" title={title} description={description} alt={{ es: path }} crumbs={crumbs} faqs={c.faqs} page={page} waMsg={waMsg}>
+  <section class="hero">
+    <div class="wrap">
+      <span class="kicker">Pacientes {c.de} · Lima, Perú</span>
+      <h1>Cirugía en Perú para pacientes {c.de}: <span class="hl">precios en dólares</span></h1>
+      <p class="answer"><b>{s.tldr}:</b> {answer}</p>
+      <div class="cta">
+        <a class="btn btn-wa" href={waLink(waMsg)} data-cta="whatsapp" target="_blank" rel="noopener">Enviar mis exámenes por WhatsApp</a>
+        <a class="btn btn-out" href={pages.prices.es}>Ver todos los precios en dólares</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2>Por qué pacientes {c.de} se operan en Lima</h2>
+      <p>{c.note}</p>
+      <p>El mismo equipo de cirujanos opera en las cinco clínicas de la red; lo que cambia entre ellas es la habitación, la infraestructura y el precio. Todos los médicos tienen colegiatura (CMP) y registro de especialista (RNE) verificables en el Colegio Médico del Perú.</p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Precios en dólares para pacientes {c.de}</h2>
+      <p class="sub">Precio desde la clínica de menor costo de la red. En cada cirugía ves la tabla completa por clínica.</p>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr">Precio de cirugías en Lima, Perú, en dólares, para pacientes {c.de}</caption>
+          <thead><tr><th scope="col">Cirugía</th><th scope="col">Desde (US$)</th><th scope="col">Desde (S/)</th></tr></thead>
+          <tbody>{top.map((p) => <tr><td><a href={url.proc(p, 'es')}><b>{p.es}</b></a></td><td class="pr">{usd(minPrice(p.id))}<small class="igv">{s.noIgv}</small></td><td>{pen(minPrice(p.id))}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="note">{s.fxNote(site.fx.usd, site.fx.date)} {c.usesUsd ? `En ${c.name} se usa el dólar, así que el monto en US$ se compara de forma directa.` : `Si pagas desde ${c.name}, tu banco convierte desde el ${c.currency} con su propio tipo de cambio y comisiones.`}</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid three">
+      <div class="card"><h3>Documentos para entrar al Perú</h3><p>{idDocText(c)}</p></div>
+      <div class="card"><h3>Diferencia horaria con Lima</h3><p>{c.time}</p></div>
+      <div class="card"><h3>Cómo llegar a Lima</h3><p>{c.travel}</p></div>
+      <div class="card"><h3>Moneda y pago</h3><p>En {c.name} se usa el {c.currency}. Te mostramos cada precio en dólares y en soles; la moneda y la forma de pago se confirman por escrito con la clínica antes de programar la cirugía.</p></div>
+      <div class="card"><h3>Seguro de viaje</h3><p>Los planes de salud de otros países no suelen cubrir una cirugía programada en el extranjero. Te recomendamos un seguro de viaje que cubra complicaciones médicas durante tu estadía.</p></div>
+      <div class="card"><h3>Idioma</h3><p>Todo el proceso es en español: evaluación, cotización, consulta, cirugía y controles. También atendemos en inglés.</p></div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Cómo es el proceso desde {c.name}, paso a paso</h2>
+      <div class="steps">{steps.map(([b, t]) => <div class="step"><div><b>{b}</b><p>{t}</p></div></div>)}</div>
+      <p style="margin-top:16px">Pacientes de {c.cities.join(', ')} y del resto de {c.name} nos escriben al {site.phoneDisplay} (WhatsApp) o a {site.email}. Horario de coordinación: {site.hours.es}.</p>
+    </div>
+  </section>
+
+  <Faq faqs={c.faqs} title={`Preguntas frecuentes de pacientes ${c.de}`} />
+
+  <section>
+    <div class="wrap">
+      <p class="note">{s.disclaimer} La indicación de la cirugía, la estadía en Lima y la fecha del vuelo de regreso las define el cirujano tras evaluarte.</p>
+      <h2>Pacientes de otros países</h2>
+      <ul class="links">{others.map((x) => <li><a href={`/pacientes-internacionales/${x.slug}/`}>Cirugía en Perú para pacientes {x.de}</a></li>)}</ul>
+      <p style="margin-top:12px"><a href={pages.international.es}>Guía completa para pacientes internacionales →</a></p>
+    </div>
+  </section>
+</Base>

@@ -44,7 +44,7 @@
  {
   "es": "tunel-carpiano-precio-peru",
   "title": "Carpal Tunnel Surgery Cost in Peru: Options by Clinic",
-  "description": "Carpal tunnel surgery cost in Peru with options by clinic: from low-cost to all-inclusive. Quote after a free initial evaluation.",
+  "description": "Carpal tunnel surgery cost in Peru with options by clinic: from low-cost to all-inclusive. Quote after the initial evaluation with the surgeon.",
   "category": "Carpal tunnel surgery",
   "keyword": "carpal tunnel surgery cost peru",
   "intent": "transactional",
@@ -300,8 +300,8 @@
   "category": "Carpal tunnel surgery",
   "keyword": "carpal tunnel surgery lima",
   "intent": "commercial",
-  "tldr": "In Lima you can have carpal tunnel surgery and choose the clinic according to your budget: from low-cost (Raimondi) to timely and specialized (Santa Lucía) or all-inclusive at premium clinics. The same surgical team operates at all of them. Free initial evaluation.",
-  "bodyHtml": "<p><strong>Carpal tunnel surgery in Lima</strong> with an options-based model: you choose the clinic and the price.</p><h2>Choose your option</h2><p>From <strong>low-cost</strong> (Clínica Raimondi) to <strong>timely and specialized</strong> (Clínica Santa Lucía) or <strong>all-inclusive</strong> at higher-level clinics.</p><h2>How to start</h2><p>Free initial evaluation; you receive a quote for each clinic and decide. We care for patients from Lima, from all over Peru and from abroad.</p>",
+  "tldr": "In Lima you can have carpal tunnel surgery and choose the clinic according to your budget: from low-cost (Raimondi) to timely and specialized (Santa Lucía) or all-inclusive at premium clinics. The same surgical team operates at all of them. Evaluation with the surgeon.",
+  "bodyHtml": "<p><strong>Carpal tunnel surgery in Lima</strong> with an options-based model: you choose the clinic and the price.</p><h2>Choose your option</h2><p>From <strong>low-cost</strong> (Clínica Raimondi) to <strong>timely and specialized</strong> (Clínica Santa Lucía) or <strong>all-inclusive</strong> at higher-level clinics.</p><h2>How to start</h2><p>Initial evaluation with the surgeon (it has a fee); you receive a quote for each clinic and decide. We care for patients from Lima, from all over Peru and from abroad.</p>",
   "faqs": [
    {
     "q": "Does the surgeon change depending on the clinic?",

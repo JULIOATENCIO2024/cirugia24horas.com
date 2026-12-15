@@ -4,7 +4,7 @@
 
 export const site = {
   name: 'Cirugía 24 Horas',
-  tagline: { es: 'Cirugía en Perú: rápida de coordinar, especializada y a tu presupuesto', en: 'Surgery in Peru: specialized, timely and affordable' },
+  tagline: { es: 'Cirugía en Perú para pacientes de todo el mundo hispano, con precios en dólares', en: 'Surgery in Peru: specialized, timely and affordable' },
   url: 'https://cirugia24horas.com',
   legalName: 'AQUINT Health Group SAC',
   ruc: '', // PENDIENTE
@@ -27,6 +27,8 @@ export const site = {
   financing: { name: 'Salud Pay', url: 'https://saludpay.com.pe/' },
   /** Tipo de cambio referencial pedido por el cliente el 18-oct-2026: US$ 1 = S/ 3.50. */
   fx: { usd: 3.5, date: '2026-10-18' },
+  /** Última actualización del contenido (lastmod del sitemap). */
+  updated: '2026-12-15',
   reviewer: 'dr-julio-atencio-cruz',
 };
 
@@ -39,13 +41,47 @@ export const fitDesc = (t: string) => (t.length <= 160 ? t : t.slice(0, 157).rep
 
 export type Lang = 'es' | 'en';
 
+/** SEO 15-dic-2026: acorta un <title> de más de 65 caracteres sin cambiar el H1. */
+export const seoTitle = (t: string): string => {
+  if (t.length <= 65) return t;
+  const manual: Record<string, string> = {
+    'Apendicectomía: qué es y cómo se realiza la operación de apendicitis': 'Apendicectomía: qué es y cómo se realiza la operación',
+    '¿Cómo tratar un embarazo ectópico y cuál es la mejor opción según el caso?': '¿Cómo se trata un embarazo ectópico? Opciones según el caso',
+    '¿Después de un embarazo ectópico cuánto tiempo debo esperar para volver a embarazarme?': 'Embarazo después de un ectópico: cuánto tiempo esperar',
+    'Dr. Boris Villavicencio Peña — Cirugía de cabeza, cuello y maxilofacial': 'Dr. Boris Villavicencio Peña — Cirugía de cabeza y cuello',
+    'Dr. Boris Villavicencio Peña — Head, neck and maxillofacial surgery': 'Dr. Boris Villavicencio Peña — Head and neck surgery',
+    'Cuidados de enfermería en el manejo del embarazo ectópico durante el tratamiento': 'Cuidados de enfermería en el embarazo ectópico',
+    'Por qué operarte de cirugía de quiste hidatídico hepático en Perú: comparación por país': 'Quiste hidatídico hepático: por qué operarte en Perú',
+    'Riesgos y complicaciones de la cirugía de quiste hidatídico hepático': 'Riesgos de la cirugía de quiste hidatídico hepático',
+    '¿Para qué sirve la circuncisión y qué beneficios tiene este procedimiento?': '¿Para qué sirve la circuncisión? Beneficios',
+    '¿Qué es el cáncer de próstata y cómo se desarrolla esta enfermedad?': '¿Qué es el cáncer de próstata y cómo se desarrolla?',
+    '¿Puede una prueba de embarazo salir negativa en un embarazo ectópico?': '¿La prueba de embarazo sale negativa en un ectópico?',
+    'Síntomas de un embarazo ectópico en los primeros días de gestación': 'Síntomas de un embarazo ectópico en los primeros días',
+    'Tipos de embarazo ectópico y cómo se clasifican según su localización': 'Tipos de embarazo ectópico según su localización',
+  };
+  if (manual[t]) return manual[t];
+  let x = t.replace(/ de forma segura\?$/, '?').replace(/^[^\p{L}¿¡]+/u, '');
+  if (/^Después de una rinoplastia, ¿cuándo se pueden tener relaciones/.test(x)) return 'Relaciones sexuales después de una rinoplastia: ¿cuándo?';
+  if (x.length <= 65) return x;
+  x = x.replace(/ para extranjeros \(turismo médico\)$/, ' para extranjeros').replace(/: precio en Perú y alternativas por clínica$/, ': precio en Perú por clínica');
+  if (x.length <= 65) return x;
+  const colon = x.match(/^(.{20,64}?)[:]\s/);
+  if (colon) return colon[1];
+  const q = x.match(/^(¿.{20,62}?\?)\s/);
+  if (q) return q[1];
+  const cut = (re: RegExp) => { let best = ''; for (const m of x.matchAll(re)) if (m.index! >= 35 && m.index! <= 62) best = x.slice(0, m.index); return best; };
+  const b = cut(/ y | o |, /g);
+  if (b) return x.startsWith('¿') ? b.replace(/[,]$/, '') + '?' : b.replace(/[,]$/, '');
+  return x;
+};
+
 export const toUsd = (pen: number) => Math.round(pen / site.fx.usd);
 const fmt = (n: number) => n.toLocaleString('en-US');
 // Espacio no separable: "S/ 2,500" nunca se parte en dos líneas.
 export const pen = (n: number) => `S/ ${fmt(n)}`;
 export const usd = (n: number) => `US$ ${fmt(toUsd(n))}`;
-/** Precio en las dos monedas: en ES primero soles, en EN primero dólares. */
-export const both = (n: number, lang: Lang) => (lang === 'es' ? `${pen(n)} (≈ ${usd(n)})` : `${usd(n)} (${pen(n)})`);
+/** Precio en las dos monedas: dólares primero en ES y EN (web global, 15-dic-2026); soles como precio oficial de la clínica. */
+export const both = (n: number, _lang?: Lang) => `${usd(n)} (${pen(n)})`;
 
 export const waLink = (msg?: string) => `https://wa.me/${site.whatsapp}${msg ? `?text=${encodeURIComponent(msg)}` : ''}`;
 export const telLink = () => `tel:${site.phone}`;

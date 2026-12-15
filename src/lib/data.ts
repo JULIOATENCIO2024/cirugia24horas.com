@@ -1,7 +1,7 @@
 import wp from '../data/wp-procedures.json';
 import posts from '../data/wp-posts.json';
 import { procedures, specialties, procById, specById, guideBaseEn, archetypeEn, bariatricEn, type Procedure, type Faq } from '../data/catalog';
-import { clinicAlias, clinicById, type Lang } from '../data/site';
+import { clinicAlias, clinicById, pen, usd, type Lang } from '../data/site';
 
 // ---------- Guías (20 por servicio, ES + EN) ----------
 const esFiles = import.meta.glob('../data/guides-es/*.json', { eager: true, import: 'default' }) as Record<string, any[]>;
@@ -52,12 +52,14 @@ const dict: Record<string, string> = {
   'No incluye (los cobra la clínica según su tarifario)': 'Not included (paid at the clinic per its price list)', 'Sí incluye (todo incluido)': 'Included (all-inclusive)',
   'Ambulatoria': 'Outpatient (same day)', 'Con hospitalización': 'With hospital stay',
 };
+// Web global (15-dic-2026): los montos en soles de las tarjetas también se muestran primero en dólares.
+const dual = (v: string) => v.replace(/S\/ ?([\d,]+)/g, (_m, n: string) => `${usd(Number(n.replace(/,/g, '')))} (${pen(Number(n.replace(/,/g, '')))})`);
 const tr = (v: string | undefined, lang: Lang) => {
   if (!v) return '';
-  if (lang === 'es') return v.replace(/\.$/, '');
+  if (lang === 'es') return dual(v.replace(/\.$/, ''));
   const m = v.match(/^No incluye - (S\/ ?[\d,]+)$/);
-  if (m) return `Not included (${m[1]})`;
-  return dict[v] ?? dict[v.replace(/\.$/, '')] ?? v;
+  if (m) return `Not included (${dual(m[1])})`;
+  return dual(dict[v] ?? dict[v.replace(/\.$/, '')] ?? v);
 };
 
 export type PriceRow = {

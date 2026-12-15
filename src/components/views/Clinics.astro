@@ -67,7 +67,7 @@ const node = c && {
                 {offers.map(({ p, r }) => (
                   <tr>
                     <td><a href={url.proc(p, lang)}><b>{es ? p.es : p.en}</b></a></td>
-                    <td class="pr">{es ? pen(r!.price) : usd(r!.price)}<small>{es ? `≈ ${usd(r!.price)}` : pen(r!.price)}</small><small class="igv">{s.noIgv}</small></td>
+                    <td class="pr">{usd(r!.price)}<small>{pen(r!.price)}</small><small class="igv">{s.noIgv}</small></td>
                     <td>{r!.preop || '—'}</td>
                     <td>{r!.room || '—'}</td>
                   </tr>

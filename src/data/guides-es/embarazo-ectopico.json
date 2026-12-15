@@ -48,8 +48,8 @@
   "category": "Cirugía de embarazo ectópico",
   "keyword": "cirugía de embarazo ectópico precio peru",
   "intent": "transactional",
-  "tldr": "El precio de la cirugía de embarazo ectópico en Perú varía según la clínica. Cirugía 24 Horas ofrece alternativas: desde bajo costo (Clínica Raimondi) hasta todo incluido en clínicas premium. El precio final se define tras la evaluación, que es sin costo.",
-  "bodyHtml": "<p>El <strong>precio de la cirugía de embarazo ectópico en Perú</strong> depende de la clínica y del caso.</p><h2>Alternativas por clínica</h2><p>Eliges según tu presupuesto: desde <strong>bajo costo</strong> (Clínica Raimondi) hasta paquetes <strong>todo incluido</strong> en clínicas de mayor nivel. El mismo equipo quirúrgico opera en todas.</p><h2>Qué influye</h2><p>El procedimiento, la clínica, los exámenes preoperatorios, la hospitalización y el seguimiento.</p><h2>Cómo cotizar</h2><p>La evaluación inicial es sin costo; con ella recibes la cotización por clínica. Escríbenos por WhatsApp.</p>",
+  "tldr": "El precio de la cirugía de embarazo ectópico en Perú varía según la clínica. Cirugía 24 Horas ofrece alternativas: desde bajo costo (Clínica Raimondi) hasta todo incluido en clínicas premium. El precio final se define tras la evaluación con el cirujano.",
+  "bodyHtml": "<p>El <strong>precio de la cirugía de embarazo ectópico en Perú</strong> depende de la clínica y del caso.</p><h2>Alternativas por clínica</h2><p>Eliges según tu presupuesto: desde <strong>bajo costo</strong> (Clínica Raimondi) hasta paquetes <strong>todo incluido</strong> en clínicas de mayor nivel. El mismo equipo quirúrgico opera en todas.</p><h2>Qué influye</h2><p>El procedimiento, la clínica, los exámenes preoperatorios, la hospitalización y el seguimiento.</p><h2>Cómo cotizar</h2><p>La evaluación inicial con el cirujano tiene costo (te indicamos el monto por WhatsApp); con ella recibes la cotización por clínica. Escríbenos por WhatsApp.</p>",
   "faqs": [
    {
     "q": "¿Cuál es la opción más económica?",
@@ -267,7 +267,7 @@
    },
    {
     "q": "¿Cuánto cuesta?",
-    "a": "Depende de la clínica elegida; la evaluación inicial es sin costo."
+    "a": "Depende de la clínica elegida; la evaluación inicial con el cirujano tiene costo y te indicamos el monto antes de agendarla."
    }
   ],
   "reviewed": true
@@ -300,8 +300,8 @@
   "category": "Cirugía de embarazo ectópico",
   "keyword": "cirugía de embarazo ectópico lima",
   "intent": "commercial",
-  "tldr": "En Lima puedes operarte de cirugía de embarazo ectópico eligiendo la clínica según tu presupuesto: desde bajo costo (Raimondi) hasta rápida y especializada (Santa Lucía) o todo incluido en clínicas premium. El mismo equipo quirúrgico opera en todas. Evaluación sin costo.",
-  "bodyHtml": "<p><strong>Cirugía de embarazo ectópico en Lima</strong> con un modelo de alternativas: tú eliges la clínica y el precio.</p><h2>Elige tu alternativa</h2><p>Desde <strong>bajo costo</strong> (Clínica Raimondi) a <strong>rápida y especializada</strong> (Clínica Santa Lucía) o <strong>todo incluido</strong> en clínicas de mayor nivel.</p><h2>Cómo empezar</h2><p>Evaluación inicial sin costo; recibes la cotización por clínica y decides. Atendemos a pacientes de Lima, de todo el Perú y del extranjero.</p>",
+  "tldr": "En Lima puedes operarte de cirugía de embarazo ectópico eligiendo la clínica según tu presupuesto: desde bajo costo (Raimondi) hasta rápida y especializada (Santa Lucía) o todo incluido en clínicas premium. El mismo equipo quirúrgico opera en todas. Evaluación con el cirujano.",
+  "bodyHtml": "<p><strong>Cirugía de embarazo ectópico en Lima</strong> con un modelo de alternativas: tú eliges la clínica y el precio.</p><h2>Elige tu alternativa</h2><p>Desde <strong>bajo costo</strong> (Clínica Raimondi) a <strong>rápida y especializada</strong> (Clínica Santa Lucía) o <strong>todo incluido</strong> en clínicas de mayor nivel.</p><h2>Cómo empezar</h2><p>Evaluación inicial con el cirujano (tiene costo); recibes la cotización por clínica y decides. Atendemos a pacientes de Lima, de todo el Perú y del extranjero.</p>",
   "faqs": [
    {
     "q": "¿Cambia el cirujano según la clínica?",

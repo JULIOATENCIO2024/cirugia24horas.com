@@ -2,19 +2,23 @@
 import type { APIRoute } from 'astro';
 import { site, pen, usd } from '../data/site';
 import { procedures, specialties, minPrice, maxPrice, url, pages } from '../lib/data';
+import { countries } from '../data/countries';
 
 export const GET: APIRoute = () => {
   const abs = (p: string) => `${site.url}${p}`;
   const lines = [
     `# ${site.name}`,
     '',
-    `> Surgical coordination marketplace in Lima, Peru (Spanish and English). The same surgical team operates at five partner clinics with different price levels: Clínica Raimondi (low-cost), Clínica Santa Lucía (shortest waiting time), Clínica Gastroenterológica (specialized), Clínica Higuereta (ICU) and Clínica Del Inca (premium). Free initial evaluation, fixed written quote, support for international patients. Prices are published in Peruvian soles; US dollar amounts use US$ 1 = S/ ${site.fx.usd.toFixed(2)} (${site.fx.date}).`,
+    `> Surgical coordination marketplace in Lima, Peru (Spanish and English). The same surgical team operates at five partner clinics with different price levels: Clínica Raimondi (low-cost), Clínica Santa Lucía (shortest waiting time), Clínica Gastroenterológica (specialized), Clínica Higuereta (ICU) and Clínica Del Inca (premium). Serves Spanish-speaking patients worldwide (Mexico, Colombia, Ecuador, Bolivia, Chile, Argentina, Venezuela, Paraguay, Uruguay, Central America, the United States and Spain) and English speakers. Prices are shown in US dollars (reference, US$ 1 = S/ ${site.fx.usd.toFixed(2)}, ${site.fx.date}) next to the official price in Peruvian soles; prices exclude Peru's 18% IGV. The initial evaluation with the surgeon has a fee (amount given on WhatsApp before booking); the quote by clinic is fixed and in writing.`,
+    '',
+    `> Resumen en español: Cirugía 24 Horas coordina más de 30 cirugías en 5 clínicas de Lima, Perú, para pacientes de todo el mundo hispano, con precios en dólares (referenciales, S/ ${site.fx.usd.toFixed(2)} por US$ 1) y el precio oficial en soles. La evaluación inicial con el cirujano tiene costo. Atención en español e inglés.`,
     '',
     `Contact: WhatsApp ${site.phoneDisplay} · ${site.email} · ${site.address}, ${site.district}, Lima, Peru. Medical reviewer: Dr. Julio Atencio Cruz (CMP 58882, RNE 30813).`,
     '',
     '## Key pages',
     `- [Prices by clinic (EN)](${abs(pages.prices.en)}) · [Precios (ES)](${abs(pages.prices.es)})`,
     `- [International patients](${abs(pages.international.en)}) · [Pacientes internacionales](${abs(pages.international.es)})`,
+    `- Pacientes por país (ES): ${countries.map((c) => `[${c.name}](${abs(`/pacientes-internacionales/${c.slug}/`)})`).join(' · ')}`,
     `- [How it works](${abs(pages.how.en)}) · [Clinics](${abs(pages.clinics.en)}) · [Doctors](${abs(pages.doctors.en)}) · [Guides](${abs(pages.guides.en)})`,
     '',
   ];
