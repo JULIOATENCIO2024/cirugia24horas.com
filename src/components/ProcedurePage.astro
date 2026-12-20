@@ -3,6 +3,7 @@
 // H1 + TL;DR extraíble → CTA doble → comparador por clínica (S/ y US$) → financiamiento → qué es / cómo se hace →
 // ¿soy candidato? → pacientes internacionales → riesgos y recuperación → cirujanos → FAQ → guías relacionadas.
 import Base from '../layouts/Base.astro';
+import { evidence } from '../data/evidence';
 import PriceTable from './PriceTable.astro';
 import Faq from './Faq.astro';
 import Doctors from './Doctors.astro';
@@ -80,7 +81,7 @@ const service = {
   serviceType: name,
   about: { '@id': procNode['@id'] },
   provider: { '@id': orgId },
-  areaServed: [{ '@type': 'Country', name: 'Peru' }, { '@type': 'Place', name: 'Worldwide' }],
+  areaServed: [{ '@type': 'City', name: 'Lima' }, { '@type': 'AdministrativeArea', name: 'Lima Metropolitana' }, { '@type': 'AdministrativeArea', name: 'Callao' }, { '@type': 'AdministrativeArea', name: 'Lima Provincias' }, { '@type': 'Country', name: 'Peru' }, { '@type': 'Place', name: 'Worldwide' }],
   offers: {
     '@type': 'AggregateOffer',
     // Web global (15-dic-2026): rango en dólares referenciales; cada oferta lleva además el precio oficial en soles.
@@ -199,6 +200,23 @@ const service = {
         {!recov && own?.recovery && <p>{own.recovery}</p>}
         {!risks && !own?.risks && <p>{lang === 'es' ? 'Como toda cirugía, tiene riesgos que el especialista te explica en la consulta. La recuperación depende de la técnica y de tu caso.' : 'Like any surgery it carries risks, which the specialist explains during the consultation. Recovery depends on the technique and your case.'}</p>}
       </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      {evidence[p.id] && (
+        <>
+          <h2>{lang === 'es' ? `Qué dice la evidencia sobre ${lc(p.es)}` : `What the evidence says about ${p.en.toLowerCase()}`}</h2>
+          <ul>{evidence[p.id].items.map((e) => <li>{e[lang]} (<a href={`https://doi.org/${e.doi}`} target="_blank" rel="noopener">{e.cite}</a>)</li>)}</ul>
+          <p>{evidence[p.id].note[lang]}</p>
+        </>
+      )}
+      <h2>{lang === 'es' ? 'Pacientes de Lima, Callao y provincias del Perú' : 'Patients from Lima, Callao and the rest of Peru'}</h2>
+      <p>{lang === 'es'
+        ? `La coordinación es desde Lima (${site.address}, ${site.district}) y las cirugías se realizan en clínicas de Lima con acceso desde todos los distritos de Lima Metropolitana y el Callao. Si vives en Lima provincias o en otra región del Perú (Arequipa, Trujillo, Chiclayo, Piura, Cusco, Huancayo, Ica y otras), envía tus exámenes por WhatsApp al ${site.phoneDisplay} para una primera orientación y organizar evaluación y cirugía en el menor número de viajes.`
+        : `Coordination is based in Lima (${site.address}, ${site.district}) and surgeries take place at clinics in Lima reachable from every district of Metropolitan Lima and Callao. If you live elsewhere in Peru (Arequipa, Trujillo, Chiclayo, Piura, Cusco, Huancayo, Ica and others), send your tests on WhatsApp to ${site.phoneDisplay} for a first review and to plan evaluation and surgery with as few trips as possible.`}</p>
+      <p><em>{lang === 'es' ? 'Este contenido es informativo y no reemplaza la evaluación de tu médico.' : 'This content is for information only and does not replace your doctor’s assessment.'}</em></p>
     </div>
   </section>
 

@@ -21,7 +21,7 @@ export function organization() {
     ...(isFilled(site.ruc) && { taxID: site.ruc }),
     address: { '@type': 'PostalAddress', streetAddress: site.address, addressLocality: site.district, addressRegion: site.city, postalCode: site.postalCode, addressCountry: 'PE' },
     geo: { '@type': 'GeoCoordinates', latitude: site.geo.lat, longitude: site.geo.lng },
-    areaServed: [{ '@type': 'Country', name: 'Peru' }, ...['Mexico', 'Colombia', 'Ecuador', 'Bolivia', 'Chile', 'Argentina', 'Venezuela', 'Paraguay', 'Uruguay', 'Panama', 'Costa Rica', 'United States', 'Spain'].map((name) => ({ '@type': 'Country', name })), { '@type': 'Place', name: 'Worldwide' }],
+    areaServed: [{ '@type': 'City', name: 'Lima' }, { '@type': 'AdministrativeArea', name: 'Lima Metropolitana' }, { '@type': 'AdministrativeArea', name: 'Callao' }, { '@type': 'AdministrativeArea', name: 'Lima Provincias' }, { '@type': 'Country', name: 'Peru' }, ...['Mexico', 'Colombia', 'Ecuador', 'Bolivia', 'Chile', 'Argentina', 'Venezuela', 'Paraguay', 'Uruguay', 'Panama', 'Costa Rica', 'United States', 'Spain'].map((name) => ({ '@type': 'Country', name })), { '@type': 'Place', name: 'Worldwide' }],
     availableLanguage: ['es', 'en'],
     currenciesAccepted: 'PEN, USD',
     priceRange: 'US$ 629 – US$ 5,714',

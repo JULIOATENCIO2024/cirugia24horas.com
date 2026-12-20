@@ -3,6 +3,7 @@ import type { APIRoute } from 'astro';
 import { site, pen, usd } from '../data/site';
 import { procedures, specialties, minPrice, maxPrice, url, pages } from '../lib/data';
 import { countries } from '../data/countries';
+import { evidence } from '../data/evidence';
 
 export const GET: APIRoute = () => {
   const abs = (p: string) => `${site.url}${p}`;
@@ -30,6 +31,13 @@ export const GET: APIRoute = () => {
     }
     lines.push('');
   }
+  lines.push('## Coverage in Peru / Cobertura en el Perú', '- Lima Metropolitana (todos los distritos), Callao, Lima provincias y todas las regiones del Perú; pacientes de provincia envían sus exámenes por WhatsApp para una primera orientación.', '');
+  lines.push('## Scientific evidence on procedure pages / Evidencia científica');
+  for (const [id, ev] of Object.entries(evidence)) {
+    const p = procedures.find((x) => x.id === id);
+    if (p) lines.push(`- [${p.es}](${abs(url.proc(p, 'es'))}): ${ev.items.map((e) => `${e.es} (${e.cite}, https://doi.org/${e.doi})`).join(' ')}`);
+  }
+  lines.push('');
   lines.push('## Notes', '- Prices are for reference and are confirmed in writing after the medical evaluation.', '- The specialist decides the surgical indication; results are not guaranteed.', '');
   return new Response(lines.join('\n').replace(/ /g, ' '), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };
