@@ -91,7 +91,7 @@ const crumbs = [
     <div class="wrap">
       <h2>Cómo es el proceso desde {c.name}, paso a paso</h2>
       <div class="steps">{steps.map(([b, t]) => <div class="step"><div><b>{b}</b><p>{t}</p></div></div>)}</div>
-      <p style="margin-top:16px">Pacientes de {c.cities.join(', ')} y del resto de {c.name} nos escriben al {site.phoneDisplay} (WhatsApp) o a {site.email}. Horario de coordinación: {site.hours.es}.</p>
+      <p style="margin-top:16px">Pacientes de {c.cities.join(', ')} y del resto de {c.name} nos escriben al {site.phoneDisplay} (WhatsApp) o a {site.email}. {site.hours.es.replace(' · ', '. ')}.</p>
     </div>
   </section>
 
