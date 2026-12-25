@@ -403,7 +403,7 @@ export const extraProcedures: Procedure[] = [
         risks: 'Puede haber moretones, hinchazón, seroma (acumulación de líquido), irregularidades del contorno, asimetría, infección y cambios de sensibilidad. Parte de la grasa transferida se reabsorbe, por lo que el volumen final se ve después de algunos meses. Un riesgo grave aunque poco frecuente es la embolia grasa o la trombosis; por eso se cuidan la técnica, la hidratación, la caminata precoz y las medias de compresión.',
         recovery: 'Se usa faja varias semanas y, si se transfirió grasa a los glúteos, se evita sentarse directamente sobre ellos durante el tiempo que indique el cirujano. Muchas personas retoman el trabajo de oficina en una a dos semanas. El resultado se aprecia cuando baja la inflamación, en varios meses.',
         faqs: [
-          { q: '¿Cuánto cuesta la lipoescultura con lipotransferencia en Lima?', a: 'Cuesta desde S/ 6,000 en Clínica Raimondi, S/ 6,500 en Clínica Santa Lucía y en la Clínica de Cirugía Plástica, S/ 8,800 en Clínica Higuereta y S/ 10,800 en Clínica Del Inca. El presupuesto final depende de las zonas a tratar y se confirma por escrito tras la evaluación.' },
+          { q: '¿Cuánto cuesta la lipoescultura con lipotransferencia en Lima?', a: 'Cuesta desde S/ 7,500 en Clínica Raimondi, S/ 8,000 en Clínica Santa Lucía y en la Clínica de Cirugía Plástica, S/ 10,300 en Clínica Higuereta y S/ 12,300 en Clínica Del Inca. El presupuesto final depende de las zonas a tratar y se confirma por escrito tras la evaluación.' },
           { q: '¿Qué diferencia hay con la lipoescultura sola?', a: 'La lipoescultura sola retira grasa. Con lipotransferencia, parte de esa grasa se reutiliza para dar volumen a otra zona, como glúteos o caderas.' },
           { q: '¿Toda la grasa transferida se queda?', a: 'No. Una parte se reabsorbe en los primeros meses; el resultado definitivo se ve cuando se estabiliza el volumen.' },
           { q: '¿Cuándo puedo sentarme después de la lipotransferencia glútea?', a: 'El cirujano indica cuánto tiempo evitar sentarte directamente sobre los glúteos; suele recomendarse usar cojines especiales durante las primeras semanas.' },
@@ -417,7 +417,7 @@ export const extraProcedures: Procedure[] = [
         risks: 'There may be bruising, swelling, seroma (fluid build-up), contour irregularities, asymmetry, infection and changes in sensation. Part of the transferred fat is reabsorbed, so the final volume is seen after a few months. A serious but uncommon risk is fat embolism or blood clots, which is why technique, hydration, early walking and compression stockings matter.',
         recovery: 'A compression garment is worn for several weeks and, if fat was transferred to the buttocks, you avoid sitting directly on them for as long as the surgeon advises. Many people return to desk work in one to two weeks. The result is visible as swelling goes down, over several months.',
         faqs: [
-          { q: 'How much does liposuction with fat transfer cost in Peru?', a: 'It costs from S/ 6,000 (about US$ 1,714) at Clínica Raimondi to S/ 10,800 (about US$ 3,086) at Clínica Del Inca. The final quote depends on the areas treated and is confirmed in writing after the evaluation.' },
+          { q: 'How much does liposuction with fat transfer cost in Peru?', a: 'It costs from S/ 7,500 (about US$ 2,143) at Clínica Raimondi to S/ 12,300 (about US$ 3,514) at Clínica Del Inca. The final quote depends on the areas treated and is confirmed in writing after the evaluation.' },
           { q: 'How is it different from liposuction alone?', a: 'Liposuction alone removes fat. With fat transfer, part of that fat is reused to add volume to another area, such as the buttocks or hips.' },
           { q: 'Does all the transferred fat stay?', a: 'No. Part is reabsorbed in the first months; the final result is seen once the volume stabilizes.' },
           { q: 'When can I sit after a buttock fat transfer?', a: 'The surgeon tells you how long to avoid sitting directly on your buttocks; special cushions are usually recommended for the first weeks.' },
@@ -477,7 +477,7 @@ export const extraProcedures: Procedure[] = [
         includes: 'Medicamentos, hospitalización, honorarios del cirujano y del anestesiólogo, monitoreo, cuidados y kit de obsequio.',
         excludes: 'Consulta S/ 100; examen preoperatorio S/ 150; riesgo cardiológico S/ 100; radiografía de tórax S/ 70; medias S/ 100.',
         faqs: [
-          { q: '¿Cuánto cuesta la abdominoplastia con lipoescultura en Lima?', a: 'La abdominoplastia con lipoescultura y lipotransferencia cuesta desde S/ 9,000 en Clínica Raimondi, S/ 9,500 en Clínica Santa Lucía y en la Clínica de Cirugía Plástica, S/ 11,800 en Clínica Higuereta y S/ 13,800 en Clínica Del Inca.' },
+          { q: '¿Cuánto cuesta la abdominoplastia con lipoescultura en Lima?', a: 'La abdominoplastia con lipoescultura y lipotransferencia cuesta desde S/ 12,500 en Clínica Raimondi, S/ 13,000 en Clínica Santa Lucía y en la Clínica de Cirugía Plástica, S/ 15,300 en Clínica Higuereta y S/ 17,300 en Clínica Del Inca.' },
           { q: '¿Qué diferencia hay entre abdominoplastia y lipoescultura?', a: 'La lipoescultura retira grasa, pero no la piel sobrante. La abdominoplastia retira el exceso de piel y puede reparar los músculos; por eso se combinan cuando hay piel flácida y grasa localizada.' },
           { q: '¿La abdominoplastia corrige la diástasis de rectos?', a: 'Sí, durante la abdominoplastia se pueden unir los músculos rectos separados. Si solo tienes diástasis sin exceso de piel, existen otras opciones que el especialista puede explicarte.' },
           { q: '¿Cómo es la cicatriz?', a: 'Es una cicatriz baja, de cadera a cadera, que suele quedar cubierta por la ropa interior, además de una alrededor del ombligo. Con el tiempo se aclara, pero es permanente.' },
@@ -493,7 +493,7 @@ export const extraProcedures: Procedure[] = [
         includes: 'Medication, hospital stay, surgeon and anesthesiologist fees, monitoring, care and a welcome kit.',
         excludes: 'Consultation S/ 100; pre-operative test S/ 150; cardiac risk S/ 100; chest X-ray S/ 70; stockings S/ 100.',
         faqs: [
-          { q: 'How much does a tummy tuck with liposuction cost in Peru?', a: 'A tummy tuck with liposuction and fat transfer costs from S/ 9,000 (about US$ 2,571) at Clínica Raimondi to S/ 13,800 (about US$ 3,943) at Clínica Del Inca.' },
+          { q: 'How much does a tummy tuck with liposuction cost in Peru?', a: 'A tummy tuck with liposuction and fat transfer costs from S/ 12,500 (about US$ 3,571) at Clínica Raimondi to S/ 17,300 (about US$ 4,943) at Clínica Del Inca.' },
           { q: 'What is the difference between a tummy tuck and liposuction?', a: 'Liposuction removes fat but not excess skin. A tummy tuck removes excess skin and can repair the muscles, so they are combined when there is loose skin and localized fat.' },
           { q: 'Does a tummy tuck fix diastasis recti?', a: 'Yes, the separated rectus muscles can be brought together during a tummy tuck. If you only have diastasis without excess skin, other options exist that the specialist can explain.' },
           { q: 'What does the scar look like?', a: 'It is a low hip-to-hip scar that usually sits under underwear, plus one around the navel. It fades over time but is permanent.' },
@@ -515,7 +515,7 @@ export const extraProcedures: Procedure[] = [
         includes: 'Medicamentos, hospitalización, honorarios del cirujano y del anestesiólogo, monitoreo, cuidados y kit de obsequio.',
         excludes: 'Consulta S/ 100; examen preoperatorio S/ 150; riesgo cardiológico S/ 100; radiografía de tórax S/ 70; medias S/ 100.',
         faqs: [
-          { q: '¿Cuánto cuesta la abdominoplastia con reducción mamaria en Lima?', a: 'Cuesta desde S/ 11,500 en Clínica Raimondi, S/ 12,000 en Clínica Santa Lucía y en la Clínica de Cirugía Plástica, S/ 14,300 en Clínica Higuereta y S/ 16,300 en Clínica Del Inca.' },
+          { q: '¿Cuánto cuesta la abdominoplastia con reducción mamaria en Lima?', a: 'Cuesta desde S/ 15,000 en Clínica Raimondi, S/ 15,500 en Clínica Santa Lucía y en la Clínica de Cirugía Plástica, S/ 17,800 en Clínica Higuereta y S/ 19,800 en Clínica Del Inca.' },
           { q: '¿Es seguro hacer las dos cirugías juntas?', a: 'En personas sanas y bien evaluadas suele ser posible, y evita una segunda anestesia. Como la cirugía es más larga, el cirujano evalúa tu riesgo y puede recomendar hacerlas por separado.' },
           { q: '¿La reducción mamaria alivia el dolor de espalda?', a: 'Muchas mujeres con mamas muy grandes notan alivio del dolor de espalda y cuello tras la reducción, aunque el resultado depende de cada caso.' },
           { q: '¿Podré dar de lactar después de una reducción mamaria?', a: 'Algunas mujeres pueden hacerlo, pero la reducción puede disminuir la capacidad de lactancia. Si planeas tener hijos, coméntalo con el cirujano.' },
@@ -531,7 +531,7 @@ export const extraProcedures: Procedure[] = [
         includes: 'Medication, hospital stay, surgeon and anesthesiologist fees, monitoring, care and a welcome kit.',
         excludes: 'Consultation S/ 100; pre-operative test S/ 150; cardiac risk S/ 100; chest X-ray S/ 70; stockings S/ 100.',
         faqs: [
-          { q: 'How much does a tummy tuck with breast reduction cost in Peru?', a: 'It costs from S/ 11,500 (about US$ 3,286) at Clínica Raimondi to S/ 16,300 (about US$ 4,657) at Clínica Del Inca.' },
+          { q: 'How much does a tummy tuck with breast reduction cost in Peru?', a: 'It costs from S/ 15,000 (about US$ 4,286) at Clínica Raimondi to S/ 19,800 (about US$ 5,657) at Clínica Del Inca.' },
           { q: 'Is it safe to have both operations together?', a: 'In healthy, well-evaluated people it is often possible and avoids a second anesthesia. Because surgery is longer, the surgeon assesses your risk and may recommend separate operations.' },
           { q: 'Does breast reduction relieve back pain?', a: 'Many women with very large breasts notice relief of back and neck pain after reduction, although results vary by case.' },
           { q: 'Will I be able to breastfeed after a breast reduction?', a: 'Some women can, but reduction may lower breastfeeding ability. If you plan to have children, discuss it with the surgeon.' },
@@ -591,11 +591,11 @@ const v = (es: string, en: string, sl: number, href?: string, raimondi = sl - 50
 /** Cirugía plástica: mismo menú de opciones en cada página (con enlace a las demás). */
 const plastic = (self: string): VariantSet => ({ items: ([
   ['lipoescultura', 'Lipoescultura regional', 'Regional liposculpture', 4000],
-  ['lipoescultura-con-lipotransferencia', 'Lipoescultura con lipotransferencia', 'Liposuction with fat transfer', 6500],
+  ['lipoescultura-con-lipotransferencia', 'Lipoescultura con lipotransferencia', 'Liposuction with fat transfer', 8000],
   ['cirugia-de-aumento-de-mamas', 'Aumento de mamas', 'Breast augmentation', 9000],
-  ['abdominoplastia-con-lipoescultura', 'Abdominoplastia + lipoescultura + lipotransferencia', 'Tummy tuck + liposuction + fat transfer', 9500],
+  ['abdominoplastia-con-lipoescultura', 'Abdominoplastia + lipoescultura + lipotransferencia', 'Tummy tuck + liposuction + fat transfer', 13000],
   ['aumento-de-mamas-con-lipoescultura', 'Aumento de mamas + lipoescultura + lipotransferencia', 'Breast augmentation + liposuction + fat transfer', 10000],
-  ['abdominoplastia-con-reduccion-mamaria', 'Abdominoplastia + reducción mamaria', 'Tummy tuck + breast reduction', 12000],
+  ['abdominoplastia-con-reduccion-mamaria', 'Abdominoplastia + reducción mamaria', 'Tummy tuck + breast reduction', 15500],
   ['mommy-makeover', 'Mommy makeover: implantes + abdominoplastia + lipo', 'Mommy makeover: implants + tummy tuck + lipo', 13000],
 ] as const).map(([id, es, en, sl]) => v(es, en, sl, id === self ? undefined : id)) });
 
