@@ -169,7 +169,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -248,7 +248,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -399,7 +399,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -548,7 +548,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -853,7 +853,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -1007,7 +1007,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -1625,7 +1625,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -1954,7 +1954,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -2084,7 +2084,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -2237,7 +2237,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -2613,7 +2613,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -2892,7 +2892,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -3104,7 +3104,7 @@
      "UCI": "No",
      "Hospitalización": "1 día"
     },
-    "priceTo": 6500
+    "priceTo": 7000
    },
    {
     "label": "Opción inmediata",
@@ -3114,7 +3114,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -3129,7 +3129,7 @@
      "UCI": "No",
      "Hospitalización": "1 día"
     },
-    "priceTo": 7000
+    "priceTo": 7500
    },
    {
     "label": "Opción ginecológica",
@@ -3153,7 +3153,7 @@
      "UCI": "No",
      "Hospitalización": "1 día"
     },
-    "priceTo": 7000
+    "priceTo": 7500
    },
    {
     "label": "Opción reconocida/UCI",
@@ -3178,7 +3178,7 @@
      "UCI": "Sí",
      "Hospitalización": "1 día"
     },
-    "priceTo": 9300
+    "priceTo": 9800
    },
    {
     "label": "Opción premium",
@@ -3203,7 +3203,7 @@
      "UCI": "Sí",
      "Hospitalización": "1 día"
     },
-    "priceTo": 11300
+    "priceTo": 11800
    }
   ],
   "faqs": [
@@ -3267,7 +3267,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -3416,7 +3416,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -3820,7 +3820,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -3970,7 +3970,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "Sí incluye (todo incluido)",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -4194,7 +4194,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -4272,7 +4272,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 550",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -5299,7 +5299,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye - S/ 825",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",
@@ -5690,7 +5690,7 @@
     "tagline": "Tu salud primero",
     "fields": {
      "Pre operatorios": "No incluye",
-     "Consulta": "S/ 50",
+     "Consulta": "S/ 100",
      "Ubicación": "San Borja",
      "Citas": "Orden de llegada",
      "Habitación": "Compartida",

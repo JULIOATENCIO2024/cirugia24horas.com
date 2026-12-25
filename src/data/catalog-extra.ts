@@ -253,7 +253,7 @@ export const extraProcedures: Procedure[] = [
         risks: 'Los riesgos incluyen sangrado, infección, lesión de órganos vecinos (intestino, vejiga) y los de la anestesia. El quiste puede volver a aparecer, en especial los endometriomas. Retirar un quiste puede disminuir la reserva ovárica, algo que se conversa si deseas tener hijos.',
         recovery: 'Por laparoscopía, muchas mujeres retoman actividades ligeras en una a dos semanas; por técnica convencional la recuperación es más lenta, de varias semanas. Se evitan esfuerzos y relaciones sexuales hasta el control. El resultado del estudio del quiste se revisa en la consulta.',
         includes: 'Medicamentos, 1 día de hospitalización, alimentación, habitación compartida, honorarios del ginecólogo y del anestesiólogo, cuidados postoperatorios y kit de obsequio.',
-        excludes: 'Consulta S/ 50; examen preoperatorio S/ 150; riesgo cardiológico S/ 100; radiografía de tórax S/ 70; CA 125 S/ 125; ecografía transvaginal S/ 120; CEA S/ 160; medias S/ 100.',
+        excludes: 'Consulta S/ 100; examen preoperatorio S/ 150; riesgo cardiológico S/ 100; radiografía de tórax S/ 70; CA 125 S/ 125; ecografía transvaginal S/ 120; CEA S/ 160; medias S/ 100.',
         faqs: [
           { q: '¿Cuánto cuesta la cirugía de quiste de ovario en Lima?', a: 'Por técnica convencional cuesta desde S/ 4,500 en Clínica Raimondi y S/ 5,000 en Clínica Santa Lucía; por laparoscopía, S/ 6,500 en Raimondi y S/ 7,000 en Santa Lucía. En Clínica Higuereta va de S/ 7,300 a S/ 9,300 y en Clínica Del Inca de S/ 9,300 a S/ 11,300, con exámenes preoperatorios incluidos.' },
           { q: '¿Todos los quistes de ovario se operan?', a: 'No. Los quistes funcionales, los más frecuentes, suelen desaparecer solos en uno a tres ciclos. Se operan los que persisten, crecen, dan síntomas o tienen características que deben estudiarse.' },
@@ -636,7 +636,7 @@ export const variants: Record<string, VariantSet> = {
   ] },
   histerectomia: { items: [
     v('Histerectomía convencional', 'Abdominal (open) hysterectomy', 6000),
-    v('Histerectomía laparoscópica', 'Laparoscopic hysterectomy', 7000),
+    v('Histerectomía laparoscópica', 'Laparoscopic hysterectomy', 7500),
   ] },
   'clinica-de-miomas-uterinos': { items: [
     v('Miomectomía convencional', 'Open myomectomy', 5500),
