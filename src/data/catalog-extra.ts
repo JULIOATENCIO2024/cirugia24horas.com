@@ -439,7 +439,7 @@ export const extraProcedures: Procedure[] = [
         includes: 'Medicamentos, prótesis (si aplica), hospitalización, honorarios del cirujano y del anestesiólogo, monitoreo, cuidados y kit de obsequio.',
         excludes: 'Consulta S/ 100; examen preoperatorio S/ 150; riesgo cardiológico S/ 100; radiografía de tórax S/ 70; medias S/ 100.',
         faqs: [
-          { q: '¿Cuánto cuesta el aumento de mamas con lipoescultura y lipotransferencia en Lima?', a: 'Cuesta desde S/ 9,500 en Clínica Raimondi, S/ 10,000 en Clínica Santa Lucía y en la Clínica de Cirugía Plástica, S/ 12,300 en Clínica Higuereta y S/ 14,300 en Clínica Del Inca.' },
+          { q: '¿Cuánto cuesta el aumento de mamas con lipoescultura y lipotransferencia en Lima?', a: 'Cuesta desde S/ 12,500 en Clínica Raimondi, S/ 13,000 en Clínica Santa Lucía y en la Clínica de Cirugía Plástica, S/ 15,300 en Clínica Higuereta y S/ 17,300 en Clínica Del Inca.' },
           { q: '¿Conviene hacer las dos cirugías juntas?', a: 'Combinarlas evita una segunda anestesia y una segunda recuperación, pero la cirugía es más larga. El cirujano evalúa si en tu caso es seguro hacerlas en un solo tiempo.' },
           { q: '¿Se puede aumentar el busto solo con grasa?', a: 'Sí, en algunos casos se usa la grasa propia para un aumento discreto. Para un cambio mayor de volumen se usan implantes; el cirujano te explica las opciones.' },
           { q: '¿Cuánto tiempo duran los implantes mamarios?', a: 'Los implantes no se consideran dispositivos de por vida: pueden necesitar recambio con los años. Se recomiendan controles periódicos con el cirujano y estudios de imagen según indicación.' },
@@ -455,7 +455,7 @@ export const extraProcedures: Procedure[] = [
         includes: 'Medication, implants (if applicable), hospital stay, surgeon and anesthesiologist fees, monitoring, care and a welcome kit.',
         excludes: 'Consultation S/ 100; pre-operative test S/ 150; cardiac risk S/ 100; chest X-ray S/ 70; stockings S/ 100.',
         faqs: [
-          { q: 'How much does breast augmentation with liposuction and fat transfer cost in Peru?', a: 'It costs from S/ 9,500 (about US$ 2,714) at Clínica Raimondi to S/ 14,300 (about US$ 4,086) at Clínica Del Inca.' },
+          { q: 'How much does breast augmentation with liposuction and fat transfer cost in Peru?', a: 'It costs from S/ 12,500 (about US$ 3,571) at Clínica Raimondi to S/ 17,300 (about US$ 4,943) at Clínica Del Inca.' },
           { q: 'Is it a good idea to combine both operations?', a: 'Combining them avoids a second anesthesia and a second recovery, but surgery takes longer. The surgeon assesses whether it is safe in your case to do them in one session.' },
           { q: 'Can breasts be enlarged with fat alone?', a: 'Yes, in some cases your own fat is used for a modest increase. For a larger change in volume, implants are used; the surgeon explains the options.' },
           { q: 'How long do breast implants last?', a: 'Implants are not considered lifetime devices: they may need replacement over the years. Regular check-ups with the surgeon and imaging as advised are recommended.' },
@@ -553,7 +553,7 @@ export const extraProcedures: Procedure[] = [
         includes: 'Medicamentos, prótesis (si aplica), hospitalización, honorarios del cirujano y del anestesiólogo, monitoreo, cuidados y kit de obsequio.',
         excludes: 'Consulta S/ 100; examen preoperatorio S/ 150; riesgo cardiológico S/ 100; radiografía de tórax S/ 70; medias S/ 100.',
         faqs: [
-          { q: '¿Cuánto cuesta el mommy makeover en Lima?', a: 'El combo de aumento de mamas, abdominoplastia y lipoescultura cuesta desde S/ 12,500 en Clínica Raimondi, S/ 13,000 en Clínica Santa Lucía y en la Clínica de Cirugía Plástica, S/ 15,300 en Clínica Higuereta y S/ 17,300 en Clínica Del Inca.' },
+          { q: '¿Cuánto cuesta el mommy makeover en Lima?', a: 'El combo de aumento de mamas, abdominoplastia y lipoescultura cuesta desde S/ 16,500 en Clínica Raimondi, S/ 17,000 en Clínica Santa Lucía y en la Clínica de Cirugía Plástica, S/ 19,300 en Clínica Higuereta y S/ 21,300 en Clínica Del Inca.' },
           { q: '¿Cuánto tiempo después del embarazo puedo hacerme un mommy makeover?', a: 'Se recomienda haber terminado la lactancia y esperar varios meses para que el cuerpo y el peso se estabilicen. El cirujano define el momento adecuado en la consulta.' },
           { q: '¿Se puede hacer todo en una sola cirugía?', a: 'En muchas pacientes sanas sí. Si la cirugía sería muy larga o tu riesgo es mayor, el cirujano puede recomendar dividirla en dos tiempos por seguridad.' },
           { q: '¿Qué pasa si vuelvo a embarazarme?', a: 'Un nuevo embarazo puede modificar los resultados del abdomen y de las mamas. Por eso se recomienda operarse cuando ya no se planean más embarazos.' },
@@ -569,7 +569,7 @@ export const extraProcedures: Procedure[] = [
         includes: 'Medication, implants (if applicable), hospital stay, surgeon and anesthesiologist fees, monitoring, care and a welcome kit.',
         excludes: 'Consultation S/ 100; pre-operative test S/ 150; cardiac risk S/ 100; chest X-ray S/ 70; stockings S/ 100.',
         faqs: [
-          { q: 'How much does a mommy makeover cost in Peru?', a: 'The breast augmentation, tummy tuck and liposuction package costs from S/ 12,500 (about US$ 3,571) at Clínica Raimondi to S/ 17,300 (about US$ 4,943) at Clínica Del Inca.' },
+          { q: 'How much does a mommy makeover cost in Peru?', a: 'The breast augmentation, tummy tuck and liposuction package costs from S/ 16,500 (about US$ 4,714) at Clínica Raimondi to S/ 21,300 (about US$ 6,086) at Clínica Del Inca.' },
           { q: 'How long after pregnancy can I have a mommy makeover?', a: 'It is recommended to have finished breastfeeding and to wait several months for your body and weight to stabilize. The surgeon decides the right time at the consultation.' },
           { q: 'Can everything be done in one operation?', a: 'In many healthy patients, yes. If surgery would be very long or your risk is higher, the surgeon may recommend two stages for safety.' },
           { q: 'What if I get pregnant again?', a: 'A new pregnancy can change the results on the abdomen and breasts, which is why surgery is recommended once you no longer plan more pregnancies.' },
@@ -594,9 +594,9 @@ const plastic = (self: string): VariantSet => ({ items: ([
   ['lipoescultura-con-lipotransferencia', 'Lipoescultura con lipotransferencia', 'Liposuction with fat transfer', 8000],
   ['cirugia-de-aumento-de-mamas', 'Aumento de mamas', 'Breast augmentation', 9000],
   ['abdominoplastia-con-lipoescultura', 'Abdominoplastia + lipoescultura + lipotransferencia', 'Tummy tuck + liposuction + fat transfer', 13000],
-  ['aumento-de-mamas-con-lipoescultura', 'Aumento de mamas + lipoescultura + lipotransferencia', 'Breast augmentation + liposuction + fat transfer', 10000],
+  ['aumento-de-mamas-con-lipoescultura', 'Aumento de mamas + lipoescultura + lipotransferencia', 'Breast augmentation + liposuction + fat transfer', 13000],
   ['abdominoplastia-con-reduccion-mamaria', 'Abdominoplastia + reducción mamaria', 'Tummy tuck + breast reduction', 15500],
-  ['mommy-makeover', 'Mommy makeover: implantes + abdominoplastia + lipo', 'Mommy makeover: implants + tummy tuck + lipo', 13000],
+  ['mommy-makeover', 'Mommy makeover: implantes + abdominoplastia + lipo', 'Mommy makeover: implants + tummy tuck + lipo', 17000],
 ] as const).map(([id, es, en, sl]) => v(es, en, sl, id === self ? undefined : id)) });
 
 /** Bariátrica (Biblia): manga y bypass solo Higuereta / Del Inca (todo incluido); balón solo Santa Lucía. */
