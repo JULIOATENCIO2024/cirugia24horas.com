@@ -640,11 +640,11 @@ export const variants: Record<string, VariantSet> = {
   ] },
   'clinica-de-miomas-uterinos': { items: [
     v('Miomectomía convencional', 'Open myomectomy', 5500),
-    v('Miomectomía laparoscópica', 'Laparoscopic myomectomy', 7000),
+    v('Miomectomía laparoscópica', 'Laparoscopic myomectomy', 7500),
   ] },
   'cirugia-de-embarazo-ectopico': { items: [
     v('Embarazo ectópico convencional', 'Ectopic pregnancy, open surgery', 5000),
-    v('Embarazo ectópico laparoscópico', 'Ectopic pregnancy, laparoscopic', 6500),
+    v('Embarazo ectópico laparoscópico', 'Ectopic pregnancy, laparoscopic', 7000),
   ] },
   'cirugia-de-tiroides': { items: [
     v('Tiroidectomía parcial (unilateral)', 'Partial thyroidectomy (one side)', 6000),

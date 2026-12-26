@@ -843,7 +843,7 @@
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
     },
-    "priceTo": 6000
+    "priceTo": 6500
    },
    {
     "label": "Opción inmediata",
@@ -868,7 +868,7 @@
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
     },
-    "priceTo": 6500
+    "priceTo": 7000
    },
    {
     "label": "Opción ginecológica",
@@ -892,7 +892,7 @@
      "UCI": "No",
      "Hospitalización": "Según evaluación médica."
     },
-    "priceTo": 6500
+    "priceTo": 7000
    },
    {
     "label": "Opción reconocida/UCI",
@@ -917,7 +917,7 @@
      "UCI": "Sí",
      "Hospitalización": "Según evaluación médica."
     },
-    "priceTo": 8800
+    "priceTo": 9300
    },
    {
     "label": "Opción premium",
@@ -942,7 +942,7 @@
      "UCI": "Sí",
      "Hospitalización": "Según evaluación médica."
     },
-    "priceTo": 10800
+    "priceTo": 11300
    }
   ],
   "faqs": [
@@ -2603,7 +2603,7 @@
      "UCI": "No",
      "Hospitalización": "1 día"
     },
-    "priceTo": 6500
+    "priceTo": 7000
    },
    {
     "label": "Opción inmediata",
@@ -2628,7 +2628,7 @@
      "UCI": "No",
      "Hospitalización": "1 día"
     },
-    "priceTo": 7000
+    "priceTo": 7500
    },
    {
     "label": "Opción ginecológica",
@@ -2652,7 +2652,7 @@
      "UCI": "No",
      "Hospitalización": "1 día"
     },
-    "priceTo": 7000
+    "priceTo": 7500
    },
    {
     "label": "Opción reconocida/UCI",
@@ -2677,7 +2677,7 @@
      "UCI": "Sí",
      "Hospitalización": "1 día"
     },
-    "priceTo": 9300
+    "priceTo": 9800
    },
    {
     "label": "Opción premium",
@@ -2702,7 +2702,7 @@
      "UCI": "Sí",
      "Hospitalización": "1 día"
     },
-    "priceTo": 11300
+    "priceTo": 11800
    }
   ],
   "faqs": [
